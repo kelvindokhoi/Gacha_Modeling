@@ -1,0 +1,6661 @@
+[
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "equal_30",
+    "budget": 30,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 479243620,
+    "trials": 10000,
+    "prob_at_least_one": 0.0944,
+    "probability_ci95": [
+      0.08882410456061328,
+      0.10028739491767956
+    ],
+    "first_copy_conditional": {
+      "n": 944,
+      "mean": 16.1875,
+      "median": 17.0,
+      "p75": 23.0,
+      "p90": 28.0,
+      "p95": 29.0
+    },
+    "censored_trials": 9056,
+    "copy_distribution": {
+      "0": 0.9056,
+      "1": 0.0894,
+      "2": 0.005
+    },
+    "expected_copies": 0.0994,
+    "expected_dupes": 0.005,
+    "expected_tokens": 0.0,
+    "mean_pulls": 30.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 30.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "equal_30",
+    "budget": 30,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 479243620,
+    "trials": 10000,
+    "prob_at_least_one": 0.0997,
+    "probability_ci95": [
+      0.09398078620203491,
+      0.10572664289352875
+    ],
+    "first_copy_conditional": {
+      "n": 997,
+      "mean": 15.356068204613841,
+      "median": 15.0,
+      "p75": 23.0,
+      "p90": 27.0,
+      "p95": 29.0
+    },
+    "censored_trials": 9003,
+    "copy_distribution": {
+      "0": 0.9003,
+      "1": 0.0952,
+      "2": 0.0045
+    },
+    "expected_copies": 0.1042,
+    "expected_dupes": 0.0045,
+    "expected_tokens": 0.0,
+    "mean_pulls": 30.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 30.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "equal_30",
+    "budget": 30,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 454024514,
+    "trials": 10000,
+    "prob_at_least_one": 0.0929,
+    "probability_ci95": [
+      0.08736564713098761,
+      0.09874700434241725
+    ],
+    "first_copy_conditional": {
+      "n": 929,
+      "mean": 15.021528525296016,
+      "median": 15.0,
+      "p75": 23.0,
+      "p90": 27.0,
+      "p95": 28.0
+    },
+    "censored_trials": 9071,
+    "copy_distribution": {
+      "0": 0.9071,
+      "1": 0.0896,
+      "2": 0.0032,
+      "3": 0.0001
+    },
+    "expected_copies": 0.0963,
+    "expected_dupes": 0.0034,
+    "expected_tokens": 0.0,
+    "mean_pulls": 30.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 30.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "equal_30",
+    "budget": 30,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 454024514,
+    "trials": 10000,
+    "prob_at_least_one": 0.0946,
+    "probability_ci95": [
+      0.08901859902752329,
+      0.10049274685142129
+    ],
+    "first_copy_conditional": {
+      "n": 946,
+      "mean": 15.399577167019027,
+      "median": 15.0,
+      "p75": 23.0,
+      "p90": 27.0,
+      "p95": 29.0
+    },
+    "censored_trials": 9054,
+    "copy_distribution": {
+      "0": 0.9054,
+      "1": 0.09,
+      "2": 0.0045,
+      "3": 0.0001
+    },
+    "expected_copies": 0.0993,
+    "expected_dupes": 0.0047,
+    "expected_tokens": 0.0,
+    "mean_pulls": 30.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 30.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "equal_60",
+    "budget": 60,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 1818751028,
+    "trials": 10000,
+    "prob_at_least_one": 0.1802,
+    "probability_ci95": [
+      0.1727900491026376,
+      0.18785555625524716
+    ],
+    "first_copy_conditional": {
+      "n": 1802,
+      "mean": 30.693118756936737,
+      "median": 30.5,
+      "p75": 45.0,
+      "p90": 54.0,
+      "p95": 57.0
+    },
+    "censored_trials": 8198,
+    "copy_distribution": {
+      "0": 0.8198,
+      "1": 0.1659,
+      "2": 0.0132,
+      "3": 0.001,
+      "4": 0.0001
+    },
+    "expected_copies": 0.1957,
+    "expected_dupes": 0.0155,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "equal_60",
+    "budget": 60,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 1818751028,
+    "trials": 10000,
+    "prob_at_least_one": 0.5561,
+    "probability_ci95": [
+      0.5463423633395599,
+      0.5658145520432503
+    ],
+    "first_copy_conditional": {
+      "n": 5561,
+      "mean": 32.03650422585866,
+      "median": 30.0,
+      "p75": 35.0,
+      "p90": 50.0,
+      "p95": 55.0
+    },
+    "censored_trials": 4439,
+    "copy_distribution": {
+      "0": 0.4439,
+      "1": 0.5151,
+      "2": 0.0394,
+      "3": 0.0016
+    },
+    "expected_copies": 0.5987,
+    "expected_dupes": 0.0426,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "equal_60",
+    "budget": 60,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 2288458700,
+    "trials": 10000,
+    "prob_at_least_one": 0.1782,
+    "probability_ci95": [
+      0.17082358274595916,
+      0.18582355860540828
+    ],
+    "first_copy_conditional": {
+      "n": 1782,
+      "mean": 30.069023569023567,
+      "median": 29.0,
+      "p75": 45.0,
+      "p90": 55.0,
+      "p95": 58.0
+    },
+    "censored_trials": 8218,
+    "copy_distribution": {
+      "0": 0.8218,
+      "1": 0.1619,
+      "2": 0.0155,
+      "3": 0.0007,
+      "4": 0.0001
+    },
+    "expected_copies": 0.1954,
+    "expected_dupes": 0.0172,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "equal_60",
+    "budget": 60,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 2288458700,
+    "trials": 10000,
+    "prob_at_least_one": 0.5568,
+    "probability_ci95": [
+      0.5470436525661381,
+      0.5665127252189529
+    ],
+    "first_copy_conditional": {
+      "n": 5568,
+      "mean": 31.85272988505747,
+      "median": 30.0,
+      "p75": 35.0,
+      "p90": 50.0,
+      "p95": 55.0
+    },
+    "censored_trials": 4432,
+    "copy_distribution": {
+      "0": 0.4432,
+      "1": 0.5087,
+      "2": 0.0454,
+      "3": 0.0027
+    },
+    "expected_copies": 0.6076,
+    "expected_dupes": 0.0508,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "equal_90",
+    "budget": 90,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 2115331525,
+    "trials": 10000,
+    "prob_at_least_one": 0.5482,
+    "probability_ci95": [
+      0.5384291677160572,
+      0.5579338148410097
+    ],
+    "first_copy_conditional": {
+      "n": 5482,
+      "mean": 68.55235315578255,
+      "median": 90.0,
+      "p75": 90.0,
+      "p90": 90.0,
+      "p95": 90.0
+    },
+    "censored_trials": 4518,
+    "copy_distribution": {
+      "0": 0.4518,
+      "1": 0.5141,
+      "2": 0.0307,
+      "3": 0.0032,
+      "4": 0.0002
+    },
+    "expected_copies": 0.5859,
+    "expected_dupes": 0.0377,
+    "expected_tokens": 0.0,
+    "mean_pulls": 90.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 90.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "equal_90",
+    "budget": 90,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 2115331525,
+    "trials": 10000,
+    "prob_at_least_one": 0.7837,
+    "probability_ci95": [
+      0.7755222873365653,
+      0.7916598319879127
+    ],
+    "first_copy_conditional": {
+      "n": 7837,
+      "mean": 57.532729360724765,
+      "median": 63.0,
+      "p75": 90.0,
+      "p90": 90.0,
+      "p95": 90.0
+    },
+    "censored_trials": 2163,
+    "copy_distribution": {
+      "0": 0.2163,
+      "1": 0.708,
+      "2": 0.0687,
+      "3": 0.0069,
+      "4": 0.0001
+    },
+    "expected_copies": 0.8665,
+    "expected_dupes": 0.0828,
+    "expected_tokens": 0.0,
+    "mean_pulls": 90.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 90.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "equal_90",
+    "budget": 90,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 2666256175,
+    "trials": 10000,
+    "prob_at_least_one": 0.5416,
+    "probability_ci95": [
+      0.5318200451460827,
+      0.551348006189477
+    ],
+    "first_copy_conditional": {
+      "n": 5416,
+      "mean": 68.765694239291,
+      "median": 90.0,
+      "p75": 90.0,
+      "p90": 90.0,
+      "p95": 90.0
+    },
+    "censored_trials": 4584,
+    "copy_distribution": {
+      "0": 0.4584,
+      "1": 0.508,
+      "2": 0.0305,
+      "3": 0.003,
+      "4": 0.0001
+    },
+    "expected_copies": 0.5784,
+    "expected_dupes": 0.0368,
+    "expected_tokens": 0.0,
+    "mean_pulls": 90.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 90.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "equal_90",
+    "budget": 90,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 2666256175,
+    "trials": 10000,
+    "prob_at_least_one": 0.7867,
+    "probability_ci95": [
+      0.7785619414766013,
+      0.7946178738576527
+    ],
+    "first_copy_conditional": {
+      "n": 7867,
+      "mean": 57.84581161815177,
+      "median": 63.0,
+      "p75": 90.0,
+      "p90": 90.0,
+      "p95": 90.0
+    },
+    "censored_trials": 2133,
+    "copy_distribution": {
+      "0": 0.2133,
+      "1": 0.7095,
+      "2": 0.0689,
+      "3": 0.0074,
+      "4": 0.0008,
+      "5": 0.0001
+    },
+    "expected_copies": 0.8732,
+    "expected_dupes": 0.0865,
+    "expected_tokens": 0.0,
+    "mean_pulls": 90.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 90.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "equal_120",
+    "budget": 120,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 975381835,
+    "trials": 10000,
+    "prob_at_least_one": 0.6663,
+    "probability_ci95": [
+      0.6569957985052272,
+      0.6754764836366859
+    ],
+    "first_copy_conditional": {
+      "n": 6663,
+      "mean": 74.89389164040222,
+      "median": 90.0,
+      "p75": 90.0,
+      "p90": 103.0,
+      "p95": 111.0
+    },
+    "censored_trials": 3337,
+    "copy_distribution": {
+      "0": 0.3337,
+      "1": 0.5483,
+      "2": 0.1071,
+      "3": 0.0096,
+      "4": 0.0013
+    },
+    "expected_copies": 0.7965,
+    "expected_dupes": 0.1302,
+    "expected_tokens": 0.0,
+    "mean_pulls": 120.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 120.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "equal_120",
+    "budget": 120,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 975381835,
+    "trials": 10000,
+    "prob_at_least_one": 0.8524,
+    "probability_ci95": [
+      0.8453126451028561,
+      0.8592167128454911
+    ],
+    "first_copy_conditional": {
+      "n": 8524,
+      "mean": 53.95178320037541,
+      "median": 60.0,
+      "p75": 65.0,
+      "p90": 89.0,
+      "p95": 105.0
+    },
+    "censored_trials": 1476,
+    "copy_distribution": {
+      "0": 0.1476,
+      "1": 0.6302,
+      "2": 0.1956,
+      "3": 0.0238,
+      "4": 0.0026,
+      "5": 0.0002
+    },
+    "expected_copies": 1.1042,
+    "expected_dupes": 0.2518,
+    "expected_tokens": 0.0,
+    "mean_pulls": 120.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 120.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "equal_120",
+    "budget": 120,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 2535166222,
+    "trials": 10000,
+    "prob_at_least_one": 0.6596,
+    "probability_ci95": [
+      0.6502531292945704,
+      0.6688242984255095
+    ],
+    "first_copy_conditional": {
+      "n": 6596,
+      "mean": 74.95103092783505,
+      "median": 90.0,
+      "p75": 90.0,
+      "p90": 104.0,
+      "p95": 112.0
+    },
+    "censored_trials": 3404,
+    "copy_distribution": {
+      "0": 0.3404,
+      "1": 0.5467,
+      "2": 0.1026,
+      "3": 0.0099,
+      "4": 0.0004
+    },
+    "expected_copies": 0.7832,
+    "expected_dupes": 0.1236,
+    "expected_tokens": 0.0,
+    "mean_pulls": 120.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 120.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "equal_120",
+    "budget": 120,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 2535166222,
+    "trials": 10000,
+    "prob_at_least_one": 0.8516,
+    "probability_ci95": [
+      0.8444974213340046,
+      0.8584325510117357
+    ],
+    "first_copy_conditional": {
+      "n": 8516,
+      "mean": 53.589478628464065,
+      "median": 60.0,
+      "p75": 64.0,
+      "p90": 89.0,
+      "p95": 102.0
+    },
+    "censored_trials": 1484,
+    "copy_distribution": {
+      "0": 0.1484,
+      "1": 0.6338,
+      "2": 0.195,
+      "3": 0.0209,
+      "4": 0.0018,
+      "5": 0.0001
+    },
+    "expected_copies": 1.0942,
+    "expected_dupes": 0.2426,
+    "expected_tokens": 0.0,
+    "mean_pulls": 120.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 120.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "equal_180",
+    "budget": 180,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 1079577930,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 104.8098,
+      "median": 90.0,
+      "p75": 146.0,
+      "p90": 180.0,
+      "p95": 180.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.6123,
+      "2": 0.3324,
+      "3": 0.0489,
+      "4": 0.006,
+      "5": 0.0003,
+      "6": 0.0001
+    },
+    "expected_copies": 1.4499,
+    "expected_dupes": 0.4499,
+    "expected_tokens": 0.0,
+    "mean_pulls": 180.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 180.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "equal_180",
+    "budget": 180,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 1079577930,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 75.7419,
+      "median": 74.0,
+      "p75": 99.0,
+      "p90": 150.0,
+      "p95": 176.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.4788,
+      "2": 0.4174,
+      "3": 0.0911,
+      "4": 0.0115,
+      "5": 0.0011,
+      "6": 0.0001
+    },
+    "expected_copies": 1.639,
+    "expected_dupes": 0.639,
+    "expected_tokens": 0.0,
+    "mean_pulls": 180.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 180.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "equal_180",
+    "budget": 180,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 3715024065,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 104.7566,
+      "median": 90.0,
+      "p75": 147.0,
+      "p90": 180.0,
+      "p95": 180.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.6067,
+      "2": 0.338,
+      "3": 0.049,
+      "4": 0.0061,
+      "5": 0.0002
+    },
+    "expected_copies": 1.4551,
+    "expected_dupes": 0.4551,
+    "expected_tokens": 0.0,
+    "mean_pulls": 180.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 180.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "equal_180",
+    "budget": 180,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 3715024065,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 76.6865,
+      "median": 76.0,
+      "p75": 102.0,
+      "p90": 153.0,
+      "p95": 177.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.4799,
+      "2": 0.4135,
+      "3": 0.0932,
+      "4": 0.0121,
+      "5": 0.0012,
+      "6": 0.0001
+    },
+    "expected_copies": 1.6415,
+    "expected_dupes": 0.6415,
+    "expected_tokens": 0.0,
+    "mean_pulls": 180.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 180.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "equal_240",
+    "budget": 240,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 2056590929,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 104.4292,
+      "median": 90.0,
+      "p75": 146.0,
+      "p90": 180.0,
+      "p95": 180.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.3452,
+      "2": 0.4432,
+      "3": 0.1713,
+      "4": 0.0356,
+      "5": 0.0045,
+      "6": 0.0002
+    },
+    "expected_copies": 1.9116,
+    "expected_dupes": 0.9116,
+    "expected_tokens": 0.0,
+    "mean_pulls": 240.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 240.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "equal_240",
+    "budget": 240,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 2056590929,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 63.2074,
+      "median": 52.0,
+      "p75": 92.0,
+      "p90": 128.0,
+      "p95": 150.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.1453,
+      "2": 0.4913,
+      "3": 0.2836,
+      "4": 0.07,
+      "5": 0.0093,
+      "6": 0.0005
+    },
+    "expected_copies": 2.3082,
+    "expected_dupes": 1.3082,
+    "expected_tokens": 0.0,
+    "mean_pulls": 240.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 240.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "equal_240",
+    "budget": 240,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 3339987600,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 104.5888,
+      "median": 90.0,
+      "p75": 147.0,
+      "p90": 180.0,
+      "p95": 180.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.3518,
+      "2": 0.4435,
+      "3": 0.1667,
+      "4": 0.0333,
+      "5": 0.0044,
+      "6": 0.0003
+    },
+    "expected_copies": 1.8959,
+    "expected_dupes": 0.8959,
+    "expected_tokens": 0.0,
+    "mean_pulls": 240.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 240.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "equal_240",
+    "budget": 240,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 3339987600,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 62.8691,
+      "median": 52.0,
+      "p75": 90.0,
+      "p90": 125.0,
+      "p95": 147.04999999999927
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.1386,
+      "2": 0.4957,
+      "3": 0.2872,
+      "4": 0.0672,
+      "5": 0.0098,
+      "6": 0.0015
+    },
+    "expected_copies": 2.3184,
+    "expected_dupes": 1.3184,
+    "expected_tokens": 0.0,
+    "mean_pulls": 240.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 240.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "f2p_example",
+    "budget": 60,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 1788010607,
+    "trials": 10000,
+    "prob_at_least_one": 0.1785,
+    "probability_ci95": [
+      0.17111853053755527,
+      0.18612838041478974
+    ],
+    "first_copy_conditional": {
+      "n": 1785,
+      "mean": 30.528851540616248,
+      "median": 31.0,
+      "p75": 46.0,
+      "p90": 55.0,
+      "p95": 58.0
+    },
+    "censored_trials": 8215,
+    "copy_distribution": {
+      "0": 0.8215,
+      "1": 0.1647,
+      "2": 0.0127,
+      "3": 0.0009,
+      "4": 0.0001,
+      "5": 0.0001
+    },
+    "expected_copies": 0.1937,
+    "expected_dupes": 0.0152,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "f2p_example",
+    "budget": 60,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 1788010607,
+    "trials": 10000,
+    "prob_at_least_one": 0.5502,
+    "probability_ci95": [
+      0.5404322735072394,
+      0.5599291730563446
+    ],
+    "first_copy_conditional": {
+      "n": 5502,
+      "mean": 31.918211559432933,
+      "median": 30.0,
+      "p75": 35.0,
+      "p90": 50.0,
+      "p95": 54.0
+    },
+    "censored_trials": 4498,
+    "copy_distribution": {
+      "0": 0.4498,
+      "1": 0.5016,
+      "2": 0.0461,
+      "3": 0.0025
+    },
+    "expected_copies": 0.6013,
+    "expected_dupes": 0.0511,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "f2p_example",
+    "budget": 60,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 2859898362,
+    "trials": 10000,
+    "prob_at_least_one": 0.1767,
+    "probability_ci95": [
+      0.16934896201951938,
+      0.18429933132696008
+    ],
+    "first_copy_conditional": {
+      "n": 1767,
+      "mean": 30.099603848330503,
+      "median": 29.0,
+      "p75": 45.0,
+      "p90": 55.0,
+      "p95": 57.0
+    },
+    "censored_trials": 8233,
+    "copy_distribution": {
+      "0": 0.8233,
+      "1": 0.1615,
+      "2": 0.0145,
+      "3": 0.0007
+    },
+    "expected_copies": 0.1926,
+    "expected_dupes": 0.0159,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "f2p_example",
+    "budget": 60,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 2859898362,
+    "trials": 10000,
+    "prob_at_least_one": 0.552,
+    "probability_ci95": [
+      0.5422352047495445,
+      0.5617248594199054
+    ],
+    "first_copy_conditional": {
+      "n": 5520,
+      "mean": 32.01557971014493,
+      "median": 30.0,
+      "p75": 35.0,
+      "p90": 50.0,
+      "p95": 55.0
+    },
+    "censored_trials": 4480,
+    "copy_distribution": {
+      "0": 0.448,
+      "1": 0.5058,
+      "2": 0.044,
+      "3": 0.002,
+      "4": 0.0002
+    },
+    "expected_copies": 0.6006,
+    "expected_dupes": 0.0486,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "monthly_example",
+    "budget": 80,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 1908601667,
+    "trials": 10000,
+    "prob_at_least_one": 0.2344,
+    "probability_ci95": [
+      0.2262000950437709,
+      0.24280388489073249
+    ],
+    "first_copy_conditional": {
+      "n": 2344,
+      "mean": 39.78839590443686,
+      "median": 39.0,
+      "p75": 60.0,
+      "p90": 71.0,
+      "p95": 76.0
+    },
+    "censored_trials": 7656,
+    "copy_distribution": {
+      "0": 0.7656,
+      "1": 0.208,
+      "2": 0.0244,
+      "3": 0.002
+    },
+    "expected_copies": 0.2628,
+    "expected_dupes": 0.0284,
+    "expected_tokens": 0.0,
+    "mean_pulls": 80.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 80.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "monthly_example",
+    "budget": 80,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 1908601667,
+    "trials": 10000,
+    "prob_at_least_one": 0.6848,
+    "probability_ci95": [
+      0.6756246049559699,
+      0.6938334692462279
+    ],
+    "first_copy_conditional": {
+      "n": 6848,
+      "mean": 27.630110981308412,
+      "median": 13.0,
+      "p75": 45.0,
+      "p90": 66.0,
+      "p95": 74.0
+    },
+    "censored_trials": 3152,
+    "copy_distribution": {
+      "0": 0.3152,
+      "1": 0.5819,
+      "2": 0.0927,
+      "3": 0.0097,
+      "4": 0.0005
+    },
+    "expected_copies": 0.7984,
+    "expected_dupes": 0.1136,
+    "expected_tokens": 0.0,
+    "mean_pulls": 80.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 80.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "monthly_example",
+    "budget": 80,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 726301638,
+    "trials": 10000,
+    "prob_at_least_one": 0.225,
+    "probability_ci95": [
+      0.21692202654547366,
+      0.23328917255839848
+    ],
+    "first_copy_conditional": {
+      "n": 2250,
+      "mean": 40.724444444444444,
+      "median": 41.0,
+      "p75": 61.0,
+      "p90": 72.0,
+      "p95": 76.0
+    },
+    "censored_trials": 7750,
+    "copy_distribution": {
+      "0": 0.775,
+      "1": 0.1982,
+      "2": 0.0246,
+      "3": 0.0021,
+      "4": 0.0001
+    },
+    "expected_copies": 0.2541,
+    "expected_dupes": 0.0291,
+    "expected_tokens": 0.0,
+    "mean_pulls": 80.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 80.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "monthly_example",
+    "budget": 80,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 726301638,
+    "trials": 10000,
+    "prob_at_least_one": 0.6779,
+    "probability_ci95": [
+      0.6686746499692254,
+      0.6869887234104878
+    ],
+    "first_copy_conditional": {
+      "n": 6779,
+      "mean": 27.1246496533412,
+      "median": 13.0,
+      "p75": 44.0,
+      "p90": 65.0,
+      "p95": 72.0
+    },
+    "censored_trials": 3221,
+    "copy_distribution": {
+      "0": 0.3221,
+      "1": 0.5734,
+      "2": 0.0943,
+      "3": 0.0097,
+      "4": 0.0005
+    },
+    "expected_copies": 0.7931,
+    "expected_dupes": 0.1152,
+    "expected_tokens": 0.0,
+    "mean_pulls": 80.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 80.0
+  },
+  {
+    "game": "HSR",
+    "variant": "published_baseline",
+    "scenario": "uncensored_first_copy",
+    "seed": 2584016318,
+    "first_copy_uncensored": {
+      "n": 10000,
+      "mean": 105.2024,
+      "median": 90.0,
+      "p75": 150.0,
+      "p90": 180.0,
+      "p95": 180.0
+    }
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "equal_30",
+    "budget": 30,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 4074852312,
+    "trials": 10000,
+    "prob_at_least_one": 0.112,
+    "probability_ci95": [
+      0.1059673135711643,
+      0.11833066916448072
+    ],
+    "first_copy_conditional": {
+      "n": 1120,
+      "mean": 15.191964285714286,
+      "median": 15.0,
+      "p75": 23.0,
+      "p90": 27.0,
+      "p95": 29.0
+    },
+    "censored_trials": 8880,
+    "copy_distribution": {
+      "0": 0.888,
+      "1": 0.106,
+      "2": 0.0058,
+      "3": 0.0002
+    },
+    "expected_copies": 0.1182,
+    "expected_dupes": 0.0062,
+    "expected_tokens": 0.0,
+    "mean_pulls": 30.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 30.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "equal_30",
+    "budget": 30,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 4074852312,
+    "trials": 10000,
+    "prob_at_least_one": 0.1115,
+    "probability_ci95": [
+      0.10547957152641463,
+      0.11781879520760108
+    ],
+    "first_copy_conditional": {
+      "n": 1115,
+      "mean": 15.069058295964126,
+      "median": 15.0,
+      "p75": 23.0,
+      "p90": 28.0,
+      "p95": 29.0
+    },
+    "censored_trials": 8885,
+    "copy_distribution": {
+      "0": 0.8885,
+      "1": 0.1058,
+      "2": 0.0053,
+      "3": 0.0004
+    },
+    "expected_copies": 0.1176,
+    "expected_dupes": 0.0061,
+    "expected_tokens": 0.0,
+    "mean_pulls": 30.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 30.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "equal_30",
+    "budget": 30,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 3205241267,
+    "trials": 10000,
+    "prob_at_least_one": 0.1446,
+    "probability_ci95": [
+      0.13784330931237446,
+      0.15162963672950244
+    ],
+    "first_copy_conditional": {
+      "n": 1446,
+      "mean": 19.739280774550483,
+      "median": 19.0,
+      "p75": 29.0,
+      "p90": 36.0,
+      "p95": 39.0
+    },
+    "censored_trials": 8554,
+    "copy_distribution": {
+      "0": 0.8554,
+      "1": 0.1323,
+      "2": 0.012,
+      "3": 0.0003
+    },
+    "expected_copies": 0.1572,
+    "expected_dupes": 0.0126,
+    "expected_tokens": 0.0,
+    "mean_pulls": 40.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 30.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "equal_30",
+    "budget": 30,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 3205241267,
+    "trials": 10000,
+    "prob_at_least_one": 0.149,
+    "probability_ci95": [
+      0.1421556161442609,
+      0.15611395071195402
+    ],
+    "first_copy_conditional": {
+      "n": 1490,
+      "mean": 19.58993288590604,
+      "median": 19.0,
+      "p75": 29.0,
+      "p90": 36.0,
+      "p95": 38.0
+    },
+    "censored_trials": 8510,
+    "copy_distribution": {
+      "0": 0.851,
+      "1": 0.137,
+      "2": 0.0114,
+      "3": 0.0006
+    },
+    "expected_copies": 0.1616,
+    "expected_dupes": 0.0126,
+    "expected_tokens": 0.0,
+    "mean_pulls": 40.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 30.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "equal_60",
+    "budget": 60,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 1304481603,
+    "trials": 10000,
+    "prob_at_least_one": 0.2152,
+    "probability_ci95": [
+      0.2072554788484717,
+      0.22336324662346566
+    ],
+    "first_copy_conditional": {
+      "n": 2152,
+      "mean": 29.055762081784387,
+      "median": 29.0,
+      "p75": 44.0,
+      "p90": 54.0,
+      "p95": 57.0
+    },
+    "censored_trials": 7848,
+    "copy_distribution": {
+      "0": 0.7848,
+      "1": 0.1904,
+      "2": 0.0227,
+      "3": 0.0019,
+      "4": 0.0002
+    },
+    "expected_copies": 0.2423,
+    "expected_dupes": 0.0271,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 50.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "equal_60",
+    "budget": 60,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 1304481603,
+    "trials": 10000,
+    "prob_at_least_one": 0.4841,
+    "probability_ci95": [
+      0.474313120772763,
+      0.49389909037542434
+    ],
+    "first_copy_conditional": {
+      "n": 4841,
+      "mean": 30.547200991530676,
+      "median": 30.0,
+      "p75": 30.0,
+      "p90": 49.0,
+      "p95": 55.0
+    },
+    "censored_trials": 5159,
+    "copy_distribution": {
+      "0": 0.5159,
+      "1": 0.4279,
+      "2": 0.0519,
+      "3": 0.0039,
+      "4": 0.0004
+    },
+    "expected_copies": 0.545,
+    "expected_dupes": 0.0609,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 50.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "equal_60",
+    "budget": 60,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 2726751603,
+    "trials": 10000,
+    "prob_at_least_one": 0.2426,
+    "probability_ci95": [
+      0.2342983862906336,
+      0.2510992960705907
+    ],
+    "first_copy_conditional": {
+      "n": 2426,
+      "mean": 33.53833470733718,
+      "median": 33.0,
+      "p75": 50.0,
+      "p90": 62.0,
+      "p95": 67.0
+    },
+    "censored_trials": 7574,
+    "copy_distribution": {
+      "0": 0.7574,
+      "1": 0.2089,
+      "2": 0.0315,
+      "3": 0.0021,
+      "4": 0.0001
+    },
+    "expected_copies": 0.2786,
+    "expected_dupes": 0.036,
+    "expected_tokens": 0.0,
+    "mean_pulls": 70.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "equal_60",
+    "budget": 60,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 2726751603,
+    "trials": 10000,
+    "prob_at_least_one": 0.581,
+    "probability_ci95": [
+      0.571300331253476,
+      0.5906374610104742
+    ],
+    "first_copy_conditional": {
+      "n": 5810,
+      "mean": 30.76643717728055,
+      "median": 20.0,
+      "p75": 44.0,
+      "p90": 66.0,
+      "p95": 73.0
+    },
+    "censored_trials": 4190,
+    "copy_distribution": {
+      "0": 0.419,
+      "1": 0.4748,
+      "2": 0.0963,
+      "3": 0.0093,
+      "4": 0.0006
+    },
+    "expected_copies": 0.6977,
+    "expected_dupes": 0.1167,
+    "expected_tokens": 0.0,
+    "mean_pulls": 80.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "equal_90",
+    "budget": 90,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 2114242019,
+    "trials": 10000,
+    "prob_at_least_one": 0.554,
+    "probability_ci95": [
+      0.5442386130112687,
+      0.5637199151646982
+    ],
+    "first_copy_conditional": {
+      "n": 5540,
+      "mean": 64.74638989169675,
+      "median": 82.0,
+      "p75": 90.0,
+      "p90": 90.0,
+      "p95": 90.0
+    },
+    "censored_trials": 4460,
+    "copy_distribution": {
+      "0": 0.446,
+      "1": 0.4914,
+      "2": 0.0567,
+      "3": 0.0053,
+      "4": 0.0006
+    },
+    "expected_copies": 0.6231,
+    "expected_dupes": 0.0691,
+    "expected_tokens": 0.0,
+    "mean_pulls": 90.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 80.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "equal_90",
+    "budget": 90,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 2114242019,
+    "trials": 10000,
+    "prob_at_least_one": 0.5776,
+    "probability_ci95": [
+      0.5678909386048104,
+      0.5872494648480605
+    ],
+    "first_copy_conditional": {
+      "n": 5776,
+      "mean": 53.82115650969529,
+      "median": 56.0,
+      "p75": 88.0,
+      "p90": 90.0,
+      "p95": 90.0
+    },
+    "censored_trials": 4224,
+    "copy_distribution": {
+      "0": 0.4224,
+      "1": 0.4931,
+      "2": 0.0762,
+      "3": 0.0081,
+      "4": 0.0002
+    },
+    "expected_copies": 0.6706,
+    "expected_dupes": 0.093,
+    "expected_tokens": 0.0,
+    "mean_pulls": 90.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 70.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "equal_90",
+    "budget": 90,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 1147627710,
+    "trials": 10000,
+    "prob_at_least_one": 0.5785,
+    "probability_ci95": [
+      0.5687933791159687,
+      0.5881463331398351
+    ],
+    "first_copy_conditional": {
+      "n": 5785,
+      "mean": 65.75868625756266,
+      "median": 86.0,
+      "p75": 90.0,
+      "p90": 90.0,
+      "p95": 90.0
+    },
+    "censored_trials": 4215,
+    "copy_distribution": {
+      "0": 0.4215,
+      "1": 0.4897,
+      "2": 0.0807,
+      "3": 0.0076,
+      "4": 0.0004,
+      "5": 0.0001
+    },
+    "expected_copies": 0.676,
+    "expected_dupes": 0.0975,
+    "expected_tokens": 0.0,
+    "mean_pulls": 100.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 90.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "equal_90",
+    "budget": 90,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 1147627710,
+    "trials": 10000,
+    "prob_at_least_one": 0.6421,
+    "probability_ci95": [
+      0.6326513549732323,
+      0.6514395126898215
+    ],
+    "first_copy_conditional": {
+      "n": 6421,
+      "mean": 56.25182993303224,
+      "median": 63.0,
+      "p75": 80.0,
+      "p90": 89.0,
+      "p95": 99.0
+    },
+    "censored_trials": 3579,
+    "copy_distribution": {
+      "0": 0.3579,
+      "1": 0.4817,
+      "2": 0.1388,
+      "3": 0.0193,
+      "4": 0.0021,
+      "5": 0.0002
+    },
+    "expected_copies": 0.8266,
+    "expected_dupes": 0.1845,
+    "expected_tokens": 0.0,
+    "mean_pulls": 110.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 90.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "equal_120",
+    "budget": 120,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 2483435858,
+    "trials": 10000,
+    "prob_at_least_one": 0.637,
+    "probability_ci95": [
+      0.627524277301489,
+      0.6463705071449456
+    ],
+    "first_copy_conditional": {
+      "n": 6370,
+      "mean": 68.92354788069073,
+      "median": 90.0,
+      "p75": 90.0,
+      "p90": 95.0,
+      "p95": 108.0
+    },
+    "censored_trials": 3630,
+    "copy_distribution": {
+      "0": 0.363,
+      "1": 0.4817,
+      "2": 0.1353,
+      "3": 0.0184,
+      "4": 0.0014,
+      "5": 0.0002
+    },
+    "expected_copies": 0.8141,
+    "expected_dupes": 0.1771,
+    "expected_tokens": 0.0,
+    "mean_pulls": 120.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 110.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "equal_120",
+    "budget": 120,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 2483435858,
+    "trials": 10000,
+    "prob_at_least_one": 0.6803,
+    "probability_ci95": [
+      0.6710917644619921,
+      0.6893697657255419
+    ],
+    "first_copy_conditional": {
+      "n": 6803,
+      "mean": 55.43774805232985,
+      "median": 60.0,
+      "p75": 74.0,
+      "p90": 96.0,
+      "p95": 108.0
+    },
+    "censored_trials": 3197,
+    "copy_distribution": {
+      "0": 0.3197,
+      "1": 0.4788,
+      "2": 0.1733,
+      "3": 0.025,
+      "4": 0.0031,
+      "5": 0.0001
+    },
+    "expected_copies": 0.9133,
+    "expected_dupes": 0.233,
+    "expected_tokens": 0.0,
+    "mean_pulls": 120.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 100.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "equal_120",
+    "budget": 120,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 3210783261,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 92.3226,
+      "median": 90.0,
+      "p75": 130.0,
+      "p90": 130.0,
+      "p95": 130.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.8135,
+      "2": 0.1587,
+      "3": 0.0238,
+      "4": 0.0037,
+      "5": 0.0003
+    },
+    "expected_copies": 1.2186,
+    "expected_dupes": 0.2186,
+    "expected_tokens": 0.0,
+    "mean_pulls": 130.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 120.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "equal_120",
+    "budget": 120,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 3210783261,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 83.6562,
+      "median": 90.0,
+      "p75": 130.0,
+      "p90": 130.0,
+      "p95": 130.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.7074,
+      "2": 0.2417,
+      "3": 0.0436,
+      "4": 0.0068,
+      "5": 0.0005
+    },
+    "expected_copies": 1.3513,
+    "expected_dupes": 0.3513,
+    "expected_tokens": 0.0,
+    "mean_pulls": 140.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 120.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "equal_180",
+    "budget": 180,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 1843101495,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 91.4729,
+      "median": 90.0,
+      "p75": 130.0,
+      "p90": 130.0,
+      "p95": 130.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.5443,
+      "2": 0.3562,
+      "3": 0.0846,
+      "4": 0.0131,
+      "5": 0.0016,
+      "6": 0.0002
+    },
+    "expected_copies": 1.5721,
+    "expected_dupes": 0.5721,
+    "expected_tokens": 0.0,
+    "mean_pulls": 180.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 170.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "equal_180",
+    "budget": 180,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 1843101495,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 75.7364,
+      "median": 78.0,
+      "p75": 130.0,
+      "p90": 130.0,
+      "p95": 130.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.498,
+      "2": 0.3612,
+      "3": 0.1186,
+      "4": 0.019,
+      "5": 0.0029,
+      "6": 0.0003
+    },
+    "expected_copies": 1.6685,
+    "expected_dupes": 0.6685,
+    "expected_tokens": 0.0,
+    "mean_pulls": 180.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 160.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "equal_180",
+    "budget": 180,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 1807795135,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 91.3818,
+      "median": 90.0,
+      "p75": 130.0,
+      "p90": 130.0,
+      "p95": 130.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.5166,
+      "2": 0.3651,
+      "3": 0.1009,
+      "4": 0.0158,
+      "5": 0.0012,
+      "6": 0.0003,
+      "7": 0.0001
+    },
+    "expected_copies": 1.6212,
+    "expected_dupes": 0.6212,
+    "expected_tokens": 0.0,
+    "mean_pulls": 190.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 180.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "equal_180",
+    "budget": 180,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 1807795135,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 74.5783,
+      "median": 72.0,
+      "p75": 130.0,
+      "p90": 130.0,
+      "p95": 130.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.4147,
+      "2": 0.3861,
+      "3": 0.1572,
+      "4": 0.0351,
+      "5": 0.0065,
+      "6": 0.0004
+    },
+    "expected_copies": 1.8338,
+    "expected_dupes": 0.8338,
+    "expected_tokens": 0.0,
+    "mean_pulls": 200.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 180.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "equal_240",
+    "budget": 240,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 650419918,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 91.3878,
+      "median": 90.0,
+      "p75": 130.0,
+      "p90": 130.0,
+      "p95": 130.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.2888,
+      "2": 0.4444,
+      "3": 0.2026,
+      "4": 0.0536,
+      "5": 0.0092,
+      "6": 0.0011,
+      "7": 0.0003
+    },
+    "expected_copies": 2.0545,
+    "expected_dupes": 1.0545,
+    "expected_tokens": 0.0,
+    "mean_pulls": 240.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 230.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "equal_240",
+    "budget": 240,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 650419918,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 75.7637,
+      "median": 74.0,
+      "p75": 130.0,
+      "p90": 130.0,
+      "p95": 130.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.2454,
+      "2": 0.4252,
+      "3": 0.2374,
+      "4": 0.0734,
+      "5": 0.0162,
+      "6": 0.002,
+      "7": 0.0004
+    },
+    "expected_copies": 2.1974,
+    "expected_dupes": 1.1974,
+    "expected_tokens": 0.0,
+    "mean_pulls": 240.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 220.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "equal_240",
+    "budget": 240,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 982532350,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 91.4188,
+      "median": 90.0,
+      "p75": 130.0,
+      "p90": 130.0,
+      "p95": 130.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.2555,
+      "2": 0.4217,
+      "3": 0.2446,
+      "4": 0.0642,
+      "5": 0.0118,
+      "6": 0.0018,
+      "7": 0.0003,
+      "8": 0.0001
+    },
+    "expected_copies": 2.1622,
+    "expected_dupes": 1.1622,
+    "expected_tokens": 1.0,
+    "mean_pulls": 250.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 240.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "equal_240",
+    "budget": 240,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 982532350,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 77.9089,
+      "median": 77.0,
+      "p75": 130.0,
+      "p90": 130.0,
+      "p95": 130.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.1947,
+      "2": 0.4055,
+      "3": 0.2757,
+      "4": 0.0974,
+      "5": 0.0226,
+      "6": 0.0031,
+      "7": 0.0009,
+      "8": 0.0001
+    },
+    "expected_copies": 2.3611,
+    "expected_dupes": 1.3611,
+    "expected_tokens": 1.0,
+    "mean_pulls": 260.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 240.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "f2p_example",
+    "budget": 60,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 1193431242,
+    "trials": 10000,
+    "prob_at_least_one": 0.216,
+    "probability_ci95": [
+      0.20804433525730787,
+      0.2241737758172364
+    ],
+    "first_copy_conditional": {
+      "n": 2160,
+      "mean": 29.05787037037037,
+      "median": 28.0,
+      "p75": 44.0,
+      "p90": 53.0,
+      "p95": 57.0
+    },
+    "censored_trials": 7840,
+    "copy_distribution": {
+      "0": 0.784,
+      "1": 0.1909,
+      "2": 0.0228,
+      "3": 0.0021,
+      "4": 0.0001,
+      "5": 0.0001
+    },
+    "expected_copies": 0.2437,
+    "expected_dupes": 0.0277,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 50.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "f2p_example",
+    "budget": 60,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 1193431242,
+    "trials": 10000,
+    "prob_at_least_one": 0.4951,
+    "probability_ci95": [
+      0.4853044137350311,
+      0.5048993494490014
+    ],
+    "first_copy_conditional": {
+      "n": 4951,
+      "mean": 30.1737022823672,
+      "median": 30.0,
+      "p75": 30.0,
+      "p90": 49.0,
+      "p95": 55.0
+    },
+    "censored_trials": 5049,
+    "copy_distribution": {
+      "0": 0.5049,
+      "1": 0.4418,
+      "2": 0.0504,
+      "3": 0.0028,
+      "4": 0.0001
+    },
+    "expected_copies": 0.5514,
+    "expected_dupes": 0.0563,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 50.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "f2p_example",
+    "budget": 60,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 1985358557,
+    "trials": 10000,
+    "prob_at_least_one": 0.2422,
+    "probability_ci95": [
+      0.23390324952645192,
+      0.2506947400334689
+    ],
+    "first_copy_conditional": {
+      "n": 2422,
+      "mean": 33.58257638315442,
+      "median": 33.0,
+      "p75": 50.0,
+      "p90": 62.0,
+      "p95": 66.0
+    },
+    "censored_trials": 7578,
+    "copy_distribution": {
+      "0": 0.7578,
+      "1": 0.2112,
+      "2": 0.0286,
+      "3": 0.0021,
+      "4": 0.0003
+    },
+    "expected_copies": 0.2759,
+    "expected_dupes": 0.0337,
+    "expected_tokens": 0.0,
+    "mean_pulls": 70.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "f2p_example",
+    "budget": 60,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 1985358557,
+    "trials": 10000,
+    "prob_at_least_one": 0.5663,
+    "probability_ci95": [
+      0.5565630887490258,
+      0.5759859930670226
+    ],
+    "first_copy_conditional": {
+      "n": 5663,
+      "mean": 30.703337453646476,
+      "median": 20.0,
+      "p75": 44.0,
+      "p90": 65.0,
+      "p95": 72.0
+    },
+    "censored_trials": 4337,
+    "copy_distribution": {
+      "0": 0.4337,
+      "1": 0.4632,
+      "2": 0.0925,
+      "3": 0.0098,
+      "4": 0.0007,
+      "5": 0.0001
+    },
+    "expected_copies": 0.6809,
+    "expected_dupes": 0.1146,
+    "expected_tokens": 0.0,
+    "mean_pulls": 80.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "monthly_example",
+    "budget": 80,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 2015254125,
+    "trials": 10000,
+    "prob_at_least_one": 0.2739,
+    "probability_ci95": [
+      0.2652474473750738,
+      0.282726196688146
+    ],
+    "first_copy_conditional": {
+      "n": 2739,
+      "mean": 38.87988316903979,
+      "median": 38.0,
+      "p75": 58.0,
+      "p90": 71.0,
+      "p95": 75.0
+    },
+    "censored_trials": 7261,
+    "copy_distribution": {
+      "0": 0.7261,
+      "1": 0.2329,
+      "2": 0.0371,
+      "3": 0.0037,
+      "4": 0.0002
+    },
+    "expected_copies": 0.319,
+    "expected_dupes": 0.0451,
+    "expected_tokens": 0.0,
+    "mean_pulls": 80.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 70.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "monthly_example",
+    "budget": 80,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 2015254125,
+    "trials": 10000,
+    "prob_at_least_one": 0.5887,
+    "probability_ci95": [
+      0.57902334775012,
+      0.5983085309389219
+    ],
+    "first_copy_conditional": {
+      "n": 5887,
+      "mean": 26.126719891285884,
+      "median": 10.0,
+      "p75": 44.0,
+      "p90": 65.0,
+      "p95": 73.0
+    },
+    "censored_trials": 4113,
+    "copy_distribution": {
+      "0": 0.4113,
+      "1": 0.4765,
+      "2": 0.0991,
+      "3": 0.0124,
+      "4": 0.0007
+    },
+    "expected_copies": 0.7147,
+    "expected_dupes": 0.126,
+    "expected_tokens": 0.0,
+    "mean_pulls": 80.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "monthly_example",
+    "budget": 80,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 2997155419,
+    "trials": 10000,
+    "prob_at_least_one": 0.5582,
+    "probability_ci95": [
+      0.5484462897512049,
+      0.5679090128384484
+    ],
+    "first_copy_conditional": {
+      "n": 5582,
+      "mean": 63.79989251164457,
+      "median": 79.0,
+      "p75": 90.0,
+      "p90": 90.0,
+      "p95": 90.0
+    },
+    "censored_trials": 4418,
+    "copy_distribution": {
+      "0": 0.4418,
+      "1": 0.4944,
+      "2": 0.0576,
+      "3": 0.0053,
+      "4": 0.0009
+    },
+    "expected_copies": 0.6291,
+    "expected_dupes": 0.0709,
+    "expected_tokens": 0.0,
+    "mean_pulls": 90.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 80.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "monthly_example",
+    "budget": 80,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 2997155419,
+    "trials": 10000,
+    "prob_at_least_one": 0.5986,
+    "probability_ci95": [
+      0.5889565243279478,
+      0.6081677511933548
+    ],
+    "first_copy_conditional": {
+      "n": 5986,
+      "mean": 56.0790177079853,
+      "median": 60.0,
+      "p75": 90.0,
+      "p90": 90.0,
+      "p95": 91.0
+    },
+    "censored_trials": 4014,
+    "copy_distribution": {
+      "0": 0.4014,
+      "1": 0.4833,
+      "2": 0.1019,
+      "3": 0.012,
+      "4": 0.0013,
+      "5": 0.0001
+    },
+    "expected_copies": 0.7288,
+    "expected_dupes": 0.1302,
+    "expected_tokens": 0.0,
+    "mean_pulls": 100.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 80.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "published_baseline",
+    "scenario": "uncensored_first_copy",
+    "seed": 108625438,
+    "first_copy_uncensored": {
+      "n": 10000,
+      "mean": 90.8129,
+      "median": 90.0,
+      "p75": 130.0,
+      "p90": 130.0,
+      "p95": 130.0
+    }
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "equal_30",
+    "budget": 30,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 505921113,
+    "trials": 10000,
+    "prob_at_least_one": 0.0887,
+    "probability_ci95": [
+      0.08328439209000255,
+      0.09443148496971601
+    ],
+    "first_copy_conditional": {
+      "n": 887,
+      "mean": 15.217587373167982,
+      "median": 15.0,
+      "p75": 23.0,
+      "p90": 27.0,
+      "p95": 29.0
+    },
+    "censored_trials": 9113,
+    "copy_distribution": {
+      "0": 0.9113,
+      "1": 0.0849,
+      "2": 0.0038
+    },
+    "expected_copies": 0.0925,
+    "expected_dupes": 0.0038,
+    "expected_tokens": 0.0,
+    "mean_pulls": 30.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 30.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "equal_30",
+    "budget": 30,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 505921113,
+    "trials": 10000,
+    "prob_at_least_one": 0.0963,
+    "probability_ci95": [
+      0.09067211494757596,
+      0.10223792533690831
+    ],
+    "first_copy_conditional": {
+      "n": 963,
+      "mean": 15.510903426791277,
+      "median": 16.0,
+      "p75": 23.0,
+      "p90": 27.0,
+      "p95": 29.0
+    },
+    "censored_trials": 9037,
+    "copy_distribution": {
+      "0": 0.9037,
+      "1": 0.0916,
+      "2": 0.0045,
+      "3": 0.0002
+    },
+    "expected_copies": 0.1012,
+    "expected_dupes": 0.0049,
+    "expected_tokens": 0.0,
+    "mean_pulls": 30.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 30.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "equal_30",
+    "budget": 30,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 743037693,
+    "trials": 10000,
+    "prob_at_least_one": 0.0909,
+    "probability_ci95": [
+      0.08542173884148005,
+      0.09669244862540752
+    ],
+    "first_copy_conditional": {
+      "n": 909,
+      "mean": 15.337733773377337,
+      "median": 15.0,
+      "p75": 23.0,
+      "p90": 27.0,
+      "p95": 29.0
+    },
+    "censored_trials": 9091,
+    "copy_distribution": {
+      "0": 0.9091,
+      "1": 0.0876,
+      "2": 0.0033
+    },
+    "expected_copies": 0.0942,
+    "expected_dupes": 0.0033,
+    "expected_tokens": 0.0,
+    "mean_pulls": 30.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 30.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "equal_30",
+    "budget": 30,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 743037693,
+    "trials": 10000,
+    "prob_at_least_one": 0.0938,
+    "probability_ci95": [
+      0.08824066821768085,
+      0.09967129205865681
+    ],
+    "first_copy_conditional": {
+      "n": 938,
+      "mean": 15.160980810234541,
+      "median": 15.0,
+      "p75": 22.0,
+      "p90": 27.0,
+      "p95": 29.0
+    },
+    "censored_trials": 9062,
+    "copy_distribution": {
+      "0": 0.9062,
+      "1": 0.0892,
+      "2": 0.0044,
+      "3": 0.0002
+    },
+    "expected_copies": 0.0986,
+    "expected_dupes": 0.0048,
+    "expected_tokens": 0.0,
+    "mean_pulls": 30.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 30.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "equal_60",
+    "budget": 60,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 3377757264,
+    "trials": 10000,
+    "prob_at_least_one": 0.1775,
+    "probability_ci95": [
+      0.17013540183078724,
+      0.18511227711829914
+    ],
+    "first_copy_conditional": {
+      "n": 1775,
+      "mean": 29.56281690140845,
+      "median": 29.0,
+      "p75": 44.0,
+      "p90": 53.600000000000136,
+      "p95": 57.0
+    },
+    "censored_trials": 8225,
+    "copy_distribution": {
+      "0": 0.8225,
+      "1": 0.1607,
+      "2": 0.0157,
+      "3": 0.001,
+      "4": 0.0001
+    },
+    "expected_copies": 0.1955,
+    "expected_dupes": 0.018,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "equal_60",
+    "budget": 60,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 3377757264,
+    "trials": 10000,
+    "prob_at_least_one": 0.603,
+    "probability_ci95": [
+      0.5933725746652092,
+      0.6125483216704313
+    ],
+    "first_copy_conditional": {
+      "n": 6030,
+      "mean": 24.992371475953565,
+      "median": 19.0,
+      "p75": 32.0,
+      "p90": 49.0,
+      "p95": 55.0
+    },
+    "censored_trials": 3970,
+    "copy_distribution": {
+      "0": 0.397,
+      "1": 0.5395,
+      "2": 0.0596,
+      "3": 0.0038,
+      "4": 0.0001
+    },
+    "expected_copies": 0.6705,
+    "expected_dupes": 0.0675,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "equal_60",
+    "budget": 60,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 368166709,
+    "trials": 10000,
+    "prob_at_least_one": 0.1904,
+    "probability_ci95": [
+      0.18282429992492732,
+      0.19821347186619565
+    ],
+    "first_copy_conditional": {
+      "n": 1904,
+      "mean": 30.071428571428573,
+      "median": 30.0,
+      "p75": 45.25,
+      "p90": 54.0,
+      "p95": 58.0
+    },
+    "censored_trials": 8096,
+    "copy_distribution": {
+      "0": 0.8096,
+      "1": 0.1752,
+      "2": 0.0145,
+      "3": 0.0007
+    },
+    "expected_copies": 0.2063,
+    "expected_dupes": 0.0159,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "equal_60",
+    "budget": 60,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 368166709,
+    "trials": 10000,
+    "prob_at_least_one": 0.6069,
+    "probability_ci95": [
+      0.5972874776413506,
+      0.6164304235069986
+    ],
+    "first_copy_conditional": {
+      "n": 6069,
+      "mean": 24.826660075795022,
+      "median": 19.0,
+      "p75": 32.0,
+      "p90": 48.0,
+      "p95": 54.0
+    },
+    "censored_trials": 3931,
+    "copy_distribution": {
+      "0": 0.3931,
+      "1": 0.5449,
+      "2": 0.0586,
+      "3": 0.0034
+    },
+    "expected_copies": 0.6723,
+    "expected_dupes": 0.0654,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "equal_90",
+    "budget": 90,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 751652519,
+    "trials": 10000,
+    "prob_at_least_one": 0.5871,
+    "probability_ci95": [
+      0.5774183651947283,
+      0.5967147422890996
+    ],
+    "first_copy_conditional": {
+      "n": 5871,
+      "mean": 63.74961676034747,
+      "median": 76.0,
+      "p75": 79.0,
+      "p90": 82.0,
+      "p95": 84.0
+    },
+    "censored_trials": 4129,
+    "copy_distribution": {
+      "0": 0.4129,
+      "1": 0.5326,
+      "2": 0.051,
+      "3": 0.0034,
+      "4": 0.0001
+    },
+    "expected_copies": 0.6452,
+    "expected_dupes": 0.0581,
+    "expected_tokens": 0.0,
+    "mean_pulls": 90.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 90.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "equal_90",
+    "budget": 90,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 751652519,
+    "trials": 10000,
+    "prob_at_least_one": 0.809,
+    "probability_ci95": [
+      0.8011775062805077,
+      0.8165851827264142
+    ],
+    "first_copy_conditional": {
+      "n": 8090,
+      "mean": 49.86699629171817,
+      "median": 61.0,
+      "p75": 67.0,
+      "p90": 72.0,
+      "p95": 78.0
+    },
+    "censored_trials": 1910,
+    "copy_distribution": {
+      "0": 0.191,
+      "1": 0.6817,
+      "2": 0.1191,
+      "3": 0.008,
+      "4": 0.0002
+    },
+    "expected_copies": 0.9447,
+    "expected_dupes": 0.1357,
+    "expected_tokens": 0.0,
+    "mean_pulls": 90.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 90.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "equal_90",
+    "budget": 90,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 2723297263,
+    "trials": 10000,
+    "prob_at_least_one": 0.5993,
+    "probability_ci95": [
+      0.5896590238338545,
+      0.6088647140897293
+    ],
+    "first_copy_conditional": {
+      "n": 5993,
+      "mean": 63.75070916068747,
+      "median": 76.0,
+      "p75": 79.0,
+      "p90": 82.0,
+      "p95": 84.0
+    },
+    "censored_trials": 4007,
+    "copy_distribution": {
+      "0": 0.4007,
+      "1": 0.5385,
+      "2": 0.0572,
+      "3": 0.0035,
+      "4": 0.0001
+    },
+    "expected_copies": 0.6638,
+    "expected_dupes": 0.0645,
+    "expected_tokens": 0.0,
+    "mean_pulls": 90.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 90.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "equal_90",
+    "budget": 90,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 2723297263,
+    "trials": 10000,
+    "prob_at_least_one": 0.8006,
+    "probability_ci95": [
+      0.7926542006400249,
+      0.8083149395395243
+    ],
+    "first_copy_conditional": {
+      "n": 8006,
+      "mean": 49.40332250811891,
+      "median": 61.0,
+      "p75": 67.0,
+      "p90": 72.0,
+      "p95": 77.0
+    },
+    "censored_trials": 1994,
+    "copy_distribution": {
+      "0": 0.1994,
+      "1": 0.6793,
+      "2": 0.113,
+      "3": 0.0079,
+      "4": 0.0004
+    },
+    "expected_copies": 0.9306,
+    "expected_dupes": 0.13,
+    "expected_tokens": 0.0,
+    "mean_pulls": 90.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 90.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "equal_120",
+    "budget": 120,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 1989505032,
+    "trials": 10000,
+    "prob_at_least_one": 0.7044,
+    "probability_ci95": [
+      0.695379332750782,
+      0.7132636887152854
+    ],
+    "first_copy_conditional": {
+      "n": 7044,
+      "mean": 70.36272004542873,
+      "median": 77.0,
+      "p75": 81.0,
+      "p90": 101.0,
+      "p95": 110.0
+    },
+    "censored_trials": 2956,
+    "copy_distribution": {
+      "0": 0.2956,
+      "1": 0.5582,
+      "2": 0.1312,
+      "3": 0.014,
+      "4": 0.0009,
+      "5": 0.0001
+    },
+    "expected_copies": 0.8667,
+    "expected_dupes": 0.1623,
+    "expected_tokens": 0.0,
+    "mean_pulls": 120.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 120.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "equal_120",
+    "budget": 120,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 1989505032,
+    "trials": 10000,
+    "prob_at_least_one": 0.935,
+    "probability_ci95": [
+      0.929999183396685,
+      0.9396667380208263
+    ],
+    "first_copy_conditional": {
+      "n": 9350,
+      "mean": 49.334117647058825,
+      "median": 38.0,
+      "p75": 67.0,
+      "p90": 106.0,
+      "p95": 113.0
+    },
+    "censored_trials": 650,
+    "copy_distribution": {
+      "0": 0.065,
+      "1": 0.5558,
+      "2": 0.3408,
+      "3": 0.0354,
+      "4": 0.0029,
+      "5": 0.0001
+    },
+    "expected_copies": 1.3557,
+    "expected_dupes": 0.4207,
+    "expected_tokens": 0.0,
+    "mean_pulls": 120.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 120.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "equal_120",
+    "budget": 120,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 2068208406,
+    "trials": 10000,
+    "prob_at_least_one": 0.7001,
+    "probability_ci95": [
+      0.6910437299753479,
+      0.7090025938767072
+    ],
+    "first_copy_conditional": {
+      "n": 7001,
+      "mean": 70.45864876446223,
+      "median": 77.0,
+      "p75": 81.0,
+      "p90": 102.0,
+      "p95": 111.0
+    },
+    "censored_trials": 2999,
+    "copy_distribution": {
+      "0": 0.2999,
+      "1": 0.5518,
+      "2": 0.1339,
+      "3": 0.0131,
+      "4": 0.0011,
+      "5": 0.0002
+    },
+    "expected_copies": 0.8643,
+    "expected_dupes": 0.1642,
+    "expected_tokens": 0.0,
+    "mean_pulls": 120.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 120.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "equal_120",
+    "budget": 120,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 2068208406,
+    "trials": 10000,
+    "prob_at_least_one": 0.9317,
+    "probability_ci95": [
+      0.9265881932344906,
+      0.936480262572267
+    ],
+    "first_copy_conditional": {
+      "n": 9317,
+      "mean": 48.528388966405494,
+      "median": 38.0,
+      "p75": 66.0,
+      "p90": 105.0,
+      "p95": 113.0
+    },
+    "censored_trials": 683,
+    "copy_distribution": {
+      "0": 0.0683,
+      "1": 0.5509,
+      "2": 0.3414,
+      "3": 0.0363,
+      "4": 0.0031
+    },
+    "expected_copies": 1.355,
+    "expected_dupes": 0.4233,
+    "expected_tokens": 0.0,
+    "mean_pulls": 120.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 120.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "equal_180",
+    "budget": 180,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 754052644,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 93.4137,
+      "median": 80.0,
+      "p75": 135.0,
+      "p90": 155.0,
+      "p95": 158.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.5152,
+      "2": 0.392,
+      "3": 0.0823,
+      "4": 0.0097,
+      "5": 0.0008
+    },
+    "expected_copies": 1.5889,
+    "expected_dupes": 0.5889,
+    "expected_tokens": 0.0,
+    "mean_pulls": 180.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 180.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "equal_180",
+    "budget": 180,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 754052644,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 62.2407,
+      "median": 55.0,
+      "p75": 86.0,
+      "p90": 127.0,
+      "p95": 134.04999999999927
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.3389,
+      "2": 0.4881,
+      "3": 0.1506,
+      "4": 0.0208,
+      "5": 0.0016
+    },
+    "expected_copies": 1.8581,
+    "expected_dupes": 0.8581,
+    "expected_tokens": 0.0,
+    "mean_pulls": 180.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 180.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "equal_180",
+    "budget": 180,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 624811559,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 94.0256,
+      "median": 80.0,
+      "p75": 137.0,
+      "p90": 155.0,
+      "p95": 158.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.5188,
+      "2": 0.3852,
+      "3": 0.0859,
+      "4": 0.0092,
+      "5": 0.0009
+    },
+    "expected_copies": 1.5882,
+    "expected_dupes": 0.5882,
+    "expected_tokens": 0.0,
+    "mean_pulls": 180.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 180.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "equal_180",
+    "budget": 180,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 624811559,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 62.6792,
+      "median": 55.0,
+      "p75": 86.0,
+      "p90": 127.0,
+      "p95": 135.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.3483,
+      "2": 0.4724,
+      "3": 0.155,
+      "4": 0.0216,
+      "5": 0.0025,
+      "6": 0.0002
+    },
+    "expected_copies": 1.8582,
+    "expected_dupes": 0.8582,
+    "expected_tokens": 0.0,
+    "mean_pulls": 180.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 180.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "equal_240",
+    "budget": 240,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 3138457903,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 93.7644,
+      "median": 80.0,
+      "p75": 137.0,
+      "p90": 155.0,
+      "p95": 158.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.1601,
+      "2": 0.5309,
+      "3": 0.2475,
+      "4": 0.0532,
+      "5": 0.008,
+      "6": 0.0003
+    },
+    "expected_copies": 2.219,
+    "expected_dupes": 1.219,
+    "expected_tokens": 0.0,
+    "mean_pulls": 240.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 240.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "equal_240",
+    "budget": 240,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 3138457903,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 60.8376,
+      "median": 59.0,
+      "p75": 80.0,
+      "p90": 125.0,
+      "p95": 143.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.0704,
+      "2": 0.4535,
+      "3": 0.3523,
+      "4": 0.106,
+      "5": 0.0152,
+      "6": 0.0025,
+      "7": 0.0001
+    },
+    "expected_copies": 2.55,
+    "expected_dupes": 1.55,
+    "expected_tokens": 0.0,
+    "mean_pulls": 240.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 240.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "equal_240",
+    "budget": 240,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 1544867641,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 93.4345,
+      "median": 80.0,
+      "p75": 136.0,
+      "p90": 155.0,
+      "p95": 158.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.1566,
+      "2": 0.5289,
+      "3": 0.2522,
+      "4": 0.0538,
+      "5": 0.0079,
+      "6": 0.0004,
+      "7": 0.0002
+    },
+    "expected_copies": 2.2295,
+    "expected_dupes": 1.2295,
+    "expected_tokens": 0.0,
+    "mean_pulls": 240.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 240.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "equal_240",
+    "budget": 240,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 1544867641,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 61.3015,
+      "median": 59.0,
+      "p75": 82.0,
+      "p90": 126.0,
+      "p95": 143.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.0739,
+      "2": 0.4469,
+      "3": 0.36,
+      "4": 0.102,
+      "5": 0.0153,
+      "6": 0.0018,
+      "8": 0.0001
+    },
+    "expected_copies": 2.5438,
+    "expected_dupes": 1.5438,
+    "expected_tokens": 0.0,
+    "mean_pulls": 240.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 240.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "f2p_example",
+    "budget": 60,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 3332861730,
+    "trials": 10000,
+    "prob_at_least_one": 0.1763,
+    "probability_ci95": [
+      0.16895576326791473,
+      0.1838928372772613
+    ],
+    "first_copy_conditional": {
+      "n": 1763,
+      "mean": 30.37266023823029,
+      "median": 30.0,
+      "p75": 45.0,
+      "p90": 54.0,
+      "p95": 57.0
+    },
+    "censored_trials": 8237,
+    "copy_distribution": {
+      "0": 0.8237,
+      "1": 0.1604,
+      "2": 0.0151,
+      "3": 0.0008
+    },
+    "expected_copies": 0.193,
+    "expected_dupes": 0.0167,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "f2p_example",
+    "budget": 60,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 3332861730,
+    "trials": 10000,
+    "prob_at_least_one": 0.6124,
+    "probability_ci95": [
+      0.6028095817875149,
+      0.6219040953787572
+    ],
+    "first_copy_conditional": {
+      "n": 6124,
+      "mean": 25.10532331809275,
+      "median": 19.0,
+      "p75": 33.0,
+      "p90": 49.0,
+      "p95": 54.0
+    },
+    "censored_trials": 3876,
+    "copy_distribution": {
+      "0": 0.3876,
+      "1": 0.5475,
+      "2": 0.0603,
+      "3": 0.0043,
+      "4": 0.0003
+    },
+    "expected_copies": 0.6822,
+    "expected_dupes": 0.0698,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "f2p_example",
+    "budget": 60,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 2610956282,
+    "trials": 10000,
+    "prob_at_least_one": 0.1766,
+    "probability_ci95": [
+      0.16925066100684918,
+      0.18419770913930442
+    ],
+    "first_copy_conditional": {
+      "n": 1766,
+      "mean": 30.184597961494905,
+      "median": 30.0,
+      "p75": 44.75,
+      "p90": 54.0,
+      "p95": 57.0
+    },
+    "censored_trials": 8234,
+    "copy_distribution": {
+      "0": 0.8234,
+      "1": 0.1609,
+      "2": 0.0145,
+      "3": 0.0012
+    },
+    "expected_copies": 0.1935,
+    "expected_dupes": 0.0169,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "f2p_example",
+    "budget": 60,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 2610956282,
+    "trials": 10000,
+    "prob_at_least_one": 0.6118,
+    "probability_ci95": [
+      0.6022071083567554,
+      0.6213070296075612
+    ],
+    "first_copy_conditional": {
+      "n": 6118,
+      "mean": 24.83883622098725,
+      "median": 19.0,
+      "p75": 32.0,
+      "p90": 48.0,
+      "p95": 54.0
+    },
+    "censored_trials": 3882,
+    "copy_distribution": {
+      "0": 0.3882,
+      "1": 0.5471,
+      "2": 0.0611,
+      "3": 0.0034,
+      "4": 0.0002
+    },
+    "expected_copies": 0.6803,
+    "expected_dupes": 0.0685,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "monthly_example",
+    "budget": 80,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 650724272,
+    "trials": 10000,
+    "prob_at_least_one": 0.5217,
+    "probability_ci95": [
+      0.5119029573555332,
+      0.5314803771151795
+    ],
+    "first_copy_conditional": {
+      "n": 5217,
+      "mean": 59.91336016867932,
+      "median": 75.0,
+      "p75": 78.0,
+      "p90": 79.0,
+      "p95": 80.0
+    },
+    "censored_trials": 4783,
+    "copy_distribution": {
+      "0": 0.4783,
+      "1": 0.4878,
+      "2": 0.0312,
+      "3": 0.0025,
+      "4": 0.0002
+    },
+    "expected_copies": 0.5585,
+    "expected_dupes": 0.0368,
+    "expected_tokens": 0.0,
+    "mean_pulls": 80.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 80.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "monthly_example",
+    "budget": 80,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 650724272,
+    "trials": 10000,
+    "prob_at_least_one": 0.7773,
+    "probability_ci95": [
+      0.7690397901793551,
+      0.7853472443242677
+    ],
+    "first_copy_conditional": {
+      "n": 7773,
+      "mean": 47.92023671684034,
+      "median": 55.0,
+      "p75": 74.0,
+      "p90": 77.0,
+      "p95": 78.0
+    },
+    "censored_trials": 2227,
+    "copy_distribution": {
+      "0": 0.2227,
+      "1": 0.6913,
+      "2": 0.0795,
+      "3": 0.006,
+      "4": 0.0005
+    },
+    "expected_copies": 0.8703,
+    "expected_dupes": 0.093,
+    "expected_tokens": 0.0,
+    "mean_pulls": 80.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 80.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "monthly_example",
+    "budget": 80,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 235828615,
+    "trials": 10000,
+    "prob_at_least_one": 0.5159,
+    "probability_ci95": [
+      0.5061009096245757,
+      0.5256868792272369
+    ],
+    "first_copy_conditional": {
+      "n": 5159,
+      "mean": 59.82283388253538,
+      "median": 75.0,
+      "p75": 78.0,
+      "p90": 79.0,
+      "p95": 80.0
+    },
+    "censored_trials": 4841,
+    "copy_distribution": {
+      "0": 0.4841,
+      "1": 0.4816,
+      "2": 0.032,
+      "3": 0.0022,
+      "4": 0.0001
+    },
+    "expected_copies": 0.5526,
+    "expected_dupes": 0.0367,
+    "expected_tokens": 0.0,
+    "mean_pulls": 80.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 80.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "monthly_example",
+    "budget": 80,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 235828615,
+    "trials": 10000,
+    "prob_at_least_one": 0.7798,
+    "probability_ci95": [
+      0.7715716794210107,
+      0.7878134350907587
+    ],
+    "first_copy_conditional": {
+      "n": 7798,
+      "mean": 48.565273146960756,
+      "median": 56.0,
+      "p75": 74.0,
+      "p90": 77.0,
+      "p95": 78.0
+    },
+    "censored_trials": 2202,
+    "copy_distribution": {
+      "0": 0.2202,
+      "1": 0.691,
+      "2": 0.0833,
+      "3": 0.0049,
+      "4": 0.0006
+    },
+    "expected_copies": 0.8747,
+    "expected_dupes": 0.0949,
+    "expected_tokens": 0.0,
+    "mean_pulls": 80.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 80.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_74_hypothesis",
+    "scenario": "uncensored_first_copy",
+    "seed": 2968668948,
+    "first_copy_uncensored": {
+      "n": 10000,
+      "mean": 92.7025,
+      "median": 80.0,
+      "p75": 133.0,
+      "p90": 155.0,
+      "p95": 158.0
+    }
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "equal_30",
+    "budget": 30,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 1936288427,
+    "trials": 10000,
+    "prob_at_least_one": 0.0854,
+    "probability_ci95": [
+      0.08008031480008865,
+      0.09103809664887638
+    ],
+    "first_copy_conditional": {
+      "n": 854,
+      "mean": 15.175644028103045,
+      "median": 15.0,
+      "p75": 23.0,
+      "p90": 27.0,
+      "p95": 29.0
+    },
+    "censored_trials": 9146,
+    "copy_distribution": {
+      "0": 0.9146,
+      "1": 0.0813,
+      "2": 0.0039,
+      "3": 0.0002
+    },
+    "expected_copies": 0.0897,
+    "expected_dupes": 0.0043,
+    "expected_tokens": 0.0,
+    "mean_pulls": 30.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 30.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "equal_30",
+    "budget": 30,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 1936288427,
+    "trials": 10000,
+    "prob_at_least_one": 0.0958,
+    "probability_ci95": [
+      0.09018572898320541,
+      0.10172469529964955
+    ],
+    "first_copy_conditional": {
+      "n": 958,
+      "mean": 15.482254697286013,
+      "median": 15.0,
+      "p75": 23.0,
+      "p90": 28.0,
+      "p95": 29.0
+    },
+    "censored_trials": 9042,
+    "copy_distribution": {
+      "0": 0.9042,
+      "1": 0.092,
+      "2": 0.0037,
+      "4": 0.0001
+    },
+    "expected_copies": 0.0998,
+    "expected_dupes": 0.004,
+    "expected_tokens": 0.0,
+    "mean_pulls": 30.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 30.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "equal_30",
+    "budget": 30,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 3157238167,
+    "trials": 10000,
+    "prob_at_least_one": 0.0913,
+    "probability_ci95": [
+      0.08581045538072925,
+      0.0971034248874618
+    ],
+    "first_copy_conditional": {
+      "n": 913,
+      "mean": 15.56078860898138,
+      "median": 16.0,
+      "p75": 23.0,
+      "p90": 27.0,
+      "p95": 29.0
+    },
+    "censored_trials": 9087,
+    "copy_distribution": {
+      "0": 0.9087,
+      "1": 0.0872,
+      "2": 0.0041
+    },
+    "expected_copies": 0.0954,
+    "expected_dupes": 0.0041,
+    "expected_tokens": 0.0,
+    "mean_pulls": 30.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 30.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "equal_30",
+    "budget": 30,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 3157238167,
+    "trials": 10000,
+    "prob_at_least_one": 0.0932,
+    "probability_ci95": [
+      0.08765730293382704,
+      0.09905511814055545
+    ],
+    "first_copy_conditional": {
+      "n": 932,
+      "mean": 15.216738197424892,
+      "median": 15.0,
+      "p75": 23.0,
+      "p90": 27.0,
+      "p95": 29.0
+    },
+    "censored_trials": 9068,
+    "copy_distribution": {
+      "0": 0.9068,
+      "1": 0.09,
+      "2": 0.0032
+    },
+    "expected_copies": 0.0964,
+    "expected_dupes": 0.0032,
+    "expected_tokens": 0.0,
+    "mean_pulls": 30.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 30.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "equal_60",
+    "budget": 60,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 2776066039,
+    "trials": 10000,
+    "prob_at_least_one": 0.174,
+    "probability_ci95": [
+      0.16669514627324092,
+      0.18155522066444016
+    ],
+    "first_copy_conditional": {
+      "n": 1740,
+      "mean": 30.430459770114943,
+      "median": 30.0,
+      "p75": 46.0,
+      "p90": 55.0,
+      "p95": 58.0
+    },
+    "censored_trials": 8260,
+    "copy_distribution": {
+      "0": 0.826,
+      "1": 0.1572,
+      "2": 0.0155,
+      "3": 0.0013
+    },
+    "expected_copies": 0.1921,
+    "expected_dupes": 0.0181,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "equal_60",
+    "budget": 60,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 2776066039,
+    "trials": 10000,
+    "prob_at_least_one": 0.5983,
+    "probability_ci95": [
+      0.5886554593487572,
+      0.6078690465715679
+    ],
+    "first_copy_conditional": {
+      "n": 5983,
+      "mean": 25.236837706836035,
+      "median": 20.0,
+      "p75": 31.0,
+      "p90": 48.0,
+      "p95": 54.0
+    },
+    "censored_trials": 4017,
+    "copy_distribution": {
+      "0": 0.4017,
+      "1": 0.5342,
+      "2": 0.0596,
+      "3": 0.0044,
+      "4": 0.0001
+    },
+    "expected_copies": 0.667,
+    "expected_dupes": 0.0687,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "equal_60",
+    "budget": 60,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 346787993,
+    "trials": 10000,
+    "prob_at_least_one": 0.1808,
+    "probability_ci95": [
+      0.17338005646074534,
+      0.18846508809909457
+    ],
+    "first_copy_conditional": {
+      "n": 1808,
+      "mean": 30.799778761061948,
+      "median": 31.0,
+      "p75": 46.0,
+      "p90": 55.0,
+      "p95": 57.0
+    },
+    "censored_trials": 8192,
+    "copy_distribution": {
+      "0": 0.8192,
+      "1": 0.1652,
+      "2": 0.0144,
+      "3": 0.0012
+    },
+    "expected_copies": 0.1976,
+    "expected_dupes": 0.0168,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "equal_60",
+    "budget": 60,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 346787993,
+    "trials": 10000,
+    "prob_at_least_one": 0.6034,
+    "probability_ci95": [
+      0.5937740738548409,
+      0.6129465152821032
+    ],
+    "first_copy_conditional": {
+      "n": 6034,
+      "mean": 25.541763341067284,
+      "median": 20.0,
+      "p75": 32.0,
+      "p90": 49.0,
+      "p95": 55.0
+    },
+    "censored_trials": 3966,
+    "copy_distribution": {
+      "0": 0.3966,
+      "1": 0.5409,
+      "2": 0.0595,
+      "3": 0.003
+    },
+    "expected_copies": 0.6689,
+    "expected_dupes": 0.0655,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "equal_90",
+    "budget": 90,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 1372057346,
+    "trials": 10000,
+    "prob_at_least_one": 0.5796,
+    "probability_ci95": [
+      0.5698964067034896,
+      0.5892424607558987
+    ],
+    "first_copy_conditional": {
+      "n": 5796,
+      "mean": 64.1292270531401,
+      "median": 77.0,
+      "p75": 80.0,
+      "p90": 82.0,
+      "p95": 84.0
+    },
+    "censored_trials": 4204,
+    "copy_distribution": {
+      "0": 0.4204,
+      "1": 0.5237,
+      "2": 0.0529,
+      "3": 0.0029,
+      "4": 0.0001
+    },
+    "expected_copies": 0.6386,
+    "expected_dupes": 0.059,
+    "expected_tokens": 0.0,
+    "mean_pulls": 90.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 90.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "equal_90",
+    "budget": 90,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 1372057346,
+    "trials": 10000,
+    "prob_at_least_one": 0.8113,
+    "probability_ci95": [
+      0.8035122485361521,
+      0.8188486740782646
+    ],
+    "first_copy_conditional": {
+      "n": 8113,
+      "mean": 50.638358190558364,
+      "median": 62.0,
+      "p75": 68.0,
+      "p90": 73.0,
+      "p95": 78.0
+    },
+    "censored_trials": 1887,
+    "copy_distribution": {
+      "0": 0.1887,
+      "1": 0.6914,
+      "2": 0.1103,
+      "3": 0.0089,
+      "4": 0.0007
+    },
+    "expected_copies": 0.9415,
+    "expected_dupes": 0.1302,
+    "expected_tokens": 0.0,
+    "mean_pulls": 90.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 90.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "equal_90",
+    "budget": 90,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 3556649423,
+    "trials": 10000,
+    "prob_at_least_one": 0.5885,
+    "probability_ci95": [
+      0.5788227191803517,
+      0.5981093131080386
+    ],
+    "first_copy_conditional": {
+      "n": 5885,
+      "mean": 63.89872557349193,
+      "median": 77.0,
+      "p75": 80.0,
+      "p90": 82.0,
+      "p95": 84.0
+    },
+    "censored_trials": 4115,
+    "copy_distribution": {
+      "0": 0.4115,
+      "1": 0.5324,
+      "2": 0.052,
+      "3": 0.0041
+    },
+    "expected_copies": 0.6487,
+    "expected_dupes": 0.0602,
+    "expected_tokens": 0.0,
+    "mean_pulls": 90.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 90.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "equal_90",
+    "budget": 90,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 3556649423,
+    "trials": 10000,
+    "prob_at_least_one": 0.8023,
+    "probability_ci95": [
+      0.7943787097104035,
+      0.8099891248746854
+    ],
+    "first_copy_conditional": {
+      "n": 8023,
+      "mean": 50.25028044372429,
+      "median": 62.0,
+      "p75": 68.0,
+      "p90": 73.0,
+      "p95": 78.0
+    },
+    "censored_trials": 1977,
+    "copy_distribution": {
+      "0": 0.1977,
+      "1": 0.6767,
+      "2": 0.1179,
+      "3": 0.0074,
+      "4": 0.0003
+    },
+    "expected_copies": 0.9359,
+    "expected_dupes": 0.1336,
+    "expected_tokens": 0.0,
+    "mean_pulls": 90.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 90.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "equal_120",
+    "budget": 120,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 1848705983,
+    "trials": 10000,
+    "prob_at_least_one": 0.7012,
+    "probability_ci95": [
+      0.6921527476188454,
+      0.7100927314367944
+    ],
+    "first_copy_conditional": {
+      "n": 7012,
+      "mean": 69.95821448944666,
+      "median": 78.0,
+      "p75": 82.0,
+      "p90": 101.0,
+      "p95": 111.44999999999982
+    },
+    "censored_trials": 2988,
+    "copy_distribution": {
+      "0": 0.2988,
+      "1": 0.5513,
+      "2": 0.1332,
+      "3": 0.0153,
+      "4": 0.0012,
+      "5": 0.0002
+    },
+    "expected_copies": 0.8694,
+    "expected_dupes": 0.1682,
+    "expected_tokens": 0.0,
+    "mean_pulls": 120.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 120.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "equal_120",
+    "budget": 120,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 1848705983,
+    "trials": 10000,
+    "prob_at_least_one": 0.9254,
+    "probability_ci95": [
+      0.9200853414089106,
+      0.9303879527773177
+    ],
+    "first_copy_conditional": {
+      "n": 9254,
+      "mean": 49.484223038685975,
+      "median": 40.0,
+      "p75": 66.0,
+      "p90": 103.0,
+      "p95": 114.0
+    },
+    "censored_trials": 746,
+    "copy_distribution": {
+      "0": 0.0746,
+      "1": 0.568,
+      "2": 0.3203,
+      "3": 0.0348,
+      "4": 0.0023
+    },
+    "expected_copies": 1.3222,
+    "expected_dupes": 0.3968,
+    "expected_tokens": 0.0,
+    "mean_pulls": 120.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 120.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "equal_120",
+    "budget": 120,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 86472064,
+    "trials": 10000,
+    "prob_at_least_one": 0.7085,
+    "probability_ci95": [
+      0.699514166878898,
+      0.7173257058005298
+    ],
+    "first_copy_conditional": {
+      "n": 7085,
+      "mean": 70.03740296400846,
+      "median": 78.0,
+      "p75": 82.0,
+      "p90": 100.0,
+      "p95": 110.0
+    },
+    "censored_trials": 2915,
+    "copy_distribution": {
+      "0": 0.2915,
+      "1": 0.557,
+      "2": 0.1361,
+      "3": 0.0141,
+      "4": 0.0012,
+      "5": 0.0001
+    },
+    "expected_copies": 0.8768,
+    "expected_dupes": 0.1683,
+    "expected_tokens": 0.0,
+    "mean_pulls": 120.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 120.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "equal_120",
+    "budget": 120,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 86472064,
+    "trials": 10000,
+    "prob_at_least_one": 0.9255,
+    "probability_ci95": [
+      0.9201884742372172,
+      0.9304847431493369
+    ],
+    "first_copy_conditional": {
+      "n": 9255,
+      "mean": 49.507509454349,
+      "median": 40.0,
+      "p75": 66.0,
+      "p90": 103.0,
+      "p95": 114.0
+    },
+    "censored_trials": 745,
+    "copy_distribution": {
+      "0": 0.0745,
+      "1": 0.5672,
+      "2": 0.3208,
+      "3": 0.0346,
+      "4": 0.0028,
+      "5": 0.0001
+    },
+    "expected_copies": 1.3243,
+    "expected_dupes": 0.3988,
+    "expected_tokens": 0.0,
+    "mean_pulls": 120.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 120.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "equal_180",
+    "budget": 180,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 770843941,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 94.488,
+      "median": 81.0,
+      "p75": 136.0,
+      "p90": 157.0,
+      "p95": 160.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.5276,
+      "2": 0.3807,
+      "3": 0.0814,
+      "4": 0.0096,
+      "5": 0.0007
+    },
+    "expected_copies": 1.5751,
+    "expected_dupes": 0.5751,
+    "expected_tokens": 0.0,
+    "mean_pulls": 180.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 180.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "equal_180",
+    "budget": 180,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 770843941,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 63.9204,
+      "median": 57.0,
+      "p75": 88.0,
+      "p90": 131.0,
+      "p95": 138.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.3542,
+      "2": 0.4783,
+      "3": 0.1454,
+      "4": 0.0205,
+      "5": 0.0015,
+      "6": 0.0001
+    },
+    "expected_copies": 1.8371,
+    "expected_dupes": 0.8371,
+    "expected_tokens": 0.0,
+    "mean_pulls": 180.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 180.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "equal_180",
+    "budget": 180,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 1821940022,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 94.5415,
+      "median": 81.0,
+      "p75": 135.0,
+      "p90": 157.0,
+      "p95": 160.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.5271,
+      "2": 0.3828,
+      "3": 0.079,
+      "4": 0.0104,
+      "5": 0.0007
+    },
+    "expected_copies": 1.5748,
+    "expected_dupes": 0.5748,
+    "expected_tokens": 0.0,
+    "mean_pulls": 180.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 180.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "equal_180",
+    "budget": 180,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 1821940022,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 63.3202,
+      "median": 57.0,
+      "p75": 86.0,
+      "p90": 130.0,
+      "p95": 138.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.3501,
+      "2": 0.4768,
+      "3": 0.1483,
+      "4": 0.0213,
+      "5": 0.0032,
+      "6": 0.0003
+    },
+    "expected_copies": 1.8516,
+    "expected_dupes": 0.8516,
+    "expected_tokens": 0.0,
+    "mean_pulls": 180.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 180.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "equal_240",
+    "budget": 240,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 4225560717,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 94.3374,
+      "median": 81.0,
+      "p75": 137.0,
+      "p90": 157.0,
+      "p95": 160.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.1794,
+      "2": 0.5219,
+      "3": 0.2415,
+      "4": 0.0492,
+      "5": 0.0077,
+      "6": 0.0003
+    },
+    "expected_copies": 2.1848,
+    "expected_dupes": 1.1848,
+    "expected_tokens": 0.0,
+    "mean_pulls": 240.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 240.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "equal_240",
+    "budget": 240,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 4225560717,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 60.8994,
+      "median": 58.0,
+      "p75": 81.0,
+      "p90": 125.0,
+      "p95": 145.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.0752,
+      "2": 0.4628,
+      "3": 0.3446,
+      "4": 0.0992,
+      "5": 0.0162,
+      "6": 0.002
+    },
+    "expected_copies": 2.5244,
+    "expected_dupes": 1.5244,
+    "expected_tokens": 0.0,
+    "mean_pulls": 240.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 240.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "equal_240",
+    "budget": 240,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 2381397160,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 94.033,
+      "median": 81.0,
+      "p75": 135.0,
+      "p90": 157.0,
+      "p95": 160.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.1728,
+      "2": 0.5285,
+      "3": 0.2409,
+      "4": 0.0498,
+      "5": 0.0075,
+      "6": 0.0004,
+      "7": 0.0001
+    },
+    "expected_copies": 2.1923,
+    "expected_dupes": 1.1923,
+    "expected_tokens": 0.0,
+    "mean_pulls": 240.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 240.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "equal_240",
+    "budget": 240,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 2381397160,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 60.9199,
+      "median": 59.0,
+      "p75": 81.0,
+      "p90": 123.0,
+      "p95": 144.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.0736,
+      "2": 0.4752,
+      "3": 0.3403,
+      "4": 0.094,
+      "5": 0.0151,
+      "6": 0.0016,
+      "7": 0.0002
+    },
+    "expected_copies": 2.5074,
+    "expected_dupes": 1.5074,
+    "expected_tokens": 0.0,
+    "mean_pulls": 240.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 240.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "f2p_example",
+    "budget": 60,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 3812529922,
+    "trials": 10000,
+    "prob_at_least_one": 0.1757,
+    "probability_ci95": [
+      0.1683659916890709,
+      0.18328306965414992
+    ],
+    "first_copy_conditional": {
+      "n": 1757,
+      "mean": 30.44735344336938,
+      "median": 31.0,
+      "p75": 45.0,
+      "p90": 54.40000000000009,
+      "p95": 57.0
+    },
+    "censored_trials": 8243,
+    "copy_distribution": {
+      "0": 0.8243,
+      "1": 0.1619,
+      "2": 0.0132,
+      "3": 0.0004,
+      "4": 0.0002
+    },
+    "expected_copies": 0.1903,
+    "expected_dupes": 0.0146,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "f2p_example",
+    "budget": 60,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 3812529922,
+    "trials": 10000,
+    "prob_at_least_one": 0.6008,
+    "probability_ci95": [
+      0.591164448602742,
+      0.6103581373257295
+    ],
+    "first_copy_conditional": {
+      "n": 6008,
+      "mean": 25.48285619174434,
+      "median": 20.0,
+      "p75": 33.0,
+      "p90": 48.0,
+      "p95": 54.0
+    },
+    "censored_trials": 3992,
+    "copy_distribution": {
+      "0": 0.3992,
+      "1": 0.5421,
+      "2": 0.0556,
+      "3": 0.0029,
+      "4": 0.0002
+    },
+    "expected_copies": 0.6628,
+    "expected_dupes": 0.062,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "f2p_example",
+    "budget": 60,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 4224180070,
+    "trials": 10000,
+    "prob_at_least_one": 0.1749,
+    "probability_ci95": [
+      0.16757967934101972,
+      0.1824699963995942
+    ],
+    "first_copy_conditional": {
+      "n": 1749,
+      "mean": 30.572327044025158,
+      "median": 31.0,
+      "p75": 46.0,
+      "p90": 54.0,
+      "p95": 57.0
+    },
+    "censored_trials": 8251,
+    "copy_distribution": {
+      "0": 0.8251,
+      "1": 0.1604,
+      "2": 0.0138,
+      "3": 0.0007
+    },
+    "expected_copies": 0.1901,
+    "expected_dupes": 0.0152,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "f2p_example",
+    "budget": 60,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 4224180070,
+    "trials": 10000,
+    "prob_at_least_one": 0.6058,
+    "probability_ci95": [
+      0.5961832096643251,
+      0.6153355362804396
+    ],
+    "first_copy_conditional": {
+      "n": 6058,
+      "mean": 25.39864641795972,
+      "median": 20.0,
+      "p75": 32.0,
+      "p90": 49.0,
+      "p95": 54.0
+    },
+    "censored_trials": 3942,
+    "copy_distribution": {
+      "0": 0.3942,
+      "1": 0.543,
+      "2": 0.0584,
+      "3": 0.0042,
+      "4": 0.0002
+    },
+    "expected_copies": 0.6732,
+    "expected_dupes": 0.0674,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "monthly_example",
+    "budget": 80,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 2487109386,
+    "trials": 10000,
+    "prob_at_least_one": 0.4875,
+    "probability_ci95": [
+      0.4777099229531703,
+      0.49729967700609656
+    ],
+    "first_copy_conditional": {
+      "n": 4875,
+      "mean": 59.03076923076923,
+      "median": 75.0,
+      "p75": 78.0,
+      "p90": 79.0,
+      "p95": 80.0
+    },
+    "censored_trials": 5125,
+    "copy_distribution": {
+      "0": 0.5125,
+      "1": 0.4547,
+      "2": 0.0311,
+      "3": 0.0017
+    },
+    "expected_copies": 0.522,
+    "expected_dupes": 0.0345,
+    "expected_tokens": 0.0,
+    "mean_pulls": 80.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 80.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "monthly_example",
+    "budget": 80,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 2487109386,
+    "trials": 10000,
+    "prob_at_least_one": 0.7635,
+    "probability_ci95": [
+      0.7550712741801565,
+      0.7717263586784967
+    ],
+    "first_copy_conditional": {
+      "n": 7635,
+      "mean": 45.850818598559265,
+      "median": 50.0,
+      "p75": 75.0,
+      "p90": 78.0,
+      "p95": 79.0
+    },
+    "censored_trials": 2365,
+    "copy_distribution": {
+      "0": 0.2365,
+      "1": 0.6748,
+      "2": 0.0829,
+      "3": 0.0055,
+      "4": 0.0001,
+      "5": 0.0002
+    },
+    "expected_copies": 0.8585,
+    "expected_dupes": 0.095,
+    "expected_tokens": 0.0,
+    "mean_pulls": 80.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 80.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "monthly_example",
+    "budget": 80,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 1909339391,
+    "trials": 10000,
+    "prob_at_least_one": 0.4796,
+    "probability_ci95": [
+      0.4698180506645736,
+      0.48939761646894997
+    ],
+    "first_copy_conditional": {
+      "n": 4796,
+      "mean": 58.67180984153461,
+      "median": 75.0,
+      "p75": 78.0,
+      "p90": 79.0,
+      "p95": 80.0
+    },
+    "censored_trials": 5204,
+    "copy_distribution": {
+      "0": 0.5204,
+      "1": 0.4454,
+      "2": 0.0314,
+      "3": 0.0026,
+      "4": 0.0002
+    },
+    "expected_copies": 0.5168,
+    "expected_dupes": 0.0372,
+    "expected_tokens": 0.0,
+    "mean_pulls": 80.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 80.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "monthly_example",
+    "budget": 80,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 1909339391,
+    "trials": 10000,
+    "prob_at_least_one": 0.7651,
+    "probability_ci95": [
+      0.7566901749399545,
+      0.7733062291239127
+    ],
+    "first_copy_conditional": {
+      "n": 7651,
+      "mean": 46.230558096980786,
+      "median": 50.0,
+      "p75": 75.0,
+      "p90": 78.0,
+      "p95": 79.0
+    },
+    "censored_trials": 2349,
+    "copy_distribution": {
+      "0": 0.2349,
+      "1": 0.6759,
+      "2": 0.0818,
+      "3": 0.007,
+      "4": 0.0004
+    },
+    "expected_copies": 0.8621,
+    "expected_dupes": 0.097,
+    "expected_tokens": 0.0,
+    "mean_pulls": 80.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 80.0
+  },
+  {
+    "game": "HSR",
+    "variant": "soft_75_hypothesis",
+    "scenario": "uncensored_first_copy",
+    "seed": 975737598,
+    "first_copy_uncensored": {
+      "n": 10000,
+      "mean": 94.2153,
+      "median": 81.0,
+      "p75": 135.0,
+      "p90": 157.0,
+      "p95": 160.0
+    }
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "equal_30",
+    "budget": 30,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 3835886287,
+    "trials": 10000,
+    "prob_at_least_one": 0.0978,
+    "probability_ci95": [
+      0.0921315573460083,
+      0.10377733094336396
+    ],
+    "first_copy_conditional": {
+      "n": 978,
+      "mean": 15.312883435582823,
+      "median": 15.0,
+      "p75": 22.0,
+      "p90": 28.0,
+      "p95": 29.0
+    },
+    "censored_trials": 9022,
+    "copy_distribution": {
+      "0": 0.9022,
+      "1": 0.0924,
+      "2": 0.0053,
+      "3": 0.0001
+    },
+    "expected_copies": 0.1033,
+    "expected_dupes": 0.0055,
+    "expected_tokens": 0.0,
+    "mean_pulls": 30.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 30.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "equal_30",
+    "budget": 30,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 3835886287,
+    "trials": 10000,
+    "prob_at_least_one": 0.1044,
+    "probability_ci95": [
+      0.09855798199552993,
+      0.11054583751534941
+    ],
+    "first_copy_conditional": {
+      "n": 1044,
+      "mean": 14.96168582375479,
+      "median": 15.0,
+      "p75": 23.0,
+      "p90": 27.0,
+      "p95": 29.0
+    },
+    "censored_trials": 8956,
+    "copy_distribution": {
+      "0": 0.8956,
+      "1": 0.0988,
+      "2": 0.0056
+    },
+    "expected_copies": 0.11,
+    "expected_dupes": 0.0056,
+    "expected_tokens": 0.0,
+    "mean_pulls": 30.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 30.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "equal_30",
+    "budget": 30,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 2050993422,
+    "trials": 10000,
+    "prob_at_least_one": 0.0933,
+    "probability_ci95": [
+      0.0877545255204817,
+      0.09915781875422662
+    ],
+    "first_copy_conditional": {
+      "n": 933,
+      "mean": 15.95069667738478,
+      "median": 16.0,
+      "p75": 23.0,
+      "p90": 27.800000000000068,
+      "p95": 29.0
+    },
+    "censored_trials": 9067,
+    "copy_distribution": {
+      "0": 0.9067,
+      "1": 0.0891,
+      "2": 0.004,
+      "3": 0.0002
+    },
+    "expected_copies": 0.0977,
+    "expected_dupes": 0.0044,
+    "expected_tokens": 0.0,
+    "mean_pulls": 30.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 30.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "equal_30",
+    "budget": 30,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 2050993422,
+    "trials": 10000,
+    "prob_at_least_one": 0.1061,
+    "probability_ci95": [
+      0.10021450654943583,
+      0.1122880073669832
+    ],
+    "first_copy_conditional": {
+      "n": 1061,
+      "mean": 15.164938737040528,
+      "median": 15.0,
+      "p75": 23.0,
+      "p90": 27.0,
+      "p95": 29.0
+    },
+    "censored_trials": 8939,
+    "copy_distribution": {
+      "0": 0.8939,
+      "1": 0.0998,
+      "2": 0.0061,
+      "3": 0.0002
+    },
+    "expected_copies": 0.1126,
+    "expected_dupes": 0.0065,
+    "expected_tokens": 0.0,
+    "mean_pulls": 30.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 30.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "equal_60",
+    "budget": 60,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 873409153,
+    "trials": 10000,
+    "prob_at_least_one": 0.1907,
+    "probability_ci95": [
+      0.18311955496592291,
+      0.19851798642617763
+    ],
+    "first_copy_conditional": {
+      "n": 1907,
+      "mean": 30.0325117986366,
+      "median": 29.0,
+      "p75": 44.0,
+      "p90": 54.0,
+      "p95": 57.0
+    },
+    "censored_trials": 8093,
+    "copy_distribution": {
+      "0": 0.8093,
+      "1": 0.173,
+      "2": 0.0166,
+      "3": 0.0011
+    },
+    "expected_copies": 0.2095,
+    "expected_dupes": 0.0188,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "equal_60",
+    "budget": 60,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 873409153,
+    "trials": 10000,
+    "prob_at_least_one": 0.5936,
+    "probability_ci95": [
+      0.5839392621625328,
+      0.6031888533424765
+    ],
+    "first_copy_conditional": {
+      "n": 5936,
+      "mean": 31.180256064690028,
+      "median": 30.0,
+      "p75": 32.0,
+      "p90": 49.0,
+      "p95": 55.0
+    },
+    "censored_trials": 4064,
+    "copy_distribution": {
+      "0": 0.4064,
+      "1": 0.539,
+      "2": 0.0514,
+      "3": 0.0031,
+      "4": 0.0001
+    },
+    "expected_copies": 0.6515,
+    "expected_dupes": 0.0579,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "equal_60",
+    "budget": 60,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 298792830,
+    "trials": 10000,
+    "prob_at_least_one": 0.1934,
+    "probability_ci95": [
+      0.18577717577698932,
+      0.20125829202390955
+    ],
+    "first_copy_conditional": {
+      "n": 1934,
+      "mean": 30.336608066184073,
+      "median": 30.0,
+      "p75": 45.0,
+      "p90": 54.700000000000045,
+      "p95": 57.0
+    },
+    "censored_trials": 8066,
+    "copy_distribution": {
+      "0": 0.8066,
+      "1": 0.1753,
+      "2": 0.0165,
+      "3": 0.0015,
+      "4": 0.0001
+    },
+    "expected_copies": 0.2132,
+    "expected_dupes": 0.0198,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "equal_60",
+    "budget": 60,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 298792830,
+    "trials": 10000,
+    "prob_at_least_one": 0.5959,
+    "probability_ci95": [
+      0.5862470740614031,
+      0.605479275051101
+    ],
+    "first_copy_conditional": {
+      "n": 5959,
+      "mean": 31.552106058063433,
+      "median": 30.0,
+      "p75": 33.0,
+      "p90": 49.0,
+      "p95": 55.0
+    },
+    "censored_trials": 4041,
+    "copy_distribution": {
+      "0": 0.4041,
+      "1": 0.5374,
+      "2": 0.0562,
+      "3": 0.0023
+    },
+    "expected_copies": 0.6567,
+    "expected_dupes": 0.0608,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "equal_90",
+    "budget": 90,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 2018724312,
+    "trials": 10000,
+    "prob_at_least_one": 0.6072,
+    "probability_ci95": [
+      0.5975886504569383,
+      0.6167290202923885
+    ],
+    "first_copy_conditional": {
+      "n": 6072,
+      "mean": 69.08086297760211,
+      "median": 90.0,
+      "p75": 90.0,
+      "p90": 90.0,
+      "p95": 90.0
+    },
+    "censored_trials": 3928,
+    "copy_distribution": {
+      "0": 0.3928,
+      "1": 0.5664,
+      "2": 0.0364,
+      "3": 0.0041,
+      "4": 0.0003
+    },
+    "expected_copies": 0.6527,
+    "expected_dupes": 0.0455,
+    "expected_tokens": 0.0,
+    "mean_pulls": 90.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 90.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "equal_90",
+    "budget": 90,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 2018724312,
+    "trials": 10000,
+    "prob_at_least_one": 0.7924,
+    "probability_ci95": [
+      0.7843390586633113,
+      0.800236379089517
+    ],
+    "first_copy_conditional": {
+      "n": 7924,
+      "mean": 57.83354366481575,
+      "median": 63.0,
+      "p75": 90.0,
+      "p90": 90.0,
+      "p95": 90.0
+    },
+    "censored_trials": 2076,
+    "copy_distribution": {
+      "0": 0.2076,
+      "1": 0.7118,
+      "2": 0.0713,
+      "3": 0.0087,
+      "4": 0.0005,
+      "5": 0.0001
+    },
+    "expected_copies": 0.883,
+    "expected_dupes": 0.0906,
+    "expected_tokens": 0.0,
+    "mean_pulls": 90.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 90.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "equal_90",
+    "budget": 90,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 1031016486,
+    "trials": 10000,
+    "prob_at_least_one": 0.6106,
+    "probability_ci95": [
+      0.6010022071755399,
+      0.6201128523848665
+    ],
+    "first_copy_conditional": {
+      "n": 6106,
+      "mean": 68.61758925646905,
+      "median": 90.0,
+      "p75": 90.0,
+      "p90": 90.0,
+      "p95": 90.0
+    },
+    "censored_trials": 3894,
+    "copy_distribution": {
+      "0": 0.3894,
+      "1": 0.5712,
+      "2": 0.035,
+      "3": 0.0043,
+      "4": 0.0001
+    },
+    "expected_copies": 0.6545,
+    "expected_dupes": 0.0439,
+    "expected_tokens": 0.0,
+    "mean_pulls": 90.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 90.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "equal_90",
+    "budget": 90,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 1031016486,
+    "trials": 10000,
+    "prob_at_least_one": 0.7839,
+    "probability_ci95": [
+      0.7757249111986394,
+      0.7918570545264906
+    ],
+    "first_copy_conditional": {
+      "n": 7839,
+      "mean": 58.02296211251435,
+      "median": 64.0,
+      "p75": 90.0,
+      "p90": 90.0,
+      "p95": 90.0
+    },
+    "censored_trials": 2161,
+    "copy_distribution": {
+      "0": 0.2161,
+      "1": 0.7023,
+      "2": 0.0728,
+      "3": 0.0079,
+      "4": 0.0008,
+      "5": 0.0001
+    },
+    "expected_copies": 0.8753,
+    "expected_dupes": 0.0914,
+    "expected_tokens": 0.0,
+    "mean_pulls": 90.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 90.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "equal_120",
+    "budget": 120,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 3550210638,
+    "trials": 10000,
+    "prob_at_least_one": 0.7106,
+    "probability_ci95": [
+      0.7016323476987242,
+      0.7194059121875468
+    ],
+    "first_copy_conditional": {
+      "n": 7106,
+      "mean": 73.66127216436814,
+      "median": 90.0,
+      "p75": 90.0,
+      "p90": 99.0,
+      "p95": 109.75
+    },
+    "censored_trials": 2894,
+    "copy_distribution": {
+      "0": 0.2894,
+      "1": 0.5697,
+      "2": 0.1246,
+      "3": 0.0151,
+      "4": 0.0011,
+      "5": 0.0001
+    },
+    "expected_copies": 0.8691,
+    "expected_dupes": 0.1585,
+    "expected_tokens": 0.0,
+    "mean_pulls": 120.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 120.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "equal_120",
+    "budget": 120,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 3550210638,
+    "trials": 10000,
+    "prob_at_least_one": 0.8592,
+    "probability_ci95": [
+      0.8522449300847309,
+      0.865879205485775
+    ],
+    "first_copy_conditional": {
+      "n": 8592,
+      "mean": 53.42504655493482,
+      "median": 60.0,
+      "p75": 64.0,
+      "p90": 87.0,
+      "p95": 101.0
+    },
+    "censored_trials": 1408,
+    "copy_distribution": {
+      "0": 0.1408,
+      "1": 0.6092,
+      "2": 0.2217,
+      "3": 0.0263,
+      "4": 0.0019,
+      "5": 0.0001
+    },
+    "expected_copies": 1.1396,
+    "expected_dupes": 0.2804,
+    "expected_tokens": 0.0,
+    "mean_pulls": 120.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 120.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "equal_120",
+    "budget": 120,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 28455914,
+    "trials": 10000,
+    "prob_at_least_one": 0.7107,
+    "probability_ci95": [
+      0.7017332192158059,
+      0.7195049638707909
+    ],
+    "first_copy_conditional": {
+      "n": 7107,
+      "mean": 73.5859012241452,
+      "median": 90.0,
+      "p75": 90.0,
+      "p90": 101.0,
+      "p95": 111.0
+    },
+    "censored_trials": 2893,
+    "copy_distribution": {
+      "0": 0.2893,
+      "1": 0.5681,
+      "2": 0.1272,
+      "3": 0.0137,
+      "4": 0.0015,
+      "5": 0.0002
+    },
+    "expected_copies": 0.8706,
+    "expected_dupes": 0.1599,
+    "expected_tokens": 0.0,
+    "mean_pulls": 120.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 120.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "equal_120",
+    "budget": 120,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 28455914,
+    "trials": 10000,
+    "prob_at_least_one": 0.8617,
+    "probability_ci95": [
+      0.8547948997586308,
+      0.8683273158200218
+    ],
+    "first_copy_conditional": {
+      "n": 8617,
+      "mean": 52.9326911918301,
+      "median": 60.0,
+      "p75": 64.0,
+      "p90": 88.0,
+      "p95": 101.0
+    },
+    "censored_trials": 1383,
+    "copy_distribution": {
+      "0": 0.1383,
+      "1": 0.6136,
+      "2": 0.2193,
+      "3": 0.0263,
+      "4": 0.0024,
+      "5": 0.0001
+    },
+    "expected_copies": 1.1412,
+    "expected_dupes": 0.2795,
+    "expected_tokens": 0.0,
+    "mean_pulls": 120.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 120.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "equal_180",
+    "budget": 180,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 3267752443,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 100.441,
+      "median": 90.0,
+      "p75": 135.0,
+      "p90": 180.0,
+      "p95": 180.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.5534,
+      "2": 0.3779,
+      "3": 0.0582,
+      "4": 0.0096,
+      "5": 0.0009
+    },
+    "expected_copies": 1.5267,
+    "expected_dupes": 0.5267,
+    "expected_tokens": 0.0,
+    "mean_pulls": 180.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 180.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "equal_180",
+    "budget": 180,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 3267752443,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 73.0872,
+      "median": 72.0,
+      "p75": 93.0,
+      "p90": 146.0,
+      "p95": 173.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.4222,
+      "2": 0.4462,
+      "3": 0.1138,
+      "4": 0.0151,
+      "5": 0.0024,
+      "6": 0.0003
+    },
+    "expected_copies": 1.7302,
+    "expected_dupes": 0.7302,
+    "expected_tokens": 0.0,
+    "mean_pulls": 180.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 180.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "equal_180",
+    "budget": 180,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 2159346807,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 100.1009,
+      "median": 90.0,
+      "p75": 134.0,
+      "p90": 180.0,
+      "p95": 180.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.5484,
+      "2": 0.3802,
+      "3": 0.062,
+      "4": 0.0082,
+      "5": 0.0012
+    },
+    "expected_copies": 1.5336,
+    "expected_dupes": 0.5336,
+    "expected_tokens": 0.0,
+    "mean_pulls": 180.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 180.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "equal_180",
+    "budget": 180,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 2159346807,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 73.3414,
+      "median": 72.0,
+      "p75": 94.0,
+      "p90": 144.0,
+      "p95": 170.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.4214,
+      "2": 0.4525,
+      "3": 0.1085,
+      "4": 0.0166,
+      "5": 0.001
+    },
+    "expected_copies": 1.7233,
+    "expected_dupes": 0.7233,
+    "expected_tokens": 0.0,
+    "mean_pulls": 180.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 180.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "equal_240",
+    "budget": 240,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 961285061,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 100.1981,
+      "median": 90.0,
+      "p75": 134.0,
+      "p90": 180.0,
+      "p95": 180.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.3042,
+      "2": 0.4461,
+      "3": 0.1945,
+      "4": 0.0469,
+      "5": 0.0073,
+      "6": 0.001
+    },
+    "expected_copies": 2.01,
+    "expected_dupes": 1.01,
+    "expected_tokens": 0.0,
+    "mean_pulls": 240.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 240.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "equal_240",
+    "budget": 240,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 961285061,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 60.3898,
+      "median": 48.0,
+      "p75": 86.0,
+      "p90": 120.0,
+      "p95": 146.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.1183,
+      "2": 0.4581,
+      "3": 0.3226,
+      "4": 0.0847,
+      "5": 0.0144,
+      "6": 0.0018,
+      "7": 0.0001
+    },
+    "expected_copies": 2.4246,
+    "expected_dupes": 1.4246,
+    "expected_tokens": 0.0,
+    "mean_pulls": 240.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 240.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "equal_240",
+    "budget": 240,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 4006047110,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 100.023,
+      "median": 90.0,
+      "p75": 136.0,
+      "p90": 180.0,
+      "p95": 180.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.3044,
+      "2": 0.4455,
+      "3": 0.1995,
+      "4": 0.043,
+      "5": 0.0063,
+      "6": 0.0012,
+      "7": 0.0001
+    },
+    "expected_copies": 2.0053,
+    "expected_dupes": 1.0053,
+    "expected_tokens": 0.0,
+    "mean_pulls": 240.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 240.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "equal_240",
+    "budget": 240,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 4006047110,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 60.3009,
+      "median": 49.0,
+      "p75": 86.0,
+      "p90": 120.0,
+      "p95": 144.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.1164,
+      "2": 0.4695,
+      "3": 0.3068,
+      "4": 0.0921,
+      "5": 0.0144,
+      "6": 0.0008
+    },
+    "expected_copies": 2.421,
+    "expected_dupes": 1.421,
+    "expected_tokens": 0.0,
+    "mean_pulls": 240.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 240.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "f2p_example",
+    "budget": 60,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 2477334171,
+    "trials": 10000,
+    "prob_at_least_one": 0.1934,
+    "probability_ci95": [
+      0.18577717577698932,
+      0.20125829202390955
+    ],
+    "first_copy_conditional": {
+      "n": 1934,
+      "mean": 29.416235780765252,
+      "median": 29.0,
+      "p75": 44.0,
+      "p90": 54.0,
+      "p95": 57.0
+    },
+    "censored_trials": 8066,
+    "copy_distribution": {
+      "0": 0.8066,
+      "1": 0.1741,
+      "2": 0.0181,
+      "3": 0.0012
+    },
+    "expected_copies": 0.2139,
+    "expected_dupes": 0.0205,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "f2p_example",
+    "budget": 60,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 2477334171,
+    "trials": 10000,
+    "prob_at_least_one": 0.5968,
+    "probability_ci95": [
+      0.5871501905341282,
+      0.6063754673813088
+    ],
+    "first_copy_conditional": {
+      "n": 5968,
+      "mean": 31.3421581769437,
+      "median": 30.0,
+      "p75": 32.0,
+      "p90": 48.0,
+      "p95": 54.0
+    },
+    "censored_trials": 4032,
+    "copy_distribution": {
+      "0": 0.4032,
+      "1": 0.5406,
+      "2": 0.0528,
+      "3": 0.0033,
+      "4": 0.0001
+    },
+    "expected_copies": 0.6565,
+    "expected_dupes": 0.0597,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "f2p_example",
+    "budget": 60,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 556854322,
+    "trials": 10000,
+    "prob_at_least_one": 0.201,
+    "probability_ci95": [
+      0.19326096696996636,
+      0.20896866405569825
+    ],
+    "first_copy_conditional": {
+      "n": 2010,
+      "mean": 29.771641791044775,
+      "median": 30.0,
+      "p75": 45.0,
+      "p90": 54.0,
+      "p95": 57.0
+    },
+    "censored_trials": 7990,
+    "copy_distribution": {
+      "0": 0.799,
+      "1": 0.1799,
+      "2": 0.0198,
+      "3": 0.0012,
+      "4": 0.0001
+    },
+    "expected_copies": 0.2235,
+    "expected_dupes": 0.0225,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "f2p_example",
+    "budget": 60,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 556854322,
+    "trials": 10000,
+    "prob_at_least_one": 0.584,
+    "probability_ci95": [
+      0.5743090102339977,
+      0.5936264780397286
+    ],
+    "first_copy_conditional": {
+      "n": 5840,
+      "mean": 31.284246575342465,
+      "median": 30.0,
+      "p75": 33.0,
+      "p90": 48.0,
+      "p95": 54.0
+    },
+    "censored_trials": 4160,
+    "copy_distribution": {
+      "0": 0.416,
+      "1": 0.5287,
+      "2": 0.0528,
+      "3": 0.0025
+    },
+    "expected_copies": 0.6418,
+    "expected_dupes": 0.0578,
+    "expected_tokens": 0.0,
+    "mean_pulls": 60.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 60.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "monthly_example",
+    "budget": 80,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 309650428,
+    "trials": 10000,
+    "prob_at_least_one": 0.2472,
+    "probability_ci95": [
+      0.23884316978803904,
+      0.255750979788175
+    ],
+    "first_copy_conditional": {
+      "n": 2472,
+      "mean": 40.12540453074433,
+      "median": 40.0,
+      "p75": 60.0,
+      "p90": 72.0,
+      "p95": 76.0
+    },
+    "censored_trials": 7528,
+    "copy_distribution": {
+      "0": 0.7528,
+      "1": 0.215,
+      "2": 0.0291,
+      "3": 0.0031
+    },
+    "expected_copies": 0.2825,
+    "expected_dupes": 0.0353,
+    "expected_tokens": 0.0,
+    "mean_pulls": 80.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 80.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "monthly_example",
+    "budget": 80,
+    "accounting": "A",
+    "patch": 2,
+    "seed": 309650428,
+    "trials": 10000,
+    "prob_at_least_one": 0.7157,
+    "probability_ci95": [
+      0.7067774681136741,
+      0.7244568749892158
+    ],
+    "first_copy_conditional": {
+      "n": 7157,
+      "mean": 26.019281821992454,
+      "median": 10.0,
+      "p75": 42.0,
+      "p90": 64.0,
+      "p95": 72.0
+    },
+    "censored_trials": 2843,
+    "copy_distribution": {
+      "0": 0.2843,
+      "1": 0.5965,
+      "2": 0.1075,
+      "3": 0.0106,
+      "4": 0.001,
+      "5": 0.0001
+    },
+    "expected_copies": 0.8478,
+    "expected_dupes": 0.1321,
+    "expected_tokens": 0.0,
+    "mean_pulls": 80.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 80.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "monthly_example",
+    "budget": 80,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 353756310,
+    "trials": 10000,
+    "prob_at_least_one": 0.2504,
+    "probability_ci95": [
+      0.24200552095886585,
+      0.2589861710277759
+    ],
+    "first_copy_conditional": {
+      "n": 2504,
+      "mean": 39.72364217252396,
+      "median": 40.0,
+      "p75": 60.0,
+      "p90": 72.0,
+      "p95": 76.0
+    },
+    "censored_trials": 7496,
+    "copy_distribution": {
+      "0": 0.7496,
+      "1": 0.2201,
+      "2": 0.0273,
+      "3": 0.0028,
+      "4": 0.0002
+    },
+    "expected_copies": 0.2839,
+    "expected_dupes": 0.0335,
+    "expected_tokens": 0.0,
+    "mean_pulls": 80.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 80.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "monthly_example",
+    "budget": 80,
+    "accounting": "B",
+    "patch": 2,
+    "seed": 353756310,
+    "trials": 10000,
+    "prob_at_least_one": 0.7134,
+    "probability_ci95": [
+      0.7044569492381014,
+      0.7221791602572938
+    ],
+    "first_copy_conditional": {
+      "n": 7134,
+      "mean": 26.19161760583123,
+      "median": 10.0,
+      "p75": 42.0,
+      "p90": 64.69999999999982,
+      "p95": 72.0
+    },
+    "censored_trials": 2866,
+    "copy_distribution": {
+      "0": 0.2866,
+      "1": 0.5881,
+      "2": 0.113,
+      "3": 0.0107,
+      "4": 0.0016
+    },
+    "expected_copies": 0.8526,
+    "expected_dupes": 0.1392,
+    "expected_tokens": 0.0,
+    "mean_pulls": 80.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 80.0
+  },
+  {
+    "game": "HSR",
+    "variant": "featured_56_25_hypothesis",
+    "scenario": "uncensored_first_copy",
+    "seed": 1966121853,
+    "first_copy_uncensored": {
+      "n": 10000,
+      "mean": 99.6989,
+      "median": 90.0,
+      "p75": 132.0,
+      "p90": 180.0,
+      "p95": 180.0
+    }
+  },
+  {
+    "game": "HSR",
+    "variant": "refund_disabled",
+    "scenario": "refund_sensitivity",
+    "budget": 240,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 3637554908,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 104.2256,
+      "median": 90.0,
+      "p75": 148.0,
+      "p90": 180.0,
+      "p95": 180.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.3501,
+      "2": 0.4422,
+      "3": 0.1697,
+      "4": 0.0319,
+      "5": 0.0054,
+      "6": 0.0006,
+      "7": 0.0001
+    },
+    "expected_copies": 1.9025,
+    "expected_dupes": 0.9025,
+    "expected_tokens": 0.0,
+    "mean_pulls": 240.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 240.0
+  },
+  {
+    "game": "HSR",
+    "variant": "refund_illustrative",
+    "scenario": "refund_sensitivity",
+    "budget": 240,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 3581749120,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 105.102,
+      "median": 90.0,
+      "p75": 149.0,
+      "p90": 180.0,
+      "p95": 180.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.349,
+      "2": 0.4418,
+      "3": 0.1742,
+      "4": 0.031,
+      "5": 0.0038,
+      "6": 0.0002
+    },
+    "expected_copies": 1.8994,
+    "expected_dupes": 0.8994,
+    "expected_tokens": 0.0,
+    "mean_pulls": 240.0,
+    "mean_refund_earned": 4.6695,
+    "mean_refund_pulls": 0.0044,
+    "mean_refund_leftover": 4.5815,
+    "mean_initial_pulls_spent": 239.9956
+  },
+  {
+    "game": "HSR",
+    "variant": "refund_disabled",
+    "scenario": "refund_sensitivity",
+    "budget": 240,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 1830881582,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 104.3053,
+      "median": 90.0,
+      "p75": 144.0,
+      "p90": 180.0,
+      "p95": 180.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.3404,
+      "2": 0.4534,
+      "3": 0.1703,
+      "4": 0.0319,
+      "5": 0.0038,
+      "6": 0.0002
+    },
+    "expected_copies": 1.9059,
+    "expected_dupes": 0.9059,
+    "expected_tokens": 0.0,
+    "mean_pulls": 240.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 240.0
+  },
+  {
+    "game": "HSR",
+    "variant": "refund_illustrative",
+    "scenario": "refund_sensitivity",
+    "budget": 240,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 4030877704,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 104.2945,
+      "median": 90.0,
+      "p75": 146.0,
+      "p90": 180.0,
+      "p95": 180.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.3419,
+      "2": 0.4525,
+      "3": 0.1709,
+      "4": 0.0299,
+      "5": 0.0042,
+      "6": 0.0005,
+      "7": 0.0001
+    },
+    "expected_copies": 1.9039,
+    "expected_dupes": 0.9039,
+    "expected_tokens": 0.0,
+    "mean_pulls": 240.0057,
+    "mean_refund_earned": 4.7205,
+    "mean_refund_pulls": 0.0057,
+    "mean_refund_leftover": 4.6065,
+    "mean_initial_pulls_spent": 240.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "refund_disabled",
+    "scenario": "refund_sensitivity",
+    "budget": 240,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 1277348659,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 91.7611,
+      "median": 90.0,
+      "p75": 130.0,
+      "p90": 130.0,
+      "p95": 130.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.2829,
+      "2": 0.4536,
+      "3": 0.2029,
+      "4": 0.0502,
+      "5": 0.0092,
+      "6": 0.001,
+      "7": 0.0002
+    },
+    "expected_copies": 2.053,
+    "expected_dupes": 1.053,
+    "expected_tokens": 0.0,
+    "mean_pulls": 240.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 230.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "refund_illustrative",
+    "scenario": "refund_sensitivity",
+    "budget": 240,
+    "accounting": "A",
+    "patch": 1,
+    "seed": 3072437527,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 90.7036,
+      "median": 90.0,
+      "p75": 130.0,
+      "p90": 130.0,
+      "p95": 130.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.2837,
+      "2": 0.4423,
+      "3": 0.2109,
+      "4": 0.0536,
+      "5": 0.008,
+      "6": 0.0012,
+      "7": 0.0003
+    },
+    "expected_copies": 2.0647,
+    "expected_dupes": 1.0647,
+    "expected_tokens": 0.0,
+    "mean_pulls": 240.0,
+    "mean_refund_earned": 6.1215,
+    "mean_refund_pulls": 0.0131,
+    "mean_refund_leftover": 5.8595,
+    "mean_initial_pulls_spent": 229.9869
+  },
+  {
+    "game": "Endfield",
+    "variant": "refund_disabled",
+    "scenario": "refund_sensitivity",
+    "budget": 240,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 3501782408,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 91.62,
+      "median": 90.0,
+      "p75": 130.0,
+      "p90": 130.0,
+      "p95": 130.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.2467,
+      "2": 0.4369,
+      "3": 0.2369,
+      "4": 0.0634,
+      "5": 0.0143,
+      "6": 0.0015,
+      "7": 0.0003
+    },
+    "expected_copies": 2.1674,
+    "expected_dupes": 1.1674,
+    "expected_tokens": 1.0,
+    "mean_pulls": 250.0,
+    "mean_refund_earned": 0.0,
+    "mean_refund_pulls": 0.0,
+    "mean_refund_leftover": 0.0,
+    "mean_initial_pulls_spent": 240.0
+  },
+  {
+    "game": "Endfield",
+    "variant": "refund_illustrative",
+    "scenario": "refund_sensitivity",
+    "budget": 240,
+    "accounting": "B",
+    "patch": 1,
+    "seed": 3249872412,
+    "trials": 10000,
+    "prob_at_least_one": 1.0,
+    "probability_ci95": [
+      0.9996160016293234,
+      1.0
+    ],
+    "first_copy_conditional": {
+      "n": 10000,
+      "mean": 91.0547,
+      "median": 90.0,
+      "p75": 130.0,
+      "p90": 130.0,
+      "p95": 130.0
+    },
+    "censored_trials": 0,
+    "copy_distribution": {
+      "1": 0.2405,
+      "2": 0.4303,
+      "3": 0.2458,
+      "4": 0.0678,
+      "5": 0.0141,
+      "6": 0.0014,
+      "9": 0.0001
+    },
+    "expected_copies": 2.1895,
+    "expected_dupes": 1.1895,
+    "expected_tokens": 1.0,
+    "mean_pulls": 250.0223,
+    "mean_refund_earned": 6.8095,
+    "mean_refund_pulls": 0.0223,
+    "mean_refund_leftover": 6.3635,
+    "mean_initial_pulls_spent": 240.0
+  }
+]
