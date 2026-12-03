@@ -46,3 +46,7 @@ The supplied proposal is the primary modeling specification. Selected official p
 - https://support.hoyoverse.com/hc/en-us/articles/50913710696217-How-does-the-pity-system-work-for-different-banners-and-reruns — HSR base/consolidated rates and hard pity. This page does not document the proposed hidden curve or 56.25% hypothesis.
 
 Endfield 0.8%/80/120 and HSR character 50/50 carryover settings are transcribed from the proposal; the linked pages do not fully verify every parameter. Archive current in-game banner details before making real-game predictive claims. This implementation provides the code and experiment workflow, not a completed empirical study or final written report.
+
+## Distribution plot axes
+
+`results/first_copy_histogram.png` shows number of pulls on the horizontal axis and count of trials on the vertical axis. Each bar represents exactly one pull count. Separate panels show each game/model; their count scales may differ. Every panel includes all uncensored first-copy trials.

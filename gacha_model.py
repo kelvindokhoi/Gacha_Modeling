@@ -338,14 +338,23 @@ def make_figures(records, samples, output):
     import matplotlib
     matplotlib.use('Agg')
     import matplotlib.pyplot as plt
-    fig, ax = plt.subplots(figsize=(9, 5))
-    for name, values in samples.items():
-        ordered = np.sort(values)
-        ax.step(ordered, np.arange(1, len(ordered)+1)/len(ordered), where='post', label=name)
-    ax.set(xlabel='Executed attempts to first featured character', ylabel='Cumulative probability', ylim=(0, 1))
-    ax.legend(fontsize=8)
+    from matplotlib.ticker import MaxNLocator
+    fig, axes = plt.subplots(len(samples), 1, figsize=(10, 2.6 * len(samples)),
+                             sharex=True, squeeze=False)
+    maximum = max(int(np.max(values)) for values in samples.values())
+    bins = np.arange(0.5, maximum + 1.5, 1)
+    for ax, (name, values) in zip(axes.flat, samples.items()):
+        counts, _ = np.histogram(values, bins=bins)
+        assert counts.sum() == len(values)
+        ax.bar(np.arange(1, maximum + 1), counts, width=0.9, color='#2878B5')
+        ax.set(title=f'{name.replace("_", " ")} | {len(values):,} trials',
+               ylabel='Count (trials)', xlim=(0, maximum + 1))
+        ax.yaxis.set_major_locator(MaxNLocator(integer=True))
+        ax.grid(axis='y', alpha=0.2)
+        ax.set_axisbelow(True)
+    axes[-1, 0].set_xlabel('Number of pulls to first featured character (including bonus pulls)')
     fig.tight_layout()
-    fig.savefig(Path(output) / 'first_copy_cdf.png', dpi=160)
+    fig.savefig(Path(output) / 'first_copy_histogram.png', dpi=160)
     plt.close(fig)
     fig, ax = plt.subplots(figsize=(8, 5))
     for game in ('HSR', 'Endfield'):
