@@ -7,9 +7,11 @@ MTH305 Project 4. We simulate limited character banners in Honkai: Star Rail (HS
 | File | What it is |
 |---|---|
 | `Monte Carlo Modeling of Gacha Systems.txt` | The Task 1 proposal. This is the spec the code follows. |
-| `gacha_sim.py` | Our pull engine (`GachaSystem`) with HSR and Endfield parameters. Has known bugs; see the status section. |
-| `ADR-001_gacha_sim_fixes.md` | The decision record for fixing `gacha_sim.py`: what is wrong, the replacement code, and open questions. |
+| `gacha_sim.py` | Our pull engine (`GachaSystem`) with HSR and Endfield parameters, with the ADR-001 fixes applied. |
+| `ADR-001_gacha_sim_fixes.md` | The decision record for the `gacha_sim.py` fixes: what was wrong, the replacement code, what the first run showed, and what's still open. |
 | `monte_carlo_simulation.py` | The full simulation module: game rules, the pull loop, budgets, accounting A and B, two-patch carryover, summary statistics and the experiment matrix. |
+| `task2_model_data.py` | The Task 2 script. Runs `GachaSystem` from `gacha_sim.py` through trials, budgets, accounting A and B and two patches, and writes the tables and plots in `task2_results/`. |
+| `task2_results/` | The first full run: 10,000 trials per configuration. Start with `00_headline_numbers.txt`. |
 
 ## Running it
 
@@ -102,10 +104,10 @@ These checks were run against `monte_carlo_simulation.py`:
 
 ## Status
 
-- `gacha_sim.py` still has the bugs listed in `ADR-001_gacha_sim_fixes.md`. The fixes are written and tested but not applied yet.
-- The Task 2 script that runs `GachaSystem` for HSR and Endfield and writes CSV tables and plots comes after the fixes.
-- We still have to decide whether the first-copy pull counts urgent pulls (an open question in the ADR).
-- The income ledgers and the refund tables are placeholders.
+- The ADR-001 fixes are in `gacha_sim.py`.
+- `task2_model_data.py` has run at 10,000 trials, and all 25 checks in `task2_results/05_validation_checks.csv` passed. To rerun it, use `python task2_model_data.py` (15 to 20 minutes, or `--trials 1000` for a quick pass).
+- First-copy pulls count every attempt, including Endfield's urgent pulls. Regular-pull numbers are in separate columns.
+- The income ledgers and the refund tables are placeholders, so the income rows in the results aren't real yet.
 - The comparison with public HSR records is waiting on data.
 
 ## Sources

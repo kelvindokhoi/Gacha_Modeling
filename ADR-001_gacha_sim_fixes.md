@@ -1,6 +1,6 @@
 # ADR-001: Fixes to the GachaSystem pull engine
 
-Status: Proposed. Nothing in `gacha_sim.py` has changed yet.
+Status: Accepted and applied in commit `fe14577`. The first full results using the fixed engine are in commit `f33e1a3`.
 
 Date: December 2, 2026
 
@@ -173,6 +173,12 @@ Results will shift once the fixes go in. Pity resetting after a loss and hard pi
 
 Our existing variable names stay the same, so code that reads `featured_copy`, `history` or `first_copy_milestone` still works.
 
+### What happened after applying it
+
+The Task 2 script (`task2_model_data.py`) ran the fixed engine for 10,000 trials per configuration, and all 25 validation checks passed. The longest gap between top-rarity drops never went past hard pity: 90 for HSR and 80 for Endfield. The slowest first copy took 180 pulls for HSR and 120 regular pulls for Endfield. The featured share without a guarantee matched 0.5, or 0.5625 under the hypothesis. The Endfield rewards fired once each at 30, 60 and 240. The fixed engine also agrees with the separate engine in `monte_carlo_simulation.py` on the average first-copy pull for all four models.
+
+With the fixes in, HSR takes 104.7 pulls on average for the first featured copy and Endfield takes 88.2. We have no numbers from the old engine to compare against, because Endfield crashed and the HSR budget loop didn't exist.
+
 ## Alternatives considered
 
 We thought about leaving `gacha_sim.py` alone and using the engine in `monte_carlo_simulation.py`. It already follows the proposal and passes the validation checks. We decided against it because `gacha_sim.py` is the model we built ourselves and the one Task 2 asks us to describe.
@@ -181,6 +187,6 @@ We also thought about patching the bugs inside the Task 2 script, around the cla
 
 ## Open questions
 
-The first-copy pull number ignores urgent pulls right now, because `pull_number` only counts regular pulls. If we want total attempts, we should record `self.pull_number + self.extra_pull_count` instead. We need to pick one before running the experiments.
+Settled: how to count the first-copy pull. The engine still records `first_copy_milestone` in regular pulls, so an urgent-pull win shows up as pull 30. The Task 2 script counts every attempt, urgent pulls included, because that's what a budget pays for. It reports regular-pull numbers in separate columns, so both are available.
 
-The Endfield soft pity (+5% per pull after 65 pulls) and the pity reset on any 6-star drop, including the forced 120th, come from the Endfield Talos Wiki (https://endfield.wiki.gg/wiki/Headhunting). It's a community wiki, so the report should cite it as that, and the official in-game banner details are the better source if we can archive them. Game8 lists 75.8% on pull 79, which only works if pull 65 already gets the boost, so the sources don't fully agree on which pull is first.
+Still open: the Endfield soft pity (+5% per pull after 65 pulls) and the pity reset on any 6-star drop, including the forced 120th, come from the Endfield Talos Wiki (https://endfield.wiki.gg/wiki/Headhunting). It's a community wiki, so the report should cite it as that, and the official in-game banner details are the better source if we can archive them. Game8 lists 75.8% on pull 79, which only works if pull 65 already gets the boost, so the sources don't fully agree on which pull is first.
