@@ -1,0 +1,11 @@
+stateDiagram-v2
+    [*] --> N_base
+    state "No guarantee<br/>base rate<br/>(pulls 1-66 since last drop)" as N_base
+    state "No guarantee<br/>soft pity<br/>(pulls 67-79 since last drop)" as N_soft
+    state "No guarantee<br/>hard pity<br/>(pull 80 since last drop)" as N_hard
+    N_base --> N_base : no drop 97.98%<br/>drop, won 50/50 0.40%<br/>drop, lost 50/50 0.40%<br/>first-copy guarantee pull, featured 0.15%
+    N_base --> N_soft : no drop 1.07%
+    N_soft --> N_base : drop, won 50/50 9.65%<br/>drop, lost 50/50 9.68%<br/>first-copy guarantee pull, featured 0.22%
+    N_soft --> N_soft : no drop 80.42%
+    N_soft --> N_hard : no drop 0.03%
+    N_hard --> N_base : drop, won 50/50 33.33%<br/>drop, lost 50/50 66.67%

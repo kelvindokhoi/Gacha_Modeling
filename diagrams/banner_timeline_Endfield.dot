@@ -1,0 +1,32 @@
+digraph banner_timeline {
+  rankdir=TB;
+  label="Endfield: one banner, counted in regular pulls (traced from gacha_sim.py)"; labelloc=t; fontsize=16; fontname=Helvetica;
+  node [shape=box, style="rounded,filled", fillcolor="#d6e6f5", fontname=Helvetica, fontsize=11];
+  edge [fontname=Helvetica, fontsize=9];
+  banner_start [label="Banner starts\npull_number = 0", fillcolor="#e8e8e8"];
+  pulls_1_29 [label="Pulls 1-29"];
+  banner_start -> pulls_1_29;
+  event_30 [label="Pull 30\n+10 urgent pulls (base rate, pity unchanged)", fillcolor="#fde2c8"];
+  pulls_1_29 -> event_30;
+  pulls_31_59 [label="Pulls 31-59"];
+  event_30 -> pulls_31_59;
+  event_60 [label="Pull 60\n+10 urgent pulls (base rate, pity unchanged)", fillcolor="#fde2c8"];
+  pulls_31_59 -> event_60;
+  pulls_61_119 [label="Pulls 61-119"];
+  event_60 -> pulls_61_119;
+  event_120 [label="Pull 120\nfirst featured copy certain by this pull", fillcolor="#fde2c8"];
+  pulls_61_119 -> event_120;
+  pulls_121_239 [label="Pulls 121-239"];
+  event_120 -> pulls_121_239;
+  event_240 [label="Pull 240\n+1 potential token", fillcolor="#fde2c8"];
+  pulls_121_239 -> event_240;
+  pulls_241_479 [label="Pulls 241-479"];
+  event_240 -> pulls_241_479;
+  event_480 [label="Pull 480\n+1 potential token", fillcolor="#fde2c8"];
+  pulls_241_479 -> event_480;
+  continue_pulling [label="Pulls 481+"];
+  event_480 -> continue_pulling;
+  next_banner [label="new_season()\nkeeps: guaranteed, pity, tokens\nresets: extra_history, extra_pull_count, featured_copy, first_copy_milestone\nhistory, pull_number, won_featured_on_regular_pull", fillcolor="#e8e8e8"];
+  continue_pulling -> next_banner [label="banner ends"];
+  next_banner -> banner_start [style=dashed, constraint=false, label="next banner"];
+}

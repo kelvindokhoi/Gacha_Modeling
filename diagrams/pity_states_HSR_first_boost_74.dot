@@ -1,0 +1,23 @@
+digraph pity_states {
+  rankdir=LR;
+  label="HSR first boost 74: pity and guarantee state per pull (traced from gacha_sim.py)"; labelloc=t; fontsize=16; fontname=Helvetica;
+  node [shape=box, style="rounded,filled", fontname=Helvetica, fontsize=11];
+  edge [fontname=Helvetica, fontsize=9];
+  start [shape=point, width=0.15];
+  start -> N_base;
+  N_base [label="No guarantee\nbase rate\n(pulls 1-73 since last drop)", fillcolor="#d6e6f5"];
+  N_soft [label="No guarantee\nsoft pity\n(pulls 74-86 since last drop)", fillcolor="#d6e6f5"];
+  G_base [label="Guaranteed featured\nbase rate\n(pulls 1-73 since last drop)", fillcolor="#fde2c8"];
+  G_soft [label="Guaranteed featured\nsoft pity\n(pulls 74-86 since last drop)", fillcolor="#fde2c8"];
+  N_base -> N_base [label="no drop 98.31%\ndrop, won 50/50 0.30%", style=solid];
+  N_base -> N_soft [label="no drop 1.09%", style=dashed];
+  N_base -> G_base [label="drop, lost 50/50 0.29%", style=solid];
+  N_soft -> N_base [label="drop, won 50/50 10.33%", style=solid];
+  N_soft -> N_soft [label="no drop 78.80%", style=dashed];
+  N_soft -> G_base [label="drop, lost 50/50 10.88%", style=solid];
+  G_base -> N_base [label="drop, guaranteed featured 0.61%", style=solid];
+  G_base -> G_base [label="no drop 98.31%", style=dashed];
+  G_base -> G_soft [label="no drop 1.08%", style=dashed];
+  G_soft -> N_base [label="drop, guaranteed featured 21.07%", style=solid];
+  G_soft -> G_soft [label="no drop 78.93%", style=dashed];
+}

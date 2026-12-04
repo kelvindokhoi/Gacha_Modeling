@@ -1,0 +1,56 @@
+{
+  "title": "Endfield: pity and guarantee state per pull (traced from gacha_sim.py)",
+  "states": [
+    {
+      "id": "N_base",
+      "label": "No guarantee\nbase rate\n(pulls 1-66 since last drop)"
+    },
+    {
+      "id": "N_soft",
+      "label": "No guarantee\nsoft pity\n(pulls 67-79 since last drop)"
+    },
+    {
+      "id": "N_hard",
+      "label": "No guarantee\nhard pity\n(pull 80 since last drop)"
+    }
+  ],
+  "initial": "N_base",
+  "transitions": [
+    {
+      "from": "N_base",
+      "to": "N_base",
+      "label": "no drop 97.98%; drop, won 50/50 0.40%; drop, lost 50/50 0.40%; first-copy guarantee pull, featured 0.15%",
+      "p": 0.9892861557223729
+    },
+    {
+      "from": "N_base",
+      "to": "N_soft",
+      "label": "no drop 1.07%",
+      "p": 0.010713844277627166
+    },
+    {
+      "from": "N_soft",
+      "to": "N_base",
+      "label": "drop, won 50/50 9.65%; drop, lost 50/50 9.68%; first-copy guarantee pull, featured 0.22%",
+      "p": 0.1955068361139553
+    },
+    {
+      "from": "N_soft",
+      "to": "N_soft",
+      "label": "no drop 80.42%",
+      "p": 0.8042221285309884
+    },
+    {
+      "from": "N_soft",
+      "to": "N_hard",
+      "label": "no drop 0.03%",
+      "p": 0.0002710353550563151
+    },
+    {
+      "from": "N_hard",
+      "to": "N_base",
+      "label": "drop, won 50/50 33.33%; drop, lost 50/50 66.67%",
+      "p": 1.0
+    }
+  ]
+}

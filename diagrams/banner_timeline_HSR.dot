@@ -1,0 +1,16 @@
+digraph banner_timeline {
+  rankdir=TB;
+  label="HSR: one banner, counted in regular pulls (traced from gacha_sim.py)"; labelloc=t; fontsize=16; fontname=Helvetica;
+  node [shape=box, style="rounded,filled", fillcolor="#d6e6f5", fontname=Helvetica, fontsize=11];
+  edge [fontname=Helvetica, fontsize=9];
+  banner_start [label="Banner starts\npull_number = 0", fillcolor="#e8e8e8"];
+  pulls_1_179 [label="Pulls 1-179"];
+  banner_start -> pulls_1_179;
+  event_180 [label="Pull 180\nfirst featured copy certain by this pull", fillcolor="#fde2c8"];
+  pulls_1_179 -> event_180;
+  continue_pulling [label="Pulls 181+"];
+  event_180 -> continue_pulling;
+  next_banner [label="new_season()\nkeeps: guaranteed, pity, tokens\nresets: extra_history, extra_pull_count, featured_copy, first_copy_milestone\nhistory, pull_number, won_featured_on_regular_pull", fillcolor="#e8e8e8"];
+  continue_pulling -> next_banner [label="banner ends"];
+  next_banner -> banner_start [style=dashed, constraint=false, label="next banner"];
+}
