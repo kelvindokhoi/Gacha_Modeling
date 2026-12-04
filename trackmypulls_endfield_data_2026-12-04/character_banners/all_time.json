@@ -1,0 +1,344 @@
+{
+  "players": 5792,
+  "totalPulls": 1571612,
+  "rarities": {
+    "5": {
+      "count": 207023,
+      "rate": 13.17,
+      "avgPity": 6.9,
+      "pityDistribution": [
+        19527,
+        17258,
+        15500,
+        13940,
+        12338,
+        11152,
+        10105,
+        8846,
+        7968,
+        85886
+      ]
+    },
+    "6": {
+      "count": 31272,
+      "rate": 1.99,
+      "avgPity": 48,
+      "pityDistribution": [
+        426,
+        384,
+        373,
+        393,
+        321,
+        394,
+        364,
+        355,
+        390,
+        359,
+        345,
+        355,
+        309,
+        351,
+        294,
+        324,
+        322,
+        291,
+        312,
+        301,
+        319,
+        273,
+        266,
+        296,
+        224,
+        268,
+        239,
+        259,
+        241,
+        264,
+        250,
+        218,
+        235,
+        225,
+        239,
+        216,
+        209,
+        242,
+        200,
+        225,
+        215,
+        219,
+        226,
+        242,
+        226,
+        239,
+        258,
+        276,
+        280,
+        264,
+        277,
+        264,
+        270,
+        261,
+        248,
+        195,
+        208,
+        199,
+        206,
+        197,
+        203,
+        195,
+        194,
+        177,
+        181,
+        689,
+        1197,
+        1545,
+        1719,
+        1639,
+        1410,
+        1191,
+        857,
+        575,
+        385,
+        276,
+        245,
+        260,
+        278,
+        262
+      ]
+    }
+  },
+  "fiftyFifty": null,
+  "topItems": [
+    {
+      "name": "Laevatain",
+      "category": "c",
+      "quality": 6,
+      "count": 4561,
+      "share": 14.58
+    },
+    {
+      "name": "Gilberta",
+      "category": "c",
+      "quality": 6,
+      "count": 3290,
+      "share": 10.52
+    },
+    {
+      "name": "Yvonne",
+      "category": "c",
+      "quality": 6,
+      "count": 2624,
+      "share": 8.39
+    },
+    {
+      "name": "Zhuang Fangyi",
+      "category": "c",
+      "quality": 6,
+      "count": 2143,
+      "share": 6.85
+    },
+    {
+      "name": "Ember",
+      "category": "c",
+      "quality": 6,
+      "count": 1904,
+      "share": 6.09
+    },
+    {
+      "name": "Ardelia",
+      "category": "c",
+      "quality": 6,
+      "count": 1901,
+      "share": 6.08
+    },
+    {
+      "name": "Lifeng",
+      "category": "c",
+      "quality": 6,
+      "count": 1867,
+      "share": 5.97
+    },
+    {
+      "name": "Last Rite",
+      "category": "c",
+      "quality": 6,
+      "count": 1850,
+      "share": 5.92
+    },
+    {
+      "name": "Wulfgard",
+      "category": "c",
+      "quality": 5,
+      "count": 23139,
+      "share": 11.18
+    },
+    {
+      "name": "Arclight",
+      "category": "c",
+      "quality": 5,
+      "count": 23123,
+      "share": 11.17
+    },
+    {
+      "name": "Avywenna",
+      "category": "c",
+      "quality": 5,
+      "count": 23072,
+      "share": 11.14
+    },
+    {
+      "name": "Xaihi",
+      "category": "c",
+      "quality": 5,
+      "count": 23048,
+      "share": 11.13
+    },
+    {
+      "name": "Da Pan",
+      "category": "c",
+      "quality": 5,
+      "count": 23014,
+      "share": 11.12
+    },
+    {
+      "name": "Alesh",
+      "category": "c",
+      "quality": 5,
+      "count": 22971,
+      "share": 11.1
+    },
+    {
+      "name": "Snowshine",
+      "category": "c",
+      "quality": 5,
+      "count": 22966,
+      "share": 11.09
+    },
+    {
+      "name": "Perlica",
+      "category": "c",
+      "quality": 5,
+      "count": 22875,
+      "share": 11.05
+    }
+  ],
+  "estimated": {
+    "players": 5792,
+    "totalPulls": 3154435,
+    "topItems": [
+      {
+        "name": "Zhuang Fangyi",
+        "category": "c",
+        "quality": 6,
+        "count": 5223,
+        "share": 8.19
+      },
+      {
+        "name": "Laevatain",
+        "category": "c",
+        "quality": 6,
+        "count": 4782,
+        "share": 7.5
+      },
+      {
+        "name": "Yvonne",
+        "category": "c",
+        "quality": 6,
+        "count": 4288,
+        "share": 6.72
+      },
+      {
+        "name": "Rossi",
+        "category": "c",
+        "quality": 6,
+        "count": 4268,
+        "share": 6.69
+      },
+      {
+        "name": "Gilberta",
+        "category": "c",
+        "quality": 6,
+        "count": 4033,
+        "share": 6.32
+      },
+      {
+        "name": "Ardelia",
+        "category": "c",
+        "quality": 6,
+        "count": 3902,
+        "share": 6.12
+      },
+      {
+        "name": "Ember",
+        "category": "c",
+        "quality": 6,
+        "count": 3886,
+        "share": 6.09
+      },
+      {
+        "name": "Last Rite",
+        "category": "c",
+        "quality": 6,
+        "count": 3788,
+        "share": 5.94
+      },
+      {
+        "name": "Arclight",
+        "category": "c",
+        "quality": 5,
+        "count": 46572,
+        "share": 11.24
+      },
+      {
+        "name": "Wulfgard",
+        "category": "c",
+        "quality": 5,
+        "count": 46272,
+        "share": 11.16
+      },
+      {
+        "name": "Snowshine",
+        "category": "c",
+        "quality": 5,
+        "count": 46180,
+        "share": 11.14
+      },
+      {
+        "name": "Avywenna",
+        "category": "c",
+        "quality": 5,
+        "count": 46136,
+        "share": 11.13
+      },
+      {
+        "name": "Xaihi",
+        "category": "c",
+        "quality": 5,
+        "count": 46098,
+        "share": 11.12
+      },
+      {
+        "name": "Perlica",
+        "category": "c",
+        "quality": 5,
+        "count": 46005,
+        "share": 11.1
+      },
+      {
+        "name": "Alesh",
+        "category": "c",
+        "quality": 5,
+        "count": 45889,
+        "share": 11.07
+      },
+      {
+        "name": "Da Pan",
+        "category": "c",
+        "quality": 5,
+        "count": 45829,
+        "share": 11.06
+      }
+    ],
+    "coverage": 0.498
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "url": "https://trackmypulls.com/en/endfield/global-stats.txt",
+  "page_url": "https://trackmypulls.com/en/endfield/global-stats",
+  "retrieved_at_utc": "2026-12-04T16:07:07.070009+00:00",
+  "http_status": 200,
+  "content_type": "text/plain; charset=utf-8",
+  "raw_sha256": "c9dca23f69acdaa8ef717ebf76ef589b0062cb8fc623ffe489804a2df63f534b",
+  "raw_file": "raw/global-stats.txt",
+  "transport": "Public Next.js React Server Components text payload; embedded globalStats JSON"
+}

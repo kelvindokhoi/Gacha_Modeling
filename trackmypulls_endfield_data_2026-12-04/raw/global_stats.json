@@ -1,0 +1,5693 @@
+{
+  "game": "endfield",
+  "updatedAt": "2026-12-03T09:57:55.003Z",
+  "summary": {
+    "players": 5831,
+    "totalPulls": 3131871,
+    "topRarityPulls": 94516,
+    "estimated": {
+      "players": 5831,
+      "totalPulls": 6152673,
+      "topRarityPulls": 190695,
+      "coverage": 0.509
+    }
+  },
+  "banners": {
+    "special": {
+      "players": 5792,
+      "totalPulls": 1571612,
+      "rarities": {
+        "5": {
+          "count": 207023,
+          "rate": 13.17,
+          "avgPity": 6.9,
+          "pityDistribution": [
+            19527,
+            17258,
+            15500,
+            13940,
+            12338,
+            11152,
+            10105,
+            8846,
+            7968,
+            85886
+          ]
+        },
+        "6": {
+          "count": 31272,
+          "rate": 1.99,
+          "avgPity": 48,
+          "pityDistribution": [
+            426,
+            384,
+            373,
+            393,
+            321,
+            394,
+            364,
+            355,
+            390,
+            359,
+            345,
+            355,
+            309,
+            351,
+            294,
+            324,
+            322,
+            291,
+            312,
+            301,
+            319,
+            273,
+            266,
+            296,
+            224,
+            268,
+            239,
+            259,
+            241,
+            264,
+            250,
+            218,
+            235,
+            225,
+            239,
+            216,
+            209,
+            242,
+            200,
+            225,
+            215,
+            219,
+            226,
+            242,
+            226,
+            239,
+            258,
+            276,
+            280,
+            264,
+            277,
+            264,
+            270,
+            261,
+            248,
+            195,
+            208,
+            199,
+            206,
+            197,
+            203,
+            195,
+            194,
+            177,
+            181,
+            689,
+            1197,
+            1545,
+            1719,
+            1639,
+            1410,
+            1191,
+            857,
+            575,
+            385,
+            276,
+            245,
+            260,
+            278,
+            262
+          ]
+        }
+      },
+      "fiftyFifty": null,
+      "topItems": [
+        {
+          "name": "Laevatain",
+          "category": "c",
+          "quality": 6,
+          "count": 4561,
+          "share": 14.58
+        },
+        {
+          "name": "Gilberta",
+          "category": "c",
+          "quality": 6,
+          "count": 3290,
+          "share": 10.52
+        },
+        {
+          "name": "Yvonne",
+          "category": "c",
+          "quality": 6,
+          "count": 2624,
+          "share": 8.39
+        },
+        {
+          "name": "Zhuang Fangyi",
+          "category": "c",
+          "quality": 6,
+          "count": 2143,
+          "share": 6.85
+        },
+        {
+          "name": "Ember",
+          "category": "c",
+          "quality": 6,
+          "count": 1904,
+          "share": 6.09
+        },
+        {
+          "name": "Ardelia",
+          "category": "c",
+          "quality": 6,
+          "count": 1901,
+          "share": 6.08
+        },
+        {
+          "name": "Lifeng",
+          "category": "c",
+          "quality": 6,
+          "count": 1867,
+          "share": 5.97
+        },
+        {
+          "name": "Last Rite",
+          "category": "c",
+          "quality": 6,
+          "count": 1850,
+          "share": 5.92
+        },
+        {
+          "name": "Wulfgard",
+          "category": "c",
+          "quality": 5,
+          "count": 23139,
+          "share": 11.18
+        },
+        {
+          "name": "Arclight",
+          "category": "c",
+          "quality": 5,
+          "count": 23123,
+          "share": 11.17
+        },
+        {
+          "name": "Avywenna",
+          "category": "c",
+          "quality": 5,
+          "count": 23072,
+          "share": 11.14
+        },
+        {
+          "name": "Xaihi",
+          "category": "c",
+          "quality": 5,
+          "count": 23048,
+          "share": 11.13
+        },
+        {
+          "name": "Da Pan",
+          "category": "c",
+          "quality": 5,
+          "count": 23014,
+          "share": 11.12
+        },
+        {
+          "name": "Alesh",
+          "category": "c",
+          "quality": 5,
+          "count": 22971,
+          "share": 11.1
+        },
+        {
+          "name": "Snowshine",
+          "category": "c",
+          "quality": 5,
+          "count": 22966,
+          "share": 11.09
+        },
+        {
+          "name": "Perlica",
+          "category": "c",
+          "quality": 5,
+          "count": 22875,
+          "share": 11.05
+        }
+      ],
+      "estimated": {
+        "players": 5792,
+        "totalPulls": 3154435,
+        "topItems": [
+          {
+            "name": "Zhuang Fangyi",
+            "category": "c",
+            "quality": 6,
+            "count": 5223,
+            "share": 8.19
+          },
+          {
+            "name": "Laevatain",
+            "category": "c",
+            "quality": 6,
+            "count": 4782,
+            "share": 7.5
+          },
+          {
+            "name": "Yvonne",
+            "category": "c",
+            "quality": 6,
+            "count": 4288,
+            "share": 6.72
+          },
+          {
+            "name": "Rossi",
+            "category": "c",
+            "quality": 6,
+            "count": 4268,
+            "share": 6.69
+          },
+          {
+            "name": "Gilberta",
+            "category": "c",
+            "quality": 6,
+            "count": 4033,
+            "share": 6.32
+          },
+          {
+            "name": "Ardelia",
+            "category": "c",
+            "quality": 6,
+            "count": 3902,
+            "share": 6.12
+          },
+          {
+            "name": "Ember",
+            "category": "c",
+            "quality": 6,
+            "count": 3886,
+            "share": 6.09
+          },
+          {
+            "name": "Last Rite",
+            "category": "c",
+            "quality": 6,
+            "count": 3788,
+            "share": 5.94
+          },
+          {
+            "name": "Arclight",
+            "category": "c",
+            "quality": 5,
+            "count": 46572,
+            "share": 11.24
+          },
+          {
+            "name": "Wulfgard",
+            "category": "c",
+            "quality": 5,
+            "count": 46272,
+            "share": 11.16
+          },
+          {
+            "name": "Snowshine",
+            "category": "c",
+            "quality": 5,
+            "count": 46180,
+            "share": 11.14
+          },
+          {
+            "name": "Avywenna",
+            "category": "c",
+            "quality": 5,
+            "count": 46136,
+            "share": 11.13
+          },
+          {
+            "name": "Xaihi",
+            "category": "c",
+            "quality": 5,
+            "count": 46098,
+            "share": 11.12
+          },
+          {
+            "name": "Perlica",
+            "category": "c",
+            "quality": 5,
+            "count": 46005,
+            "share": 11.1
+          },
+          {
+            "name": "Alesh",
+            "category": "c",
+            "quality": 5,
+            "count": 45889,
+            "share": 11.07
+          },
+          {
+            "name": "Da Pan",
+            "category": "c",
+            "quality": 5,
+            "count": 45829,
+            "share": 11.06
+          }
+        ],
+        "coverage": 0.498
+      },
+      "phases": [
+        {
+          "id": "1.6-2",
+          "version": "1.6",
+          "phase": 2,
+          "start": "2026-11-05",
+          "end": "2026-11-26",
+          "bannerNames": [
+            "The Hearth Fire Beckons the Starry Flow"
+          ],
+          "featured": [
+            {
+              "name": "Argent Flow",
+              "quality": 6,
+              "category": "c",
+              "count": 1020
+            }
+          ],
+          "stats": {
+            "players": 323,
+            "totalPulls": 28906,
+            "rarities": {
+              "5": {
+                "count": 3465,
+                "rate": 11.99,
+                "avgPity": 7.6,
+                "pityDistribution": [
+                  342,
+                  308,
+                  237,
+                  204,
+                  191,
+                  173,
+                  162,
+                  133,
+                  106,
+                  1205
+                ]
+              },
+              "6": {
+                "count": 505,
+                "rate": 1.75,
+                "avgPity": 53.3,
+                "pityDistribution": [
+                  4,
+                  6,
+                  5,
+                  7,
+                  5,
+                  3,
+                  2,
+                  8,
+                  5,
+                  7,
+                  10,
+                  6,
+                  9,
+                  1,
+                  3,
+                  6,
+                  4,
+                  2,
+                  5,
+                  4,
+                  8,
+                  5,
+                  5,
+                  4,
+                  6,
+                  4,
+                  2,
+                  4,
+                  5,
+                  2,
+                  2,
+                  3,
+                  4,
+                  3,
+                  6,
+                  0,
+                  3,
+                  4,
+                  7,
+                  4,
+                  1,
+                  3,
+                  1,
+                  3,
+                  3,
+                  3,
+                  1,
+                  8,
+                  3,
+                  6,
+                  8,
+                  3,
+                  4,
+                  3,
+                  4,
+                  4,
+                  2,
+                  3,
+                  3,
+                  1,
+                  6,
+                  1,
+                  4,
+                  2,
+                  1,
+                  2,
+                  9,
+                  7,
+                  7,
+                  7,
+                  11,
+                  3,
+                  9,
+                  3,
+                  2,
+                  6,
+                  9,
+                  18,
+                  13,
+                  18
+                ]
+              }
+            },
+            "fiftyFifty": null,
+            "topItems": [
+              {
+                "name": "Argent Flow",
+                "category": "c",
+                "quality": 6,
+                "count": 204,
+                "share": 40.4
+              },
+              {
+                "name": "Kay",
+                "category": "c",
+                "quality": 6,
+                "count": 82,
+                "share": 16.24
+              },
+              {
+                "name": "Last Rite",
+                "category": "c",
+                "quality": 6,
+                "count": 40,
+                "share": 7.92
+              },
+              {
+                "name": "Lifeng",
+                "category": "c",
+                "quality": 6,
+                "count": 39,
+                "share": 7.72
+              },
+              {
+                "name": "Ember",
+                "category": "c",
+                "quality": 6,
+                "count": 33,
+                "share": 6.53
+              },
+              {
+                "name": "Pogranichnik",
+                "category": "c",
+                "quality": 6,
+                "count": 33,
+                "share": 6.53
+              },
+              {
+                "name": "Ardelia",
+                "category": "c",
+                "quality": 6,
+                "count": 26,
+                "share": 5.15
+              },
+              {
+                "name": "Si",
+                "category": "c",
+                "quality": 6,
+                "count": 26,
+                "share": 5.15
+              },
+              {
+                "name": "Arclight",
+                "category": "c",
+                "quality": 5,
+                "count": 417,
+                "share": 12.03
+              },
+              {
+                "name": "Da Pan",
+                "category": "c",
+                "quality": 5,
+                "count": 396,
+                "share": 11.43
+              },
+              {
+                "name": "Chen Qianyu",
+                "category": "c",
+                "quality": 5,
+                "count": 392,
+                "share": 11.31
+              },
+              {
+                "name": "Avywenna",
+                "category": "c",
+                "quality": 5,
+                "count": 391,
+                "share": 11.28
+              },
+              {
+                "name": "Wulfgard",
+                "category": "c",
+                "quality": 5,
+                "count": 388,
+                "share": 11.2
+              },
+              {
+                "name": "Alesh",
+                "category": "c",
+                "quality": 5,
+                "count": 374,
+                "share": 10.79
+              },
+              {
+                "name": "Snowshine",
+                "category": "c",
+                "quality": 5,
+                "count": 372,
+                "share": 10.74
+              },
+              {
+                "name": "Perlica",
+                "category": "c",
+                "quality": 5,
+                "count": 370,
+                "share": 10.68
+              }
+            ],
+            "estimated": {
+              "players": 323,
+              "totalPulls": 144530,
+              "topItems": [
+                {
+                  "name": "Argent Flow",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 1020,
+                  "share": 40.4
+                },
+                {
+                  "name": "Kay",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 410,
+                  "share": 16.24
+                },
+                {
+                  "name": "Last Rite",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 200,
+                  "share": 7.92
+                },
+                {
+                  "name": "Lifeng",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 195,
+                  "share": 7.72
+                },
+                {
+                  "name": "Ember",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 165,
+                  "share": 6.53
+                },
+                {
+                  "name": "Pogranichnik",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 165,
+                  "share": 6.53
+                },
+                {
+                  "name": "Ardelia",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 130,
+                  "share": 5.15
+                },
+                {
+                  "name": "Si",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 130,
+                  "share": 5.15
+                },
+                {
+                  "name": "Arclight",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 2085,
+                  "share": 12.03
+                },
+                {
+                  "name": "Da Pan",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 1980,
+                  "share": 11.43
+                },
+                {
+                  "name": "Chen Qianyu",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 1960,
+                  "share": 11.31
+                },
+                {
+                  "name": "Avywenna",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 1955,
+                  "share": 11.28
+                },
+                {
+                  "name": "Wulfgard",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 1940,
+                  "share": 11.2
+                },
+                {
+                  "name": "Alesh",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 1870,
+                  "share": 10.79
+                },
+                {
+                  "name": "Snowshine",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 1860,
+                  "share": 10.74
+                },
+                {
+                  "name": "Perlica",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 1850,
+                  "share": 10.68
+                }
+              ],
+              "coverage": 0.2
+            }
+          }
+        },
+        {
+          "id": "1.6-1",
+          "version": "1.6",
+          "phase": 1,
+          "start": "2026-10-15",
+          "end": "2026-11-05",
+          "bannerNames": [
+            "Rejuvenation"
+          ],
+          "featured": [
+            {
+              "name": "Si",
+              "quality": 6,
+              "category": "c",
+              "count": 2261
+            }
+          ],
+          "stats": {
+            "players": 608,
+            "totalPulls": 72955,
+            "rarities": {
+              "5": {
+                "count": 8848,
+                "rate": 12.13,
+                "avgPity": 7.5,
+                "pityDistribution": [
+                  775,
+                  723,
+                  651,
+                  570,
+                  548,
+                  455,
+                  381,
+                  328,
+                  322,
+                  3268
+                ]
+              },
+              "6": {
+                "count": 1393,
+                "rate": 1.91,
+                "avgPity": 54.7,
+                "pityDistribution": [
+                  15,
+                  10,
+                  15,
+                  13,
+                  10,
+                  14,
+                  13,
+                  10,
+                  15,
+                  12,
+                  8,
+                  16,
+                  5,
+                  13,
+                  13,
+                  23,
+                  13,
+                  10,
+                  17,
+                  13,
+                  8,
+                  9,
+                  10,
+                  19,
+                  8,
+                  10,
+                  10,
+                  8,
+                  10,
+                  8,
+                  8,
+                  5,
+                  12,
+                  8,
+                  11,
+                  10,
+                  3,
+                  11,
+                  12,
+                  7,
+                  8,
+                  13,
+                  9,
+                  9,
+                  6,
+                  5,
+                  8,
+                  9,
+                  9,
+                  6,
+                  11,
+                  10,
+                  13,
+                  4,
+                  13,
+                  7,
+                  12,
+                  8,
+                  11,
+                  3,
+                  9,
+                  7,
+                  16,
+                  11,
+                  5,
+                  14,
+                  28,
+                  29,
+                  49,
+                  46,
+                  46,
+                  35,
+                  30,
+                  16,
+                  19,
+                  16,
+                  30,
+                  34,
+                  45,
+                  50
+                ]
+              }
+            },
+            "fiftyFifty": null,
+            "topItems": [
+              {
+                "name": "Si",
+                "category": "c",
+                "quality": 6,
+                "count": 824,
+                "share": 59.15
+              },
+              {
+                "name": "Liino",
+                "category": "c",
+                "quality": 6,
+                "count": 100,
+                "share": 7.18
+              },
+              {
+                "name": "Typhoeus",
+                "category": "c",
+                "quality": 6,
+                "count": 85,
+                "share": 6.1
+              },
+              {
+                "name": "Ember",
+                "category": "c",
+                "quality": 6,
+                "count": 84,
+                "share": 6.03
+              },
+              {
+                "name": "Last Rite",
+                "category": "c",
+                "quality": 6,
+                "count": 80,
+                "share": 5.74
+              },
+              {
+                "name": "Pogranichnik",
+                "category": "c",
+                "quality": 6,
+                "count": 77,
+                "share": 5.53
+              },
+              {
+                "name": "Lifeng",
+                "category": "c",
+                "quality": 6,
+                "count": 74,
+                "share": 5.31
+              },
+              {
+                "name": "Ardelia",
+                "category": "c",
+                "quality": 6,
+                "count": 69,
+                "share": 4.95
+              },
+              {
+                "name": "Arclight",
+                "category": "c",
+                "quality": 5,
+                "count": 1014,
+                "share": 11.46
+              },
+              {
+                "name": "Chen Qianyu",
+                "category": "c",
+                "quality": 5,
+                "count": 1011,
+                "share": 11.43
+              },
+              {
+                "name": "Perlica",
+                "category": "c",
+                "quality": 5,
+                "count": 1000,
+                "share": 11.3
+              },
+              {
+                "name": "Avywenna",
+                "category": "c",
+                "quality": 5,
+                "count": 992,
+                "share": 11.21
+              },
+              {
+                "name": "Wulfgard",
+                "category": "c",
+                "quality": 5,
+                "count": 984,
+                "share": 11.12
+              },
+              {
+                "name": "Da Pan",
+                "category": "c",
+                "quality": 5,
+                "count": 976,
+                "share": 11.03
+              },
+              {
+                "name": "Xaihi",
+                "category": "c",
+                "quality": 5,
+                "count": 973,
+                "share": 11
+              },
+              {
+                "name": "Alesh",
+                "category": "c",
+                "quality": 5,
+                "count": 960,
+                "share": 10.85
+              }
+            ],
+            "estimated": {
+              "players": 608,
+              "totalPulls": 187807,
+              "topItems": [
+                {
+                  "name": "Si",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 2261,
+                  "share": 60.64
+                },
+                {
+                  "name": "Liino",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 255,
+                  "share": 6.85
+                },
+                {
+                  "name": "Ember",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 223,
+                  "share": 5.99
+                },
+                {
+                  "name": "Typhoeus",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 223,
+                  "share": 5.98
+                },
+                {
+                  "name": "Last Rite",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 206,
+                  "share": 5.52
+                },
+                {
+                  "name": "Pogranichnik",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 191,
+                  "share": 5.12
+                },
+                {
+                  "name": "Lifeng",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 186,
+                  "share": 5
+                },
+                {
+                  "name": "Ardelia",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 183,
+                  "share": 4.9
+                },
+                {
+                  "name": "Arclight",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 2588,
+                  "share": 11.39
+                },
+                {
+                  "name": "Chen Qianyu",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 2584,
+                  "share": 11.37
+                },
+                {
+                  "name": "Perlica",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 2579,
+                  "share": 11.35
+                },
+                {
+                  "name": "Avywenna",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 2576,
+                  "share": 11.34
+                },
+                {
+                  "name": "Da Pan",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 2526,
+                  "share": 11.12
+                },
+                {
+                  "name": "Xaihi",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 2497,
+                  "share": 10.99
+                },
+                {
+                  "name": "Wulfgard",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 2494,
+                  "share": 10.98
+                },
+                {
+                  "name": "Alesh",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 2491,
+                  "share": 10.97
+                }
+              ],
+              "coverage": 0.388
+            }
+          }
+        },
+        {
+          "id": "1.5-1",
+          "version": "1.5",
+          "phase": 1,
+          "start": "2026-09-02",
+          "end": "2026-10-14",
+          "bannerNames": [
+            "Winter Hunt"
+          ],
+          "featured": [
+            {
+              "name": "Typhoeus",
+              "quality": 6,
+              "category": "c",
+              "count": 2889
+            }
+          ],
+          "stats": {
+            "players": 815,
+            "totalPulls": 64889,
+            "rarities": {
+              "5": {
+                "count": 7918,
+                "rate": 12.2,
+                "avgPity": 7.4,
+                "pityDistribution": [
+                  720,
+                  621,
+                  561,
+                  541,
+                  449,
+                  405,
+                  374,
+                  323,
+                  285,
+                  2899
+                ]
+              },
+              "6": {
+                "count": 1180,
+                "rate": 1.82,
+                "avgPity": 53.5,
+                "pityDistribution": [
+                  7,
+                  8,
+                  13,
+                  10,
+                  9,
+                  12,
+                  12,
+                  14,
+                  12,
+                  7,
+                  6,
+                  12,
+                  5,
+                  12,
+                  10,
+                  12,
+                  7,
+                  11,
+                  13,
+                  9,
+                  10,
+                  16,
+                  14,
+                  13,
+                  11,
+                  11,
+                  12,
+                  9,
+                  6,
+                  15,
+                  10,
+                  10,
+                  8,
+                  3,
+                  12,
+                  1,
+                  5,
+                  5,
+                  4,
+                  6,
+                  8,
+                  4,
+                  8,
+                  13,
+                  8,
+                  10,
+                  9,
+                  8,
+                  16,
+                  8,
+                  10,
+                  10,
+                  15,
+                  11,
+                  10,
+                  8,
+                  9,
+                  11,
+                  12,
+                  3,
+                  11,
+                  5,
+                  11,
+                  10,
+                  4,
+                  9,
+                  26,
+                  38,
+                  33,
+                  34,
+                  30,
+                  32,
+                  23,
+                  22,
+                  14,
+                  9,
+                  18,
+                  31,
+                  38,
+                  41
+                ]
+              }
+            },
+            "fiftyFifty": null,
+            "topItems": [
+              {
+                "name": "Typhoeus",
+                "category": "c",
+                "quality": 6,
+                "count": 678,
+                "share": 57.46
+              },
+              {
+                "name": "Arcane",
+                "category": "c",
+                "quality": 6,
+                "count": 84,
+                "share": 7.12
+              },
+              {
+                "name": "Lifeng",
+                "category": "c",
+                "quality": 6,
+                "count": 77,
+                "share": 6.53
+              },
+              {
+                "name": "Last Rite",
+                "category": "c",
+                "quality": 6,
+                "count": 74,
+                "share": 6.27
+              },
+              {
+                "name": "Ardelia",
+                "category": "c",
+                "quality": 6,
+                "count": 70,
+                "share": 5.93
+              },
+              {
+                "name": "Ember",
+                "category": "c",
+                "quality": 6,
+                "count": 67,
+                "share": 5.68
+              },
+              {
+                "name": "Liino",
+                "category": "c",
+                "quality": 6,
+                "count": 65,
+                "share": 5.51
+              },
+              {
+                "name": "Pogranichnik",
+                "category": "c",
+                "quality": 6,
+                "count": 65,
+                "share": 5.51
+              },
+              {
+                "name": "Wulfgard",
+                "category": "c",
+                "quality": 5,
+                "count": 907,
+                "share": 11.45
+              },
+              {
+                "name": "Perlica",
+                "category": "c",
+                "quality": 5,
+                "count": 903,
+                "share": 11.4
+              },
+              {
+                "name": "Arclight",
+                "category": "c",
+                "quality": 5,
+                "count": 895,
+                "share": 11.3
+              },
+              {
+                "name": "Snowshine",
+                "category": "c",
+                "quality": 5,
+                "count": 889,
+                "share": 11.23
+              },
+              {
+                "name": "Chen Qianyu",
+                "category": "c",
+                "quality": 5,
+                "count": 876,
+                "share": 11.06
+              },
+              {
+                "name": "Avywenna",
+                "category": "c",
+                "quality": 5,
+                "count": 875,
+                "share": 11.05
+              },
+              {
+                "name": "Da Pan",
+                "category": "c",
+                "quality": 5,
+                "count": 869,
+                "share": 10.97
+              },
+              {
+                "name": "Alesh",
+                "category": "c",
+                "quality": 5,
+                "count": 860,
+                "share": 10.86
+              }
+            ],
+            "estimated": {
+              "players": 815,
+              "totalPulls": 270868,
+              "topItems": [
+                {
+                  "name": "Typhoeus",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 2889,
+                  "share": 57.65
+                },
+                {
+                  "name": "Arcane",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 366,
+                  "share": 7.29
+                },
+                {
+                  "name": "Lifeng",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 321,
+                  "share": 6.41
+                },
+                {
+                  "name": "Last Rite",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 311,
+                  "share": 6.21
+                },
+                {
+                  "name": "Ardelia",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 297,
+                  "share": 5.93
+                },
+                {
+                  "name": "Pogranichnik",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 286,
+                  "share": 5.7
+                },
+                {
+                  "name": "Ember",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 278,
+                  "share": 5.54
+                },
+                {
+                  "name": "Liino",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 265,
+                  "share": 5.28
+                },
+                {
+                  "name": "Wulfgard",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3797,
+                  "share": 11.48
+                },
+                {
+                  "name": "Perlica",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3751,
+                  "share": 11.35
+                },
+                {
+                  "name": "Arclight",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3734,
+                  "share": 11.29
+                },
+                {
+                  "name": "Snowshine",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3705,
+                  "share": 11.21
+                },
+                {
+                  "name": "Chen Qianyu",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3684,
+                  "share": 11.14
+                },
+                {
+                  "name": "Avywenna",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3669,
+                  "share": 11.1
+                },
+                {
+                  "name": "Da Pan",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3589,
+                  "share": 10.85
+                },
+                {
+                  "name": "Alesh",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3586,
+                  "share": 10.85
+                }
+              ],
+              "coverage": 0.24
+            }
+          }
+        },
+        {
+          "id": "1.4-2",
+          "version": "1.4",
+          "phase": 2,
+          "start": "2026-08-09",
+          "end": "2026-09-01",
+          "bannerNames": [
+            "Good Morning from Your Dawnstar"
+          ],
+          "featured": [
+            {
+              "name": "Liino",
+              "quality": 6,
+              "category": "c",
+              "count": 2171
+            }
+          ],
+          "stats": {
+            "players": 919,
+            "totalPulls": 63781,
+            "rarities": {
+              "5": {
+                "count": 8056,
+                "rate": 12.63,
+                "avgPity": 7.2,
+                "pityDistribution": [
+                  771,
+                  695,
+                  572,
+                  508,
+                  483,
+                  452,
+                  388,
+                  347,
+                  298,
+                  2885
+                ]
+              },
+              "6": {
+                "count": 1147,
+                "rate": 1.8,
+                "avgPity": 51.2,
+                "pityDistribution": [
+                  12,
+                  11,
+                  13,
+                  16,
+                  13,
+                  11,
+                  13,
+                  10,
+                  18,
+                  14,
+                  12,
+                  10,
+                  13,
+                  15,
+                  13,
+                  7,
+                  11,
+                  11,
+                  6,
+                  11,
+                  13,
+                  8,
+                  8,
+                  10,
+                  4,
+                  8,
+                  9,
+                  8,
+                  11,
+                  5,
+                  8,
+                  2,
+                  8,
+                  2,
+                  8,
+                  5,
+                  9,
+                  6,
+                  9,
+                  9,
+                  7,
+                  6,
+                  9,
+                  6,
+                  4,
+                  7,
+                  19,
+                  11,
+                  14,
+                  12,
+                  10,
+                  8,
+                  15,
+                  19,
+                  11,
+                  3,
+                  4,
+                  14,
+                  8,
+                  12,
+                  8,
+                  9,
+                  4,
+                  9,
+                  13,
+                  14,
+                  20,
+                  41,
+                  32,
+                  37,
+                  43,
+                  34,
+                  24,
+                  20,
+                  19,
+                  16,
+                  15,
+                  26,
+                  26,
+                  23
+                ]
+              }
+            },
+            "fiftyFifty": null,
+            "topItems": [
+              {
+                "name": "Liino",
+                "category": "c",
+                "quality": 6,
+                "count": 676,
+                "share": 58.94
+              },
+              {
+                "name": "Camille",
+                "category": "c",
+                "quality": 6,
+                "count": 71,
+                "share": 6.19
+              },
+              {
+                "name": "Ember",
+                "category": "c",
+                "quality": 6,
+                "count": 71,
+                "share": 6.19
+              },
+              {
+                "name": "Lifeng",
+                "category": "c",
+                "quality": 6,
+                "count": 71,
+                "share": 6.19
+              },
+              {
+                "name": "Last Rite",
+                "category": "c",
+                "quality": 6,
+                "count": 70,
+                "share": 6.1
+              },
+              {
+                "name": "Pogranichnik",
+                "category": "c",
+                "quality": 6,
+                "count": 69,
+                "share": 6.02
+              },
+              {
+                "name": "Ardelia",
+                "category": "c",
+                "quality": 6,
+                "count": 68,
+                "share": 5.93
+              },
+              {
+                "name": "Arcane",
+                "category": "c",
+                "quality": 6,
+                "count": 50,
+                "share": 4.36
+              },
+              {
+                "name": "Arclight",
+                "category": "c",
+                "quality": 5,
+                "count": 955,
+                "share": 11.85
+              },
+              {
+                "name": "Snowshine",
+                "category": "c",
+                "quality": 5,
+                "count": 931,
+                "share": 11.56
+              },
+              {
+                "name": "Alesh",
+                "category": "c",
+                "quality": 5,
+                "count": 908,
+                "share": 11.27
+              },
+              {
+                "name": "Avywenna",
+                "category": "c",
+                "quality": 5,
+                "count": 896,
+                "share": 11.12
+              },
+              {
+                "name": "Perlica",
+                "category": "c",
+                "quality": 5,
+                "count": 891,
+                "share": 11.06
+              },
+              {
+                "name": "Chen Qianyu",
+                "category": "c",
+                "quality": 5,
+                "count": 880,
+                "share": 10.92
+              },
+              {
+                "name": "Da Pan",
+                "category": "c",
+                "quality": 5,
+                "count": 870,
+                "share": 10.8
+              },
+              {
+                "name": "Xaihi",
+                "category": "c",
+                "quality": 5,
+                "count": 865,
+                "share": 10.74
+              }
+            ],
+            "estimated": {
+              "players": 919,
+              "totalPulls": 201158,
+              "topItems": [
+                {
+                  "name": "Liino",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 2171,
+                  "share": 59.02
+                },
+                {
+                  "name": "Ember",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 229,
+                  "share": 6.24
+                },
+                {
+                  "name": "Lifeng",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 224,
+                  "share": 6.08
+                },
+                {
+                  "name": "Camille",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 220,
+                  "share": 5.98
+                },
+                {
+                  "name": "Ardelia",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 216,
+                  "share": 5.87
+                },
+                {
+                  "name": "Last Rite",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 216,
+                  "share": 5.86
+                },
+                {
+                  "name": "Pogranichnik",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 214,
+                  "share": 5.81
+                },
+                {
+                  "name": "Arcane",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 187,
+                  "share": 5.08
+                },
+                {
+                  "name": "Arclight",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3018,
+                  "share": 11.89
+                },
+                {
+                  "name": "Snowshine",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 2950,
+                  "share": 11.62
+                },
+                {
+                  "name": "Alesh",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 2854,
+                  "share": 11.24
+                },
+                {
+                  "name": "Avywenna",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 2837,
+                  "share": 11.18
+                },
+                {
+                  "name": "Perlica",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 2804,
+                  "share": 11.05
+                },
+                {
+                  "name": "Chen Qianyu",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 2756,
+                  "share": 10.86
+                },
+                {
+                  "name": "Xaihi",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 2741,
+                  "share": 10.8
+                },
+                {
+                  "name": "Da Pan",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 2715,
+                  "share": 10.7
+                }
+              ],
+              "coverage": 0.317
+            }
+          }
+        },
+        {
+          "id": "1.4-1",
+          "version": "1.4",
+          "phase": 1,
+          "start": "2026-07-16",
+          "end": "2026-08-09",
+          "bannerNames": [
+            "North Yearns the Rift Vigile"
+          ],
+          "featured": [
+            {
+              "name": "Arcane",
+              "quality": 6,
+              "category": "c",
+              "count": 2689
+            }
+          ],
+          "stats": {
+            "players": 1037,
+            "totalPulls": 81033,
+            "rarities": {
+              "5": {
+                "count": 10461,
+                "rate": 12.91,
+                "avgPity": 7,
+                "pityDistribution": [
+                  968,
+                  876,
+                  816,
+                  692,
+                  675,
+                  589,
+                  510,
+                  433,
+                  399,
+                  3955
+                ]
+              },
+              "6": {
+                "count": 1708,
+                "rate": 2.11,
+                "avgPity": 50.3,
+                "pityDistribution": [
+                  19,
+                  17,
+                  20,
+                  18,
+                  21,
+                  23,
+                  15,
+                  22,
+                  22,
+                  9,
+                  16,
+                  14,
+                  14,
+                  21,
+                  11,
+                  15,
+                  9,
+                  15,
+                  16,
+                  16,
+                  15,
+                  13,
+                  11,
+                  23,
+                  15,
+                  9,
+                  9,
+                  11,
+                  12,
+                  16,
+                  9,
+                  11,
+                  16,
+                  11,
+                  19,
+                  8,
+                  11,
+                  12,
+                  8,
+                  14,
+                  15,
+                  12,
+                  18,
+                  18,
+                  10,
+                  12,
+                  21,
+                  13,
+                  13,
+                  15,
+                  11,
+                  11,
+                  20,
+                  14,
+                  18,
+                  20,
+                  9,
+                  10,
+                  6,
+                  16,
+                  20,
+                  10,
+                  10,
+                  15,
+                  18,
+                  30,
+                  53,
+                  82,
+                  82,
+                  82,
+                  66,
+                  53,
+                  63,
+                  35,
+                  24,
+                  25,
+                  14,
+                  20,
+                  28,
+                  11
+                ]
+              }
+            },
+            "fiftyFifty": null,
+            "topItems": [
+              {
+                "name": "Arcane",
+                "category": "c",
+                "quality": 6,
+                "count": 996,
+                "share": 58.31
+              },
+              {
+                "name": "Ardelia",
+                "category": "c",
+                "quality": 6,
+                "count": 118,
+                "share": 6.91
+              },
+              {
+                "name": "Mi Fu",
+                "category": "c",
+                "quality": 6,
+                "count": 109,
+                "share": 6.38
+              },
+              {
+                "name": "Last Rite",
+                "category": "c",
+                "quality": 6,
+                "count": 106,
+                "share": 6.21
+              },
+              {
+                "name": "Ember",
+                "category": "c",
+                "quality": 6,
+                "count": 105,
+                "share": 6.15
+              },
+              {
+                "name": "Lifeng",
+                "category": "c",
+                "quality": 6,
+                "count": 102,
+                "share": 5.97
+              },
+              {
+                "name": "Camille",
+                "category": "c",
+                "quality": 6,
+                "count": 90,
+                "share": 5.27
+              },
+              {
+                "name": "Pogranichnik",
+                "category": "c",
+                "quality": 6,
+                "count": 82,
+                "share": 4.8
+              },
+              {
+                "name": "Alesh",
+                "category": "c",
+                "quality": 5,
+                "count": 1197,
+                "share": 11.44
+              },
+              {
+                "name": "Snowshine",
+                "category": "c",
+                "quality": 5,
+                "count": 1196,
+                "share": 11.43
+              },
+              {
+                "name": "Arclight",
+                "category": "c",
+                "quality": 5,
+                "count": 1178,
+                "share": 11.26
+              },
+              {
+                "name": "Xaihi",
+                "category": "c",
+                "quality": 5,
+                "count": 1171,
+                "share": 11.19
+              },
+              {
+                "name": "Da Pan",
+                "category": "c",
+                "quality": 5,
+                "count": 1165,
+                "share": 11.14
+              },
+              {
+                "name": "Chen Qianyu",
+                "category": "c",
+                "quality": 5,
+                "count": 1162,
+                "share": 11.11
+              },
+              {
+                "name": "Wulfgard",
+                "category": "c",
+                "quality": 5,
+                "count": 1151,
+                "share": 11
+              },
+              {
+                "name": "Perlica",
+                "category": "c",
+                "quality": 5,
+                "count": 1132,
+                "share": 10.82
+              }
+            ],
+            "estimated": {
+              "players": 1037,
+              "totalPulls": 211578,
+              "topItems": [
+                {
+                  "name": "Arcane",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 2689,
+                  "share": 59.3
+                },
+                {
+                  "name": "Ardelia",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 320,
+                  "share": 7.05
+                },
+                {
+                  "name": "Mi Fu",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 292,
+                  "share": 6.45
+                },
+                {
+                  "name": "Last Rite",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 281,
+                  "share": 6.19
+                },
+                {
+                  "name": "Lifeng",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 250,
+                  "share": 5.51
+                },
+                {
+                  "name": "Camille",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 247,
+                  "share": 5.45
+                },
+                {
+                  "name": "Ember",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 247,
+                  "share": 5.45
+                },
+                {
+                  "name": "Pogranichnik",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 208,
+                  "share": 4.6
+                },
+                {
+                  "name": "Snowshine",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3189,
+                  "share": 11.65
+                },
+                {
+                  "name": "Alesh",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3097,
+                  "share": 11.32
+                },
+                {
+                  "name": "Xaihi",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3080,
+                  "share": 11.25
+                },
+                {
+                  "name": "Da Pan",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3047,
+                  "share": 11.13
+                },
+                {
+                  "name": "Chen Qianyu",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3040,
+                  "share": 11.11
+                },
+                {
+                  "name": "Wulfgard",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3028,
+                  "share": 11.06
+                },
+                {
+                  "name": "Arclight",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3026,
+                  "share": 11.05
+                },
+                {
+                  "name": "Avywenna",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 2934,
+                  "share": 10.72
+                }
+              ],
+              "coverage": 0.383
+            }
+          }
+        },
+        {
+          "id": "1.3-2",
+          "version": "1.3",
+          "phase": 2,
+          "start": "2026-06-26",
+          "end": "2026-07-15",
+          "bannerNames": [
+            "Expunger of Sin"
+          ],
+          "featured": [
+            {
+              "name": "Camille",
+              "quality": 6,
+              "category": "c",
+              "count": 2354
+            }
+          ],
+          "stats": {
+            "players": 1127,
+            "totalPulls": 78226,
+            "rarities": {
+              "5": {
+                "count": 10261,
+                "rate": 13.12,
+                "avgPity": 6.9,
+                "pityDistribution": [
+                  967,
+                  818,
+                  780,
+                  687,
+                  595,
+                  577,
+                  483,
+                  436,
+                  398,
+                  4335
+                ]
+              },
+              "6": {
+                "count": 1501,
+                "rate": 1.92,
+                "avgPity": 49.1,
+                "pityDistribution": [
+                  26,
+                  16,
+                  11,
+                  15,
+                  18,
+                  10,
+                  17,
+                  16,
+                  14,
+                  11,
+                  19,
+                  11,
+                  19,
+                  17,
+                  8,
+                  14,
+                  13,
+                  15,
+                  10,
+                  17,
+                  14,
+                  7,
+                  16,
+                  14,
+                  21,
+                  16,
+                  9,
+                  6,
+                  13,
+                  18,
+                  8,
+                  15,
+                  13,
+                  15,
+                  12,
+                  10,
+                  12,
+                  12,
+                  9,
+                  12,
+                  12,
+                  12,
+                  12,
+                  12,
+                  11,
+                  18,
+                  8,
+                  11,
+                  10,
+                  14,
+                  11,
+                  13,
+                  14,
+                  8,
+                  11,
+                  7,
+                  7,
+                  14,
+                  6,
+                  10,
+                  9,
+                  7,
+                  12,
+                  9,
+                  13,
+                  47,
+                  70,
+                  73,
+                  85,
+                  85,
+                  65,
+                  55,
+                  46,
+                  28,
+                  16,
+                  10,
+                  9,
+                  7,
+                  17,
+                  10
+                ]
+              }
+            },
+            "fiftyFifty": null,
+            "topItems": [
+              {
+                "name": "Camille",
+                "category": "c",
+                "quality": 6,
+                "count": 847,
+                "share": 56.43
+              },
+              {
+                "name": "Pogranichnik",
+                "category": "c",
+                "quality": 6,
+                "count": 108,
+                "share": 7.2
+              },
+              {
+                "name": "Zhuang Fangyi",
+                "category": "c",
+                "quality": 6,
+                "count": 103,
+                "share": 6.86
+              },
+              {
+                "name": "Ardelia",
+                "category": "c",
+                "quality": 6,
+                "count": 102,
+                "share": 6.8
+              },
+              {
+                "name": "Ember",
+                "category": "c",
+                "quality": 6,
+                "count": 102,
+                "share": 6.8
+              },
+              {
+                "name": "Last Rite",
+                "category": "c",
+                "quality": 6,
+                "count": 93,
+                "share": 6.2
+              },
+              {
+                "name": "Lifeng",
+                "category": "c",
+                "quality": 6,
+                "count": 93,
+                "share": 6.2
+              },
+              {
+                "name": "Mi Fu",
+                "category": "c",
+                "quality": 6,
+                "count": 53,
+                "share": 3.53
+              },
+              {
+                "name": "Wulfgard",
+                "category": "c",
+                "quality": 5,
+                "count": 1189,
+                "share": 11.59
+              },
+              {
+                "name": "Avywenna",
+                "category": "c",
+                "quality": 5,
+                "count": 1167,
+                "share": 11.37
+              },
+              {
+                "name": "Arclight",
+                "category": "c",
+                "quality": 5,
+                "count": 1163,
+                "share": 11.33
+              },
+              {
+                "name": "Xaihi",
+                "category": "c",
+                "quality": 5,
+                "count": 1135,
+                "share": 11.06
+              },
+              {
+                "name": "Chen Qianyu",
+                "category": "c",
+                "quality": 5,
+                "count": 1133,
+                "share": 11.04
+              },
+              {
+                "name": "Snowshine",
+                "category": "c",
+                "quality": 5,
+                "count": 1127,
+                "share": 10.98
+              },
+              {
+                "name": "Alesh",
+                "category": "c",
+                "quality": 5,
+                "count": 1123,
+                "share": 10.94
+              },
+              {
+                "name": "Da Pan",
+                "category": "c",
+                "quality": 5,
+                "count": 1123,
+                "share": 10.94
+              }
+            ],
+            "estimated": {
+              "players": 1127,
+              "totalPulls": 215743,
+              "topItems": [
+                {
+                  "name": "Camille",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 2354,
+                  "share": 56.69
+                },
+                {
+                  "name": "Pogranichnik",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 290,
+                  "share": 6.99
+                },
+                {
+                  "name": "Ember",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 287,
+                  "share": 6.91
+                },
+                {
+                  "name": "Zhuang Fangyi",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 273,
+                  "share": 6.58
+                },
+                {
+                  "name": "Ardelia",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 271,
+                  "share": 6.52
+                },
+                {
+                  "name": "Last Rite",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 260,
+                  "share": 6.27
+                },
+                {
+                  "name": "Lifeng",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 245,
+                  "share": 5.89
+                },
+                {
+                  "name": "Mi Fu",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 172,
+                  "share": 4.14
+                },
+                {
+                  "name": "Wulfgard",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3310,
+                  "share": 11.68
+                },
+                {
+                  "name": "Arclight",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3217,
+                  "share": 11.36
+                },
+                {
+                  "name": "Avywenna",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3213,
+                  "share": 11.34
+                },
+                {
+                  "name": "Perlica",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3167,
+                  "share": 11.18
+                },
+                {
+                  "name": "Xaihi",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3146,
+                  "share": 11.11
+                },
+                {
+                  "name": "Snowshine",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3085,
+                  "share": 10.89
+                },
+                {
+                  "name": "Alesh",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3078,
+                  "share": 10.87
+                },
+                {
+                  "name": "Chen Qianyu",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3059,
+                  "share": 10.8
+                }
+              ],
+              "coverage": 0.363
+            }
+          }
+        },
+        {
+          "id": "1.3-1",
+          "version": "1.3",
+          "phase": 1,
+          "start": "2026-06-05",
+          "end": "2026-06-26",
+          "bannerNames": [
+            "Fists of No Regrets"
+          ],
+          "featured": [
+            {
+              "name": "Mi Fu",
+              "quality": 6,
+              "category": "c",
+              "count": 2398
+            }
+          ],
+          "stats": {
+            "players": 1294,
+            "totalPulls": 74686,
+            "rarities": {
+              "5": {
+                "count": 9895,
+                "rate": 13.25,
+                "avgPity": 6.8,
+                "pityDistribution": [
+                  947,
+                  874,
+                  780,
+                  643,
+                  629,
+                  521,
+                  477,
+                  425,
+                  375,
+                  4076
+                ]
+              },
+              "6": {
+                "count": 1542,
+                "rate": 2.06,
+                "avgPity": 45.8,
+                "pityDistribution": [
+                  36,
+                  15,
+                  23,
+                  22,
+                  17,
+                  16,
+                  21,
+                  19,
+                  16,
+                  20,
+                  12,
+                  26,
+                  15,
+                  20,
+                  11,
+                  16,
+                  17,
+                  13,
+                  17,
+                  18,
+                  21,
+                  18,
+                  17,
+                  14,
+                  12,
+                  19,
+                  15,
+                  14,
+                  8,
+                  17,
+                  18,
+                  17,
+                  6,
+                  16,
+                  11,
+                  11,
+                  17,
+                  13,
+                  5,
+                  7,
+                  11,
+                  9,
+                  12,
+                  15,
+                  6,
+                  6,
+                  15,
+                  18,
+                  17,
+                  9,
+                  17,
+                  12,
+                  13,
+                  17,
+                  8,
+                  10,
+                  11,
+                  10,
+                  11,
+                  10,
+                  15,
+                  6,
+                  7,
+                  9,
+                  9,
+                  28,
+                  51,
+                  77,
+                  82,
+                  73,
+                  64,
+                  64,
+                  34,
+                  20,
+                  10,
+                  10,
+                  13,
+                  12,
+                  16,
+                  16
+                ]
+              }
+            },
+            "fiftyFifty": null,
+            "topItems": [
+              {
+                "name": "Mi Fu",
+                "category": "c",
+                "quality": 6,
+                "count": 904,
+                "share": 58.63
+              },
+              {
+                "name": "Ardelia",
+                "category": "c",
+                "quality": 6,
+                "count": 102,
+                "share": 6.61
+              },
+              {
+                "name": "Rossi",
+                "category": "c",
+                "quality": 6,
+                "count": 99,
+                "share": 6.42
+              },
+              {
+                "name": "Last Rite",
+                "category": "c",
+                "quality": 6,
+                "count": 93,
+                "share": 6.03
+              },
+              {
+                "name": "Pogranichnik",
+                "category": "c",
+                "quality": 6,
+                "count": 91,
+                "share": 5.9
+              },
+              {
+                "name": "Ember",
+                "category": "c",
+                "quality": 6,
+                "count": 90,
+                "share": 5.84
+              },
+              {
+                "name": "Zhuang Fangyi",
+                "category": "c",
+                "quality": 6,
+                "count": 84,
+                "share": 5.45
+              },
+              {
+                "name": "Lifeng",
+                "category": "c",
+                "quality": 6,
+                "count": 79,
+                "share": 5.12
+              },
+              {
+                "name": "Perlica",
+                "category": "c",
+                "quality": 5,
+                "count": 1163,
+                "share": 11.75
+              },
+              {
+                "name": "Xaihi",
+                "category": "c",
+                "quality": 5,
+                "count": 1120,
+                "share": 11.32
+              },
+              {
+                "name": "Arclight",
+                "category": "c",
+                "quality": 5,
+                "count": 1119,
+                "share": 11.31
+              },
+              {
+                "name": "Snowshine",
+                "category": "c",
+                "quality": 5,
+                "count": 1116,
+                "share": 11.28
+              },
+              {
+                "name": "Da Pan",
+                "category": "c",
+                "quality": 5,
+                "count": 1104,
+                "share": 11.16
+              },
+              {
+                "name": "Avywenna",
+                "category": "c",
+                "quality": 5,
+                "count": 1102,
+                "share": 11.14
+              },
+              {
+                "name": "Alesh",
+                "category": "c",
+                "quality": 5,
+                "count": 1093,
+                "share": 11.05
+              },
+              {
+                "name": "Chen Qianyu",
+                "category": "c",
+                "quality": 5,
+                "count": 1044,
+                "share": 10.55
+              }
+            ],
+            "estimated": {
+              "players": 1294,
+              "totalPulls": 195898,
+              "topItems": [
+                {
+                  "name": "Mi Fu",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 2398,
+                  "share": 58.98
+                },
+                {
+                  "name": "Ardelia",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 278,
+                  "share": 6.83
+                },
+                {
+                  "name": "Rossi",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 255,
+                  "share": 6.26
+                },
+                {
+                  "name": "Last Rite",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 249,
+                  "share": 6.12
+                },
+                {
+                  "name": "Pogranichnik",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 241,
+                  "share": 5.94
+                },
+                {
+                  "name": "Ember",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 226,
+                  "share": 5.55
+                },
+                {
+                  "name": "Lifeng",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 211,
+                  "share": 5.18
+                },
+                {
+                  "name": "Zhuang Fangyi",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 209,
+                  "share": 5.14
+                },
+                {
+                  "name": "Perlica",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3056,
+                  "share": 11.74
+                },
+                {
+                  "name": "Snowshine",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 2952,
+                  "share": 11.34
+                },
+                {
+                  "name": "Arclight",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 2945,
+                  "share": 11.32
+                },
+                {
+                  "name": "Da Pan",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 2913,
+                  "share": 11.19
+                },
+                {
+                  "name": "Xaihi",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 2911,
+                  "share": 11.18
+                },
+                {
+                  "name": "Alesh",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 2890,
+                  "share": 11.1
+                },
+                {
+                  "name": "Avywenna",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 2879,
+                  "share": 11.06
+                },
+                {
+                  "name": "Chen Qianyu",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 2749,
+                  "share": 10.56
+                }
+              ],
+              "coverage": 0.381
+            }
+          }
+        },
+        {
+          "id": "1.2-1",
+          "version": "1.2",
+          "phase": 1,
+          "start": "2026-04-17",
+          "end": "2026-06-04",
+          "bannerNames": [
+            "Thunder of Renewal",
+            "Fest of Brilliance"
+          ],
+          "featured": [
+            {
+              "name": "Zhuang Fangyi",
+              "quality": 6,
+              "category": "c",
+              "count": 4741
+            },
+            {
+              "name": "Ardelia",
+              "quality": 6,
+              "category": "c",
+              "count": 523
+            },
+            {
+              "name": "Pogranichnik",
+              "quality": 6,
+              "category": "c",
+              "count": 499
+            }
+          ],
+          "stats": {
+            "players": 1824,
+            "totalPulls": 171709,
+            "rarities": {
+              "5": {
+                "count": 22574,
+                "rate": 13.15,
+                "avgPity": 6.9,
+                "pityDistribution": [
+                  2100,
+                  1876,
+                  1628,
+                  1478,
+                  1342,
+                  1207,
+                  1146,
+                  969,
+                  878,
+                  9758
+                ]
+              },
+              "6": {
+                "count": 3516,
+                "rate": 2.05,
+                "avgPity": 49.2,
+                "pityDistribution": [
+                  49,
+                  37,
+                  38,
+                  37,
+                  25,
+                  37,
+                  38,
+                  37,
+                  37,
+                  36,
+                  38,
+                  36,
+                  23,
+                  32,
+                  44,
+                  39,
+                  36,
+                  31,
+                  29,
+                  30,
+                  37,
+                  31,
+                  26,
+                  33,
+                  19,
+                  20,
+                  32,
+                  29,
+                  26,
+                  29,
+                  21,
+                  26,
+                  24,
+                  32,
+                  28,
+                  27,
+                  23,
+                  29,
+                  28,
+                  28,
+                  23,
+                  27,
+                  27,
+                  25,
+                  21,
+                  26,
+                  29,
+                  28,
+                  24,
+                  29,
+                  21,
+                  24,
+                  20,
+                  37,
+                  26,
+                  20,
+                  36,
+                  16,
+                  28,
+                  26,
+                  22,
+                  32,
+                  25,
+                  26,
+                  20,
+                  92,
+                  178,
+                  180,
+                  222,
+                  215,
+                  156,
+                  158,
+                  104,
+                  87,
+                  52,
+                  33,
+                  29,
+                  19,
+                  16,
+                  17
+                ]
+              }
+            },
+            "fiftyFifty": null,
+            "topItems": [
+              {
+                "name": "Zhuang Fangyi",
+                "category": "c",
+                "quality": 6,
+                "count": 1956,
+                "share": 55.63
+              },
+              {
+                "name": "Rossi",
+                "category": "c",
+                "quality": 6,
+                "count": 257,
+                "share": 7.31
+              },
+              {
+                "name": "Tangtang",
+                "category": "c",
+                "quality": 6,
+                "count": 236,
+                "share": 6.71
+              },
+              {
+                "name": "Ember",
+                "category": "c",
+                "quality": 6,
+                "count": 222,
+                "share": 6.31
+              },
+              {
+                "name": "Last Rite",
+                "category": "c",
+                "quality": 6,
+                "count": 221,
+                "share": 6.29
+              },
+              {
+                "name": "Ardelia",
+                "category": "c",
+                "quality": 6,
+                "count": 216,
+                "share": 6.14
+              },
+              {
+                "name": "Lifeng",
+                "category": "c",
+                "quality": 6,
+                "count": 211,
+                "share": 6
+              },
+              {
+                "name": "Pogranichnik",
+                "category": "c",
+                "quality": 6,
+                "count": 197,
+                "share": 5.6
+              },
+              {
+                "name": "Wulfgard",
+                "category": "c",
+                "quality": 5,
+                "count": 2587,
+                "share": 11.46
+              },
+              {
+                "name": "Avywenna",
+                "category": "c",
+                "quality": 5,
+                "count": 2565,
+                "share": 11.36
+              },
+              {
+                "name": "Snowshine",
+                "category": "c",
+                "quality": 5,
+                "count": 2549,
+                "share": 11.29
+              },
+              {
+                "name": "Arclight",
+                "category": "c",
+                "quality": 5,
+                "count": 2546,
+                "share": 11.28
+              },
+              {
+                "name": "Xaihi",
+                "category": "c",
+                "quality": 5,
+                "count": 2516,
+                "share": 11.15
+              },
+              {
+                "name": "Perlica",
+                "category": "c",
+                "quality": 5,
+                "count": 2479,
+                "share": 10.98
+              },
+              {
+                "name": "Alesh",
+                "category": "c",
+                "quality": 5,
+                "count": 2453,
+                "share": 10.87
+              },
+              {
+                "name": "Da Pan",
+                "category": "c",
+                "quality": 5,
+                "count": 2443,
+                "share": 10.82
+              }
+            ],
+            "estimated": {
+              "players": 1824,
+              "totalPulls": 408175,
+              "topItems": [
+                {
+                  "name": "Zhuang Fangyi",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 4741,
+                  "share": 55.23
+                },
+                {
+                  "name": "Rossi",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 647,
+                  "share": 7.54
+                },
+                {
+                  "name": "Tangtang",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 591,
+                  "share": 6.88
+                },
+                {
+                  "name": "Ember",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 550,
+                  "share": 6.4
+                },
+                {
+                  "name": "Ardelia",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 523,
+                  "share": 6.09
+                },
+                {
+                  "name": "Last Rite",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 521,
+                  "share": 6.07
+                },
+                {
+                  "name": "Lifeng",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 513,
+                  "share": 5.98
+                },
+                {
+                  "name": "Pogranichnik",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 499,
+                  "share": 5.81
+                },
+                {
+                  "name": "Wulfgard",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 6098,
+                  "share": 11.39
+                },
+                {
+                  "name": "Arclight",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 6092,
+                  "share": 11.38
+                },
+                {
+                  "name": "Avywenna",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 6089,
+                  "share": 11.37
+                },
+                {
+                  "name": "Snowshine",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 6043,
+                  "share": 11.29
+                },
+                {
+                  "name": "Perlica",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 5981,
+                  "share": 11.17
+                },
+                {
+                  "name": "Xaihi",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 5979,
+                  "share": 11.17
+                },
+                {
+                  "name": "Alesh",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 5808,
+                  "share": 10.85
+                },
+                {
+                  "name": "Da Pan",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 5746,
+                  "share": 10.73
+                }
+              ],
+              "coverage": 0.421
+            }
+          }
+        },
+        {
+          "id": "1.1-2",
+          "version": "1.1",
+          "phase": 2,
+          "start": "2026-03-29",
+          "end": "2026-04-16",
+          "bannerNames": [
+            "Wolf Pearl"
+          ],
+          "featured": [
+            {
+              "name": "Rossi",
+              "quality": 6,
+              "category": "c",
+              "count": 3366
+            }
+          ],
+          "stats": {
+            "players": 1708,
+            "totalPulls": 120436,
+            "rarities": {
+              "5": {
+                "count": 15916,
+                "rate": 13.22,
+                "avgPity": 6.9,
+                "pityDistribution": [
+                  1475,
+                  1311,
+                  1178,
+                  1072,
+                  898,
+                  867,
+                  788,
+                  685,
+                  578,
+                  6936
+                ]
+              },
+              "6": {
+                "count": 2317,
+                "rate": 1.92,
+                "avgPity": 48.8,
+                "pityDistribution": [
+                  29,
+                  31,
+                  25,
+                  17,
+                  21,
+                  30,
+                  24,
+                  26,
+                  31,
+                  27,
+                  23,
+                  22,
+                  25,
+                  30,
+                  19,
+                  19,
+                  31,
+                  19,
+                  18,
+                  17,
+                  20,
+                  10,
+                  17,
+                  25,
+                  12,
+                  16,
+                  23,
+                  19,
+                  17,
+                  18,
+                  27,
+                  16,
+                  8,
+                  11,
+                  18,
+                  21,
+                  24,
+                  17,
+                  15,
+                  16,
+                  13,
+                  16,
+                  15,
+                  25,
+                  20,
+                  18,
+                  15,
+                  27,
+                  20,
+                  13,
+                  13,
+                  12,
+                  25,
+                  13,
+                  18,
+                  15,
+                  21,
+                  12,
+                  19,
+                  18,
+                  12,
+                  18,
+                  12,
+                  14,
+                  15,
+                  55,
+                  105,
+                  130,
+                  162,
+                  146,
+                  120,
+                  92,
+                  56,
+                  39,
+                  35,
+                  25,
+                  20,
+                  10,
+                  19,
+                  10
+                ]
+              }
+            },
+            "fiftyFifty": null,
+            "topItems": [
+              {
+                "name": "Rossi",
+                "category": "c",
+                "quality": 6,
+                "count": 1349,
+                "share": 58.22
+              },
+              {
+                "name": "Ardelia",
+                "category": "c",
+                "quality": 6,
+                "count": 165,
+                "share": 7.12
+              },
+              {
+                "name": "Ember",
+                "category": "c",
+                "quality": 6,
+                "count": 158,
+                "share": 6.82
+              },
+              {
+                "name": "Pogranichnik",
+                "category": "c",
+                "quality": 6,
+                "count": 148,
+                "share": 6.39
+              },
+              {
+                "name": "Yvonne",
+                "category": "c",
+                "quality": 6,
+                "count": 148,
+                "share": 6.39
+              },
+              {
+                "name": "Last Rite",
+                "category": "c",
+                "quality": 6,
+                "count": 138,
+                "share": 5.96
+              },
+              {
+                "name": "Lifeng",
+                "category": "c",
+                "quality": 6,
+                "count": 137,
+                "share": 5.91
+              },
+              {
+                "name": "Tangtang",
+                "category": "c",
+                "quality": 6,
+                "count": 74,
+                "share": 3.19
+              },
+              {
+                "name": "Alesh",
+                "category": "c",
+                "quality": 5,
+                "count": 1806,
+                "share": 11.35
+              },
+              {
+                "name": "Xaihi",
+                "category": "c",
+                "quality": 5,
+                "count": 1804,
+                "share": 11.33
+              },
+              {
+                "name": "Da Pan",
+                "category": "c",
+                "quality": 5,
+                "count": 1796,
+                "share": 11.28
+              },
+              {
+                "name": "Perlica",
+                "category": "c",
+                "quality": 5,
+                "count": 1793,
+                "share": 11.27
+              },
+              {
+                "name": "Chen Qianyu",
+                "category": "c",
+                "quality": 5,
+                "count": 1784,
+                "share": 11.21
+              },
+              {
+                "name": "Arclight",
+                "category": "c",
+                "quality": 5,
+                "count": 1781,
+                "share": 11.19
+              },
+              {
+                "name": "Avywenna",
+                "category": "c",
+                "quality": 5,
+                "count": 1733,
+                "share": 10.89
+              },
+              {
+                "name": "Wulfgard",
+                "category": "c",
+                "quality": 5,
+                "count": 1721,
+                "share": 10.81
+              }
+            ],
+            "estimated": {
+              "players": 1708,
+              "totalPulls": 290201,
+              "topItems": [
+                {
+                  "name": "Rossi",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 3366,
+                  "share": 58.62
+                },
+                {
+                  "name": "Ardelia",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 410,
+                  "share": 7.14
+                },
+                {
+                  "name": "Ember",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 388,
+                  "share": 6.76
+                },
+                {
+                  "name": "Yvonne",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 371,
+                  "share": 6.45
+                },
+                {
+                  "name": "Pogranichnik",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 365,
+                  "share": 6.35
+                },
+                {
+                  "name": "Last Rite",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 321,
+                  "share": 5.59
+                },
+                {
+                  "name": "Lifeng",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 296,
+                  "share": 5.16
+                },
+                {
+                  "name": "Tangtang",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 226,
+                  "share": 3.94
+                },
+                {
+                  "name": "Da Pan",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 4361,
+                  "share": 11.42
+                },
+                {
+                  "name": "Alesh",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 4352,
+                  "share": 11.39
+                },
+                {
+                  "name": "Xaihi",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 4332,
+                  "share": 11.34
+                },
+                {
+                  "name": "Perlica",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 4316,
+                  "share": 11.3
+                },
+                {
+                  "name": "Chen Qianyu",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 4310,
+                  "share": 11.28
+                },
+                {
+                  "name": "Arclight",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 4257,
+                  "share": 11.14
+                },
+                {
+                  "name": "Snowshine",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 4103,
+                  "share": 10.74
+                },
+                {
+                  "name": "Avywenna",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 4088,
+                  "share": 10.7
+                }
+              ],
+              "coverage": 0.415
+            }
+          }
+        },
+        {
+          "id": "1.1-1",
+          "version": "1.1",
+          "phase": 1,
+          "start": "2026-03-12",
+          "end": "2026-03-29",
+          "bannerNames": [
+            "River's Daughter"
+          ],
+          "featured": [
+            {
+              "name": "Tangtang",
+              "quality": 6,
+              "category": "c",
+              "count": 2558
+            }
+          ],
+          "stats": {
+            "players": 1653,
+            "totalPulls": 100523,
+            "rarities": {
+              "5": {
+                "count": 13213,
+                "rate": 13.14,
+                "avgPity": 6.9,
+                "pityDistribution": [
+                  1279,
+                  1063,
+                  1001,
+                  867,
+                  793,
+                  712,
+                  658,
+                  578,
+                  525,
+                  5606
+                ]
+              },
+              "6": {
+                "count": 2130,
+                "rate": 2.12,
+                "avgPity": 49.6,
+                "pityDistribution": [
+                  18,
+                  19,
+                  23,
+                  27,
+                  20,
+                  23,
+                  25,
+                  17,
+                  23,
+                  22,
+                  22,
+                  23,
+                  16,
+                  21,
+                  16,
+                  9,
+                  24,
+                  14,
+                  18,
+                  30,
+                  17,
+                  20,
+                  13,
+                  16,
+                  15,
+                  18,
+                  16,
+                  22,
+                  17,
+                  17,
+                  19,
+                  12,
+                  16,
+                  7,
+                  12,
+                  21,
+                  19,
+                  14,
+                  13,
+                  17,
+                  23,
+                  19,
+                  10,
+                  16,
+                  18,
+                  16,
+                  16,
+                  11,
+                  18,
+                  13,
+                  17,
+                  21,
+                  12,
+                  27,
+                  29,
+                  18,
+                  11,
+                  15,
+                  15,
+                  19,
+                  21,
+                  14,
+                  20,
+                  12,
+                  14,
+                  60,
+                  87,
+                  136,
+                  138,
+                  124,
+                  114,
+                  84,
+                  67,
+                  38,
+                  25,
+                  18,
+                  9,
+                  12,
+                  11,
+                  14
+                ]
+              }
+            },
+            "fiftyFifty": null,
+            "topItems": [
+              {
+                "name": "Tangtang",
+                "category": "c",
+                "quality": 6,
+                "count": 1295,
+                "share": 60.8
+              },
+              {
+                "name": "Ember",
+                "category": "c",
+                "quality": 6,
+                "count": 134,
+                "share": 6.29
+              },
+              {
+                "name": "Gilberta",
+                "category": "c",
+                "quality": 6,
+                "count": 134,
+                "share": 6.29
+              },
+              {
+                "name": "Ardelia",
+                "category": "c",
+                "quality": 6,
+                "count": 118,
+                "share": 5.54
+              },
+              {
+                "name": "Pogranichnik",
+                "category": "c",
+                "quality": 6,
+                "count": 116,
+                "share": 5.45
+              },
+              {
+                "name": "Lifeng",
+                "category": "c",
+                "quality": 6,
+                "count": 113,
+                "share": 5.31
+              },
+              {
+                "name": "Yvonne",
+                "category": "c",
+                "quality": 6,
+                "count": 113,
+                "share": 5.31
+              },
+              {
+                "name": "Last Rite",
+                "category": "c",
+                "quality": 6,
+                "count": 107,
+                "share": 5.02
+              },
+              {
+                "name": "Wulfgard",
+                "category": "c",
+                "quality": 5,
+                "count": 1549,
+                "share": 11.72
+              },
+              {
+                "name": "Snowshine",
+                "category": "c",
+                "quality": 5,
+                "count": 1494,
+                "share": 11.31
+              },
+              {
+                "name": "Alesh",
+                "category": "c",
+                "quality": 5,
+                "count": 1474,
+                "share": 11.16
+              },
+              {
+                "name": "Chen Qianyu",
+                "category": "c",
+                "quality": 5,
+                "count": 1471,
+                "share": 11.13
+              },
+              {
+                "name": "Xaihi",
+                "category": "c",
+                "quality": 5,
+                "count": 1467,
+                "share": 11.1
+              },
+              {
+                "name": "Arclight",
+                "category": "c",
+                "quality": 5,
+                "count": 1458,
+                "share": 11.03
+              },
+              {
+                "name": "Perlica",
+                "category": "c",
+                "quality": 5,
+                "count": 1456,
+                "share": 11.02
+              },
+              {
+                "name": "Avywenna",
+                "category": "c",
+                "quality": 5,
+                "count": 1432,
+                "share": 10.84
+              }
+            ],
+            "estimated": {
+              "players": 1653,
+              "totalPulls": 198947,
+              "topItems": [
+                {
+                  "name": "Tangtang",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 2558,
+                  "share": 60.86
+                },
+                {
+                  "name": "Gilberta",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 275,
+                  "share": 6.53
+                },
+                {
+                  "name": "Ember",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 261,
+                  "share": 6.22
+                },
+                {
+                  "name": "Pogranichnik",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 237,
+                  "share": 5.65
+                },
+                {
+                  "name": "Ardelia",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 224,
+                  "share": 5.34
+                },
+                {
+                  "name": "Lifeng",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 219,
+                  "share": 5.21
+                },
+                {
+                  "name": "Yvonne",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 216,
+                  "share": 5.13
+                },
+                {
+                  "name": "Last Rite",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 212,
+                  "share": 5.05
+                },
+                {
+                  "name": "Wulfgard",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3041,
+                  "share": 11.64
+                },
+                {
+                  "name": "Snowshine",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 2964,
+                  "share": 11.34
+                },
+                {
+                  "name": "Alesh",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 2953,
+                  "share": 11.3
+                },
+                {
+                  "name": "Chen Qianyu",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 2922,
+                  "share": 11.18
+                },
+                {
+                  "name": "Xaihi",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 2914,
+                  "share": 11.15
+                },
+                {
+                  "name": "Perlica",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 2892,
+                  "share": 11.07
+                },
+                {
+                  "name": "Avywenna",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 2841,
+                  "share": 10.87
+                },
+                {
+                  "name": "Arclight",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 2833,
+                  "share": 10.84
+                }
+              ],
+              "coverage": 0.505
+            }
+          }
+        },
+        {
+          "id": "1.0-3",
+          "version": "1.0",
+          "phase": 3,
+          "start": "2026-02-24",
+          "end": "2026-03-11",
+          "bannerNames": [
+            "Hues of Passion"
+          ],
+          "featured": [
+            {
+              "name": "Yvonne",
+              "quality": 6,
+              "category": "c",
+              "count": 2861
+            }
+          ],
+          "stats": {
+            "players": 2289,
+            "totalPulls": 143430,
+            "rarities": {
+              "5": {
+                "count": 19200,
+                "rate": 13.39,
+                "avgPity": 6.8,
+                "pityDistribution": [
+                  1882,
+                  1524,
+                  1451,
+                  1270,
+                  1139,
+                  1025,
+                  931,
+                  849,
+                  782,
+                  8251
+                ]
+              },
+              "6": {
+                "count": 2741,
+                "rate": 1.91,
+                "avgPity": 47.4,
+                "pityDistribution": [
+                  32,
+                  31,
+                  34,
+                  29,
+                  32,
+                  39,
+                  36,
+                  26,
+                  31,
+                  30,
+                  34,
+                  31,
+                  38,
+                  33,
+                  27,
+                  34,
+                  29,
+                  27,
+                  15,
+                  26,
+                  27,
+                  26,
+                  29,
+                  20,
+                  20,
+                  18,
+                  17,
+                  22,
+                  28,
+                  24,
+                  17,
+                  14,
+                  20,
+                  29,
+                  14,
+                  21,
+                  19,
+                  22,
+                  22,
+                  29,
+                  20,
+                  16,
+                  22,
+                  21,
+                  26,
+                  15,
+                  15,
+                  19,
+                  12,
+                  25,
+                  22,
+                  20,
+                  16,
+                  22,
+                  32,
+                  29,
+                  21,
+                  19,
+                  21,
+                  14,
+                  9,
+                  15,
+                  17,
+                  19,
+                  16,
+                  73,
+                  114,
+                  157,
+                  188,
+                  158,
+                  134,
+                  110,
+                  88,
+                  54,
+                  48,
+                  22,
+                  13,
+                  14,
+                  3,
+                  7
+                ]
+              }
+            },
+            "fiftyFifty": null,
+            "topItems": [
+              {
+                "name": "Yvonne",
+                "category": "c",
+                "quality": 6,
+                "count": 1568,
+                "share": 57.21
+              },
+              {
+                "name": "Laevatain",
+                "category": "c",
+                "quality": 6,
+                "count": 197,
+                "share": 7.19
+              },
+              {
+                "name": "Ardelia",
+                "category": "c",
+                "quality": 6,
+                "count": 186,
+                "share": 6.79
+              },
+              {
+                "name": "Lifeng",
+                "category": "c",
+                "quality": 6,
+                "count": 176,
+                "share": 6.42
+              },
+              {
+                "name": "Last Rite",
+                "category": "c",
+                "quality": 6,
+                "count": 175,
+                "share": 6.38
+              },
+              {
+                "name": "Ember",
+                "category": "c",
+                "quality": 6,
+                "count": 169,
+                "share": 6.17
+              },
+              {
+                "name": "Pogranichnik",
+                "category": "c",
+                "quality": 6,
+                "count": 160,
+                "share": 5.84
+              },
+              {
+                "name": "Gilberta",
+                "category": "c",
+                "quality": 6,
+                "count": 110,
+                "share": 4.01
+              },
+              {
+                "name": "Xaihi",
+                "category": "c",
+                "quality": 5,
+                "count": 2259,
+                "share": 11.77
+              },
+              {
+                "name": "Avywenna",
+                "category": "c",
+                "quality": 5,
+                "count": 2184,
+                "share": 11.38
+              },
+              {
+                "name": "Wulfgard",
+                "category": "c",
+                "quality": 5,
+                "count": 2179,
+                "share": 11.35
+              },
+              {
+                "name": "Snowshine",
+                "category": "c",
+                "quality": 5,
+                "count": 2170,
+                "share": 11.3
+              },
+              {
+                "name": "Da Pan",
+                "category": "c",
+                "quality": 5,
+                "count": 2134,
+                "share": 11.11
+              },
+              {
+                "name": "Arclight",
+                "category": "c",
+                "quality": 5,
+                "count": 2084,
+                "share": 10.85
+              },
+              {
+                "name": "Alesh",
+                "category": "c",
+                "quality": 5,
+                "count": 2070,
+                "share": 10.78
+              },
+              {
+                "name": "Perlica",
+                "category": "c",
+                "quality": 5,
+                "count": 2065,
+                "share": 10.76
+              }
+            ],
+            "estimated": {
+              "players": 2289,
+              "totalPulls": 254692,
+              "topItems": [
+                {
+                  "name": "Yvonne",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 2861,
+                  "share": 56.51
+                },
+                {
+                  "name": "Laevatain",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 361,
+                  "share": 7.14
+                },
+                {
+                  "name": "Ardelia",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 337,
+                  "share": 6.66
+                },
+                {
+                  "name": "Lifeng",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 326,
+                  "share": 6.45
+                },
+                {
+                  "name": "Ember",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 312,
+                  "share": 6.17
+                },
+                {
+                  "name": "Last Rite",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 308,
+                  "share": 6.09
+                },
+                {
+                  "name": "Pogranichnik",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 280,
+                  "share": 5.53
+                },
+                {
+                  "name": "Gilberta",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 276,
+                  "share": 5.45
+                },
+                {
+                  "name": "Xaihi",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3991,
+                  "share": 11.74
+                },
+                {
+                  "name": "Snowshine",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3918,
+                  "share": 11.52
+                },
+                {
+                  "name": "Wulfgard",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3888,
+                  "share": 11.43
+                },
+                {
+                  "name": "Da Pan",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3824,
+                  "share": 11.25
+                },
+                {
+                  "name": "Avywenna",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3810,
+                  "share": 11.2
+                },
+                {
+                  "name": "Alesh",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3676,
+                  "share": 10.81
+                },
+                {
+                  "name": "Arclight",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3665,
+                  "share": 10.78
+                },
+                {
+                  "name": "Chen Qianyu",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3637,
+                  "share": 10.69
+                }
+              ],
+              "coverage": 0.563
+            }
+          }
+        },
+        {
+          "id": "1.0-2",
+          "version": "1.0",
+          "phase": 2,
+          "start": "2026-02-07",
+          "end": "2026-02-24",
+          "bannerNames": [
+            "The Floaty Messenger"
+          ],
+          "featured": [
+            {
+              "name": "Gilberta",
+              "quality": 6,
+              "category": "c",
+              "count": 3034
+            }
+          ],
+          "stats": {
+            "players": 3075,
+            "totalPulls": 220675,
+            "rarities": {
+              "5": {
+                "count": 29313,
+                "rate": 13.28,
+                "avgPity": 6.8,
+                "pityDistribution": [
+                  2659,
+                  2399,
+                  2227,
+                  2039,
+                  1683,
+                  1592,
+                  1431,
+                  1277,
+                  1168,
+                  12724
+                ]
+              },
+              "6": {
+                "count": 4413,
+                "rate": 2,
+                "avgPity": 47.5,
+                "pityDistribution": [
+                  53,
+                  50,
+                  42,
+                  52,
+                  42,
+                  65,
+                  42,
+                  47,
+                  58,
+                  49,
+                  50,
+                  57,
+                  42,
+                  38,
+                  50,
+                  52,
+                  48,
+                  43,
+                  53,
+                  51,
+                  35,
+                  49,
+                  38,
+                  43,
+                  34,
+                  37,
+                  26,
+                  39,
+                  36,
+                  26,
+                  42,
+                  34,
+                  43,
+                  30,
+                  31,
+                  24,
+                  24,
+                  39,
+                  29,
+                  28,
+                  31,
+                  32,
+                  37,
+                  30,
+                  40,
+                  37,
+                  33,
+                  33,
+                  38,
+                  34,
+                  37,
+                  46,
+                  30,
+                  27,
+                  28,
+                  28,
+                  29,
+                  30,
+                  28,
+                  35,
+                  33,
+                  32,
+                  32,
+                  24,
+                  25,
+                  116,
+                  196,
+                  272,
+                  254,
+                  284,
+                  243,
+                  190,
+                  131,
+                  76,
+                  53,
+                  32,
+                  20,
+                  13,
+                  13,
+                  5
+                ]
+              }
+            },
+            "fiftyFifty": null,
+            "topItems": [
+              {
+                "name": "Gilberta",
+                "category": "c",
+                "quality": 6,
+                "count": 2599,
+                "share": 58.89
+              },
+              {
+                "name": "Ardelia",
+                "category": "c",
+                "quality": 6,
+                "count": 292,
+                "share": 6.62
+              },
+              {
+                "name": "Yvonne",
+                "category": "c",
+                "quality": 6,
+                "count": 289,
+                "share": 6.55
+              },
+              {
+                "name": "Last Rite",
+                "category": "c",
+                "quality": 6,
+                "count": 278,
+                "share": 6.3
+              },
+              {
+                "name": "Pogranichnik",
+                "category": "c",
+                "quality": 6,
+                "count": 277,
+                "share": 6.28
+              },
+              {
+                "name": "Ember",
+                "category": "c",
+                "quality": 6,
+                "count": 267,
+                "share": 6.05
+              },
+              {
+                "name": "Lifeng",
+                "category": "c",
+                "quality": 6,
+                "count": 264,
+                "share": 5.98
+              },
+              {
+                "name": "Laevatain",
+                "category": "c",
+                "quality": 6,
+                "count": 147,
+                "share": 3.33
+              },
+              {
+                "name": "Wulfgard",
+                "category": "c",
+                "quality": 5,
+                "count": 3328,
+                "share": 11.35
+              },
+              {
+                "name": "Avywenna",
+                "category": "c",
+                "quality": 5,
+                "count": 3285,
+                "share": 11.21
+              },
+              {
+                "name": "Arclight",
+                "category": "c",
+                "quality": 5,
+                "count": 3274,
+                "share": 11.17
+              },
+              {
+                "name": "Da Pan",
+                "category": "c",
+                "quality": 5,
+                "count": 3271,
+                "share": 11.16
+              },
+              {
+                "name": "Alesh",
+                "category": "c",
+                "quality": 5,
+                "count": 3268,
+                "share": 11.15
+              },
+              {
+                "name": "Perlica",
+                "category": "c",
+                "quality": 5,
+                "count": 3256,
+                "share": 11.11
+              },
+              {
+                "name": "Xaihi",
+                "category": "c",
+                "quality": 5,
+                "count": 3252,
+                "share": 11.09
+              },
+              {
+                "name": "Chen Qianyu",
+                "category": "c",
+                "quality": 5,
+                "count": 3205,
+                "share": 10.93
+              }
+            ],
+            "estimated": {
+              "players": 3075,
+              "totalPulls": 253216,
+              "topItems": [
+                {
+                  "name": "Gilberta",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 3034,
+                  "share": 59.14
+                },
+                {
+                  "name": "Ardelia",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 336,
+                  "share": 6.54
+                },
+                {
+                  "name": "Yvonne",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 334,
+                  "share": 6.51
+                },
+                {
+                  "name": "Last Rite",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 320,
+                  "share": 6.23
+                },
+                {
+                  "name": "Pogranichnik",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 315,
+                  "share": 6.14
+                },
+                {
+                  "name": "Ember",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 308,
+                  "share": 6.01
+                },
+                {
+                  "name": "Lifeng",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 302,
+                  "share": 5.9
+                },
+                {
+                  "name": "Laevatain",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 181,
+                  "share": 3.52
+                },
+                {
+                  "name": "Wulfgard",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3819,
+                  "share": 11.37
+                },
+                {
+                  "name": "Avywenna",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3772,
+                  "share": 11.23
+                },
+                {
+                  "name": "Da Pan",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3755,
+                  "share": 11.18
+                },
+                {
+                  "name": "Arclight",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3747,
+                  "share": 11.15
+                },
+                {
+                  "name": "Alesh",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3737,
+                  "share": 11.12
+                },
+                {
+                  "name": "Perlica",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3730,
+                  "share": 11.1
+                },
+                {
+                  "name": "Xaihi",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3726,
+                  "share": 11.09
+                },
+                {
+                  "name": "Chen Qianyu",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 3680,
+                  "share": 10.95
+                }
+              ],
+              "coverage": 0.871
+            }
+          }
+        },
+        {
+          "id": "1.0-1",
+          "version": "1.0",
+          "phase": 1,
+          "start": "2026-01-22",
+          "end": "2026-02-07",
+          "bannerNames": [
+            "Scars of the Forge"
+          ],
+          "featured": [
+            {
+              "name": "Laevatain",
+              "quality": 6,
+              "category": "c",
+              "count": 4240
+            }
+          ],
+          "stats": {
+            "players": 3695,
+            "totalPulls": 353577,
+            "rarities": {
+              "5": {
+                "count": 47700,
+                "rate": 13.49,
+                "avgPity": 6.7,
+                "pityDistribution": [
+                  4624,
+                  4147,
+                  3604,
+                  3357,
+                  2901,
+                  2561,
+                  2369,
+                  2057,
+                  1849,
+                  19922
+                ]
+              },
+              "6": {
+                "count": 7141,
+                "rate": 2.02,
+                "avgPity": 43.9,
+                "pityDistribution": [
+                  126,
+                  132,
+                  111,
+                  130,
+                  87,
+                  111,
+                  106,
+                  103,
+                  106,
+                  115,
+                  95,
+                  91,
+                  85,
+                  96,
+                  69,
+                  78,
+                  80,
+                  79,
+                  95,
+                  58,
+                  93,
+                  61,
+                  61,
+                  61,
+                  47,
+                  81,
+                  59,
+                  68,
+                  52,
+                  69,
+                  61,
+                  53,
+                  57,
+                  58,
+                  56,
+                  57,
+                  40,
+                  58,
+                  39,
+                  48,
+                  43,
+                  50,
+                  46,
+                  49,
+                  52,
+                  66,
+                  69,
+                  79,
+                  86,
+                  79,
+                  88,
+                  74,
+                  73,
+                  59,
+                  40,
+                  26,
+                  34,
+                  36,
+                  38,
+                  30,
+                  28,
+                  39,
+                  24,
+                  17,
+                  28,
+                  149,
+                  260,
+                  323,
+                  384,
+                  348,
+                  317,
+                  281,
+                  181,
+                  137,
+                  68,
+                  54,
+                  43,
+                  43,
+                  33,
+                  39
+                ]
+              }
+            },
+            "fiftyFifty": null,
+            "topItems": [
+              {
+                "name": "Laevatain",
+                "category": "c",
+                "quality": 6,
+                "count": 4217,
+                "share": 59.05
+              },
+              {
+                "name": "Yvonne",
+                "category": "c",
+                "quality": 6,
+                "count": 506,
+                "share": 7.09
+              },
+              {
+                "name": "Gilberta",
+                "category": "c",
+                "quality": 6,
+                "count": 447,
+                "share": 6.26
+              },
+              {
+                "name": "Lifeng",
+                "category": "c",
+                "quality": 6,
+                "count": 425,
+                "share": 5.95
+              },
+              {
+                "name": "Pogranichnik",
+                "category": "c",
+                "quality": 6,
+                "count": 406,
+                "share": 5.69
+              },
+              {
+                "name": "Ember",
+                "category": "c",
+                "quality": 6,
+                "count": 400,
+                "share": 5.6
+              },
+              {
+                "name": "Last Rite",
+                "category": "c",
+                "quality": 6,
+                "count": 373,
+                "share": 5.22
+              },
+              {
+                "name": "Ardelia",
+                "category": "c",
+                "quality": 6,
+                "count": 367,
+                "share": 5.14
+              },
+              {
+                "name": "Da Pan",
+                "category": "c",
+                "quality": 5,
+                "count": 5435,
+                "share": 11.39
+              },
+              {
+                "name": "Alesh",
+                "category": "c",
+                "quality": 5,
+                "count": 5360,
+                "share": 11.24
+              },
+              {
+                "name": "Chen Qianyu",
+                "category": "c",
+                "quality": 5,
+                "count": 5344,
+                "share": 11.2
+              },
+              {
+                "name": "Avywenna",
+                "category": "c",
+                "quality": 5,
+                "count": 5310,
+                "share": 11.13
+              },
+              {
+                "name": "Snowshine",
+                "category": "c",
+                "quality": 5,
+                "count": 5294,
+                "share": 11.1
+              },
+              {
+                "name": "Perlica",
+                "category": "c",
+                "quality": 5,
+                "count": 5248,
+                "share": 11
+              },
+              {
+                "name": "Wulfgard",
+                "category": "c",
+                "quality": 5,
+                "count": 5247,
+                "share": 11
+              },
+              {
+                "name": "Xaihi",
+                "category": "c",
+                "quality": 5,
+                "count": 5247,
+                "share": 11
+              }
+            ],
+            "estimated": {
+              "players": 3695,
+              "totalPulls": 354485,
+              "topItems": [
+                {
+                  "name": "Laevatain",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 4240,
+                  "share": 59.13
+                },
+                {
+                  "name": "Yvonne",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 507,
+                  "share": 7.07
+                },
+                {
+                  "name": "Gilberta",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 448,
+                  "share": 6.25
+                },
+                {
+                  "name": "Lifeng",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 426,
+                  "share": 5.94
+                },
+                {
+                  "name": "Pogranichnik",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 407,
+                  "share": 5.68
+                },
+                {
+                  "name": "Ember",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 401,
+                  "share": 5.59
+                },
+                {
+                  "name": "Last Rite",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 374,
+                  "share": 5.21
+                },
+                {
+                  "name": "Ardelia",
+                  "category": "c",
+                  "quality": 6,
+                  "count": 368,
+                  "share": 5.13
+                },
+                {
+                  "name": "Da Pan",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 5448,
+                  "share": 11.39
+                },
+                {
+                  "name": "Alesh",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 5371,
+                  "share": 11.23
+                },
+                {
+                  "name": "Chen Qianyu",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 5358,
+                  "share": 11.2
+                },
+                {
+                  "name": "Avywenna",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 5322,
+                  "share": 11.13
+                },
+                {
+                  "name": "Snowshine",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 5307,
+                  "share": 11.1
+                },
+                {
+                  "name": "Perlica",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 5261,
+                  "share": 11
+                },
+                {
+                  "name": "Wulfgard",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 5260,
+                  "share": 11
+                },
+                {
+                  "name": "Xaihi",
+                  "category": "c",
+                  "quality": 5,
+                  "count": 5258,
+                  "share": 11
+                }
+              ],
+              "coverage": 0.997
+            }
+          }
+        }
+      ]
+    },
+    "arsenal": {
+      "players": 5744,
+      "totalPulls": 1045936,
+      "rarities": {
+        "5": {
+          "count": 179389,
+          "rate": 17.15,
+          "avgPity": 4.7,
+          "pityDistribution": [
+            35245,
+            27847,
+            22230,
+            17791,
+            14417,
+            11451,
+            9083,
+            7294,
+            5687,
+            25448
+          ]
+        },
+        "6": {
+          "count": 54347,
+          "rate": 5.2,
+          "avgPity": 18.6,
+          "pityDistribution": [
+            2610,
+            2452,
+            2307,
+            2185,
+            2164,
+            2019,
+            1912,
+            1803,
+            1682,
+            1790,
+            1589,
+            1496,
+            1420,
+            1352,
+            1240,
+            1201,
+            1216,
+            1143,
+            1078,
+            934,
+            999,
+            892,
+            823,
+            860,
+            799,
+            792,
+            743,
+            687,
+            722,
+            710,
+            638,
+            618,
+            541,
+            528,
+            528,
+            466,
+            480,
+            431,
+            438,
+            4957
+          ]
+        }
+      },
+      "fiftyFifty": null,
+      "topItems": [
+        {
+          "name": "Wedge",
+          "category": "w",
+          "quality": 6,
+          "count": 4912,
+          "share": 9.04
+        },
+        {
+          "name": "Forgeborn Scathe",
+          "category": "w",
+          "quality": 6,
+          "count": 3833,
+          "share": 7.05
+        },
+        {
+          "name": "Chivalric Virtues",
+          "category": "w",
+          "quality": 6,
+          "count": 3588,
+          "share": 6.6
+        },
+        {
+          "name": "Valiant",
+          "category": "w",
+          "quality": 6,
+          "count": 3097,
+          "share": 5.7
+        },
+        {
+          "name": "Clannibal",
+          "category": "w",
+          "quality": 6,
+          "count": 3030,
+          "share": 5.58
+        },
+        {
+          "name": "JET",
+          "category": "w",
+          "quality": 6,
+          "count": 2977,
+          "share": 5.48
+        },
+        {
+          "name": "White Night Nova",
+          "category": "w",
+          "quality": 6,
+          "count": 2824,
+          "share": 5.2
+        },
+        {
+          "name": "Former Finery",
+          "category": "w",
+          "quality": 6,
+          "count": 2795,
+          "share": 5.14
+        },
+        {
+          "name": "Stanza of Memorials",
+          "category": "w",
+          "quality": 5,
+          "count": 8686,
+          "share": 4.84
+        },
+        {
+          "name": "Monaihe",
+          "category": "w",
+          "quality": 5,
+          "count": 8673,
+          "share": 4.83
+        },
+        {
+          "name": "Opus: The Living",
+          "category": "w",
+          "quality": 5,
+          "count": 8635,
+          "share": 4.81
+        },
+        {
+          "name": "Wild Wanderer",
+          "category": "w",
+          "quality": 5,
+          "count": 8631,
+          "share": 4.81
+        },
+        {
+          "name": "Aspirant",
+          "category": "w",
+          "quality": 5,
+          "count": 8611,
+          "share": 4.8
+        },
+        {
+          "name": "Twelve Questions",
+          "category": "w",
+          "quality": 5,
+          "count": 8605,
+          "share": 4.8
+        },
+        {
+          "name": "OBJ Edge of Lightness",
+          "category": "w",
+          "quality": 5,
+          "count": 8569,
+          "share": 4.78
+        },
+        {
+          "name": "OBJ Razorhorn",
+          "category": "w",
+          "quality": 5,
+          "count": 8556,
+          "share": 4.77
+        }
+      ],
+      "estimated": {
+        "players": 5744,
+        "totalPulls": 2115964,
+        "topItems": [
+          {
+            "name": "Wedge",
+            "category": "w",
+            "quality": 6,
+            "count": 8934,
+            "share": 8.04
+          },
+          {
+            "name": "JET",
+            "category": "w",
+            "quality": 6,
+            "count": 6807,
+            "share": 6.13
+          },
+          {
+            "name": "Valiant",
+            "category": "w",
+            "quality": 6,
+            "count": 6308,
+            "share": 5.68
+          },
+          {
+            "name": "Chivalric Virtues",
+            "category": "w",
+            "quality": 6,
+            "count": 6073,
+            "share": 5.47
+          },
+          {
+            "name": "Clannibal",
+            "category": "w",
+            "quality": 6,
+            "count": 5965,
+            "share": 5.37
+          },
+          {
+            "name": "Oblivion",
+            "category": "w",
+            "quality": 6,
+            "count": 5237,
+            "share": 4.71
+          },
+          {
+            "name": "Detonation Unit",
+            "category": "w",
+            "quality": 6,
+            "count": 5145,
+            "share": 4.63
+          },
+          {
+            "name": "Former Finery",
+            "category": "w",
+            "quality": 6,
+            "count": 5016,
+            "share": 4.52
+          },
+          {
+            "name": "Wild Wanderer",
+            "category": "w",
+            "quality": 5,
+            "count": 17688,
+            "share": 4.89
+          },
+          {
+            "name": "Monaihe",
+            "category": "w",
+            "quality": 5,
+            "count": 17607,
+            "share": 4.87
+          },
+          {
+            "name": "Opus: The Living",
+            "category": "w",
+            "quality": 5,
+            "count": 17539,
+            "share": 4.85
+          },
+          {
+            "name": "Twelve Questions",
+            "category": "w",
+            "quality": 5,
+            "count": 17465,
+            "share": 4.83
+          },
+          {
+            "name": "Stanza of Memorials",
+            "category": "w",
+            "quality": 5,
+            "count": 17414,
+            "share": 4.81
+          },
+          {
+            "name": "Sundering Steel",
+            "category": "w",
+            "quality": 5,
+            "count": 17318,
+            "share": 4.79
+          },
+          {
+            "name": "Finishing Call",
+            "category": "w",
+            "quality": 5,
+            "count": 17301,
+            "share": 4.78
+          },
+          {
+            "name": "Finchaser 3.0",
+            "category": "w",
+            "quality": 5,
+            "count": 17267,
+            "share": 4.77
+          }
+        ],
+        "coverage": 0.494
+      }
+    },
+    "standard": {
+      "players": 5761,
+      "totalPulls": 514323,
+      "rarities": {
+        "5": {
+          "count": 70904,
+          "rate": 13.79,
+          "avgPity": 6.7,
+          "pityDistribution": [
+            6862,
+            6109,
+            5469,
+            4888,
+            4524,
+            3928,
+            3443,
+            3147,
+            2789,
+            29652
+          ]
+        },
+        "6": {
+          "count": 8897,
+          "rate": 1.73,
+          "avgPity": 42.5,
+          "pityDistribution": [
+            174,
+            136,
+            135,
+            133,
+            141,
+            150,
+            160,
+            134,
+            129,
+            113,
+            120,
+            120,
+            107,
+            118,
+            109,
+            126,
+            125,
+            110,
+            118,
+            116,
+            101,
+            89,
+            109,
+            85,
+            94,
+            91,
+            101,
+            80,
+            86,
+            99,
+            78,
+            94,
+            89,
+            72,
+            72,
+            74,
+            64,
+            71,
+            78,
+            68,
+            54,
+            60,
+            47,
+            58,
+            54,
+            49,
+            65,
+            60,
+            54,
+            50,
+            55,
+            57,
+            50,
+            59,
+            48,
+            49,
+            50,
+            45,
+            33,
+            37,
+            46,
+            46,
+            25,
+            43,
+            44,
+            204,
+            338,
+            457,
+            501,
+            474,
+            454,
+            354,
+            270,
+            131,
+            113,
+            46,
+            25,
+            14,
+            5,
+            0
+          ]
+        }
+      },
+      "fiftyFifty": null,
+      "topItems": [
+        {
+          "name": "Pogranichnik",
+          "category": "c",
+          "quality": 6,
+          "count": 1837,
+          "share": 20.65
+        },
+        {
+          "name": "Ardelia",
+          "category": "c",
+          "quality": 6,
+          "count": 1816,
+          "share": 20.41
+        },
+        {
+          "name": "Last Rite",
+          "category": "c",
+          "quality": 6,
+          "count": 1797,
+          "share": 20.2
+        },
+        {
+          "name": "Lifeng",
+          "category": "c",
+          "quality": 6,
+          "count": 1727,
+          "share": 19.41
+        },
+        {
+          "name": "Ember",
+          "category": "c",
+          "quality": 6,
+          "count": 1720,
+          "share": 19.33
+        },
+        {
+          "name": "Snowshine",
+          "category": "c",
+          "quality": 5,
+          "count": 8005,
+          "share": 11.29
+        },
+        {
+          "name": "Chen Qianyu",
+          "category": "c",
+          "quality": 5,
+          "count": 7959,
+          "share": 11.23
+        },
+        {
+          "name": "Alesh",
+          "category": "c",
+          "quality": 5,
+          "count": 7938,
+          "share": 11.2
+        },
+        {
+          "name": "Perlica",
+          "category": "c",
+          "quality": 5,
+          "count": 7910,
+          "share": 11.16
+        },
+        {
+          "name": "Xaihi",
+          "category": "c",
+          "quality": 5,
+          "count": 7872,
+          "share": 11.1
+        },
+        {
+          "name": "Wulfgard",
+          "category": "c",
+          "quality": 5,
+          "count": 7850,
+          "share": 11.07
+        },
+        {
+          "name": "Arclight",
+          "category": "c",
+          "quality": 5,
+          "count": 7841,
+          "share": 11.06
+        },
+        {
+          "name": "Avywenna",
+          "category": "c",
+          "quality": 5,
+          "count": 7841,
+          "share": 11.06
+        }
+      ],
+      "estimated": {
+        "players": 5761,
+        "totalPulls": 882274,
+        "topItems": [
+          {
+            "name": "Pogranichnik",
+            "category": "c",
+            "quality": 6,
+            "count": 3334,
+            "share": 21.08
+          },
+          {
+            "name": "Ardelia",
+            "category": "c",
+            "quality": 6,
+            "count": 3264,
+            "share": 20.64
+          },
+          {
+            "name": "Last Rite",
+            "category": "c",
+            "quality": 6,
+            "count": 3144,
+            "share": 19.88
+          },
+          {
+            "name": "Lifeng",
+            "category": "c",
+            "quality": 6,
+            "count": 3066,
+            "share": 19.39
+          },
+          {
+            "name": "Ember",
+            "category": "c",
+            "quality": 6,
+            "count": 3008,
+            "share": 19.02
+          },
+          {
+            "name": "Alesh",
+            "category": "c",
+            "quality": 5,
+            "count": 13783,
+            "share": 11.38
+          },
+          {
+            "name": "Snowshine",
+            "category": "c",
+            "quality": 5,
+            "count": 13769,
+            "share": 11.37
+          },
+          {
+            "name": "Chen Qianyu",
+            "category": "c",
+            "quality": 5,
+            "count": 13562,
+            "share": 11.2
+          },
+          {
+            "name": "Wulfgard",
+            "category": "c",
+            "quality": 5,
+            "count": 13534,
+            "share": 11.18
+          },
+          {
+            "name": "Avywenna",
+            "category": "c",
+            "quality": 5,
+            "count": 13457,
+            "share": 11.11
+          },
+          {
+            "name": "Xaihi",
+            "category": "c",
+            "quality": 5,
+            "count": 13305,
+            "share": 10.99
+          },
+          {
+            "name": "Arclight",
+            "category": "c",
+            "quality": 5,
+            "count": 13287,
+            "share": 10.97
+          },
+          {
+            "name": "Perlica",
+            "category": "c",
+            "quality": 5,
+            "count": 13236,
+            "share": 10.93
+          }
+        ],
+        "coverage": 0.583
+      }
+    }
+  },
+  "methodology": {
+    "stalePlayers": 5494,
+    "medianDaysSinceImport": 247,
+    "halfLifeWeeks": 52
+  }
+}

@@ -128,6 +128,20 @@ All 302 responses contained statistics, all 303 raw-file hashes (including confi
 
 These are aggregates of voluntary tracker uploads for past banners, retrieved at the snapshot date. They are not historical snapshots of what the site reported on each past date, individual player histories, or the complete HSR player population. Initial pity and unfinished intervals cannot be audited from these aggregates, and users can appear in multiple banners. Keep the category labels when testing whether regular and collaboration banners follow the same mechanics.
 
+## Retrieving the observed Endfield data
+
+The [TrackMyPulls Endfield Global Stats](https://trackmypulls.com/en/endfield/global-stats) snapshot is saved in `trackmypulls_endfield_data_2026-12-04/`. Its tested public endpoint is [global-stats.txt](https://trackmypulls.com/en/endfield/global-stats.txt): a Next.js text response containing a `globalStats` JSON object, rather than a standalone JSON API. We retrieved it without authentication or cookies and checked that the extracted object matched the one embedded in the HTML page.
+
+```powershell
+python trackmypulls_endfield_data_2026-12-04/download.py
+```
+
+The standard-library script saves the original response, extracted JSON, URL, UTC retrieval time, and SHA-256 hash. Rerunning it verifies and reuses the saved response, then rebuilds the tables. Copy the script into a new dated folder to collect a fresh snapshot.
+
+`character_banners/` groups Chartered Headhunting data: the all-time aggregate and all 13 returned historical phases. Arsenal and standard data are isolated in `other_banners/`. The source was updated December 3, 2026; its last returned phase ends November 26. It reports 1,571,612 recorded character pulls and 31,272 six-stars, with 30,119 observations in the six-star pity histogram. `character_banners/six_star_distribution.json` contains the recorded histogram, normalized probabilities, and CDF at pity 1–80. The displayed estimate of 3,154,435 character pulls is kept separately and is not treated as observed data.
+
+The source totals do not fully reconcile: the all-time six-star count exceeds its histogram by 1,153, and summed phase pulls exceed the all-time character total by 3,214. Per-pity exposure is absent and `fiftyFifty` is null. Free/urgent-pull and guarantee handling still needs verification before using these aggregates to validate the model. See the [Endfield dataset README](trackmypulls_endfield_data_2026-12-04/README.md) and `validation.json` for the complete retrieval method, fields, and discrepancies.
+
 ## Validation
 
 These checks were run against `monte_carlo_simulation.py`:

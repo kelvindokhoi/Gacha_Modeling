@@ -1,0 +1,243 @@
+{
+  "source_updated_at": "2026-12-03T09:57:55.003Z",
+  "character_phases": 13,
+  "recorded_character_pulls": 1571612,
+  "estimated_character_pulls": 3154435,
+  "sum_phase_recorded_pulls": 1574826,
+  "all_time_six_star_histogram_count": 30119,
+  "sum_phase_six_star_histogram_counts": 30091,
+  "histogram_checks": [
+    {
+      "scope": "all_time",
+      "rarity": 5,
+      "bins": 10,
+      "reported_count": 207023,
+      "histogram_count": 202520,
+      "reported_minus_histogram": 4503
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "bins": 80,
+      "reported_count": 31272,
+      "histogram_count": 30119,
+      "reported_minus_histogram": 1153
+    },
+    {
+      "scope": "1.6-2",
+      "rarity": 5,
+      "bins": 10,
+      "reported_count": 3465,
+      "histogram_count": 3061,
+      "reported_minus_histogram": 404
+    },
+    {
+      "scope": "1.6-2",
+      "rarity": 6,
+      "bins": 80,
+      "reported_count": 505,
+      "histogram_count": 388,
+      "reported_minus_histogram": 117
+    },
+    {
+      "scope": "1.6-1",
+      "rarity": 5,
+      "bins": 10,
+      "reported_count": 8848,
+      "histogram_count": 8021,
+      "reported_minus_histogram": 827
+    },
+    {
+      "scope": "1.6-1",
+      "rarity": 6,
+      "bins": 80,
+      "reported_count": 1393,
+      "histogram_count": 1154,
+      "reported_minus_histogram": 239
+    },
+    {
+      "scope": "1.5-1",
+      "rarity": 5,
+      "bins": 10,
+      "reported_count": 7918,
+      "histogram_count": 7178,
+      "reported_minus_histogram": 740
+    },
+    {
+      "scope": "1.5-1",
+      "rarity": 6,
+      "bins": 80,
+      "reported_count": 1180,
+      "histogram_count": 1012,
+      "reported_minus_histogram": 168
+    },
+    {
+      "scope": "1.4-2",
+      "rarity": 5,
+      "bins": 10,
+      "reported_count": 8056,
+      "histogram_count": 7399,
+      "reported_minus_histogram": 657
+    },
+    {
+      "scope": "1.4-2",
+      "rarity": 6,
+      "bins": 80,
+      "reported_count": 1147,
+      "histogram_count": 1022,
+      "reported_minus_histogram": 125
+    },
+    {
+      "scope": "1.4-1",
+      "rarity": 5,
+      "bins": 10,
+      "reported_count": 10461,
+      "histogram_count": 9913,
+      "reported_minus_histogram": 548
+    },
+    {
+      "scope": "1.4-1",
+      "rarity": 6,
+      "bins": 80,
+      "reported_count": 1708,
+      "histogram_count": 1609,
+      "reported_minus_histogram": 99
+    },
+    {
+      "scope": "1.3-2",
+      "rarity": 5,
+      "bins": 10,
+      "reported_count": 10261,
+      "histogram_count": 10076,
+      "reported_minus_histogram": 185
+    },
+    {
+      "scope": "1.3-2",
+      "rarity": 6,
+      "bins": 80,
+      "reported_count": 1501,
+      "histogram_count": 1443,
+      "reported_minus_histogram": 58
+    },
+    {
+      "scope": "1.3-1",
+      "rarity": 5,
+      "bins": 10,
+      "reported_count": 9895,
+      "histogram_count": 9747,
+      "reported_minus_histogram": 148
+    },
+    {
+      "scope": "1.3-1",
+      "rarity": 6,
+      "bins": 80,
+      "reported_count": 1542,
+      "histogram_count": 1499,
+      "reported_minus_histogram": 43
+    },
+    {
+      "scope": "1.2-1",
+      "rarity": 5,
+      "bins": 10,
+      "reported_count": 22574,
+      "histogram_count": 22382,
+      "reported_minus_histogram": 192
+    },
+    {
+      "scope": "1.2-1",
+      "rarity": 6,
+      "bins": 80,
+      "reported_count": 3516,
+      "histogram_count": 3453,
+      "reported_minus_histogram": 63
+    },
+    {
+      "scope": "1.1-2",
+      "rarity": 5,
+      "bins": 10,
+      "reported_count": 15916,
+      "histogram_count": 15788,
+      "reported_minus_histogram": 128
+    },
+    {
+      "scope": "1.1-2",
+      "rarity": 6,
+      "bins": 80,
+      "reported_count": 2317,
+      "histogram_count": 2277,
+      "reported_minus_histogram": 40
+    },
+    {
+      "scope": "1.1-1",
+      "rarity": 5,
+      "bins": 10,
+      "reported_count": 13213,
+      "histogram_count": 13082,
+      "reported_minus_histogram": 131
+    },
+    {
+      "scope": "1.1-1",
+      "rarity": 6,
+      "bins": 80,
+      "reported_count": 2130,
+      "histogram_count": 2093,
+      "reported_minus_histogram": 37
+    },
+    {
+      "scope": "1.0-3",
+      "rarity": 5,
+      "bins": 10,
+      "reported_count": 19200,
+      "histogram_count": 19104,
+      "reported_minus_histogram": 96
+    },
+    {
+      "scope": "1.0-3",
+      "rarity": 6,
+      "bins": 80,
+      "reported_count": 2741,
+      "histogram_count": 2718,
+      "reported_minus_histogram": 23
+    },
+    {
+      "scope": "1.0-2",
+      "rarity": 5,
+      "bins": 10,
+      "reported_count": 29313,
+      "histogram_count": 29199,
+      "reported_minus_histogram": 114
+    },
+    {
+      "scope": "1.0-2",
+      "rarity": 6,
+      "bins": 80,
+      "reported_count": 4413,
+      "histogram_count": 4378,
+      "reported_minus_histogram": 35
+    },
+    {
+      "scope": "1.0-1",
+      "rarity": 5,
+      "bins": 10,
+      "reported_count": 47700,
+      "histogram_count": 47391,
+      "reported_minus_histogram": 309
+    },
+    {
+      "scope": "1.0-1",
+      "rarity": 6,
+      "bins": 80,
+      "reported_count": 7141,
+      "histogram_count": 7045,
+      "reported_minus_histogram": 96
+    }
+  ],
+  "raw_sha256_verified": true,
+  "notes": [
+    "Source discrepancies are retained, not repaired.",
+    "Estimated fields and featured[].count are not used to build observed distributions.",
+    "All-time and phase histograms overlap; do not add them together.",
+    "No per-pity pull exposure is provided; observed hazard is not computed.",
+    "fiftyFifty is null; item shares are not validated 50/50-win rates."
+  ]
+}

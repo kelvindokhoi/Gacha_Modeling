@@ -1,0 +1,304 @@
+{
+  "players": 5744,
+  "totalPulls": 1045936,
+  "rarities": {
+    "5": {
+      "count": 179389,
+      "rate": 17.15,
+      "avgPity": 4.7,
+      "pityDistribution": [
+        35245,
+        27847,
+        22230,
+        17791,
+        14417,
+        11451,
+        9083,
+        7294,
+        5687,
+        25448
+      ]
+    },
+    "6": {
+      "count": 54347,
+      "rate": 5.2,
+      "avgPity": 18.6,
+      "pityDistribution": [
+        2610,
+        2452,
+        2307,
+        2185,
+        2164,
+        2019,
+        1912,
+        1803,
+        1682,
+        1790,
+        1589,
+        1496,
+        1420,
+        1352,
+        1240,
+        1201,
+        1216,
+        1143,
+        1078,
+        934,
+        999,
+        892,
+        823,
+        860,
+        799,
+        792,
+        743,
+        687,
+        722,
+        710,
+        638,
+        618,
+        541,
+        528,
+        528,
+        466,
+        480,
+        431,
+        438,
+        4957
+      ]
+    }
+  },
+  "fiftyFifty": null,
+  "topItems": [
+    {
+      "name": "Wedge",
+      "category": "w",
+      "quality": 6,
+      "count": 4912,
+      "share": 9.04
+    },
+    {
+      "name": "Forgeborn Scathe",
+      "category": "w",
+      "quality": 6,
+      "count": 3833,
+      "share": 7.05
+    },
+    {
+      "name": "Chivalric Virtues",
+      "category": "w",
+      "quality": 6,
+      "count": 3588,
+      "share": 6.6
+    },
+    {
+      "name": "Valiant",
+      "category": "w",
+      "quality": 6,
+      "count": 3097,
+      "share": 5.7
+    },
+    {
+      "name": "Clannibal",
+      "category": "w",
+      "quality": 6,
+      "count": 3030,
+      "share": 5.58
+    },
+    {
+      "name": "JET",
+      "category": "w",
+      "quality": 6,
+      "count": 2977,
+      "share": 5.48
+    },
+    {
+      "name": "White Night Nova",
+      "category": "w",
+      "quality": 6,
+      "count": 2824,
+      "share": 5.2
+    },
+    {
+      "name": "Former Finery",
+      "category": "w",
+      "quality": 6,
+      "count": 2795,
+      "share": 5.14
+    },
+    {
+      "name": "Stanza of Memorials",
+      "category": "w",
+      "quality": 5,
+      "count": 8686,
+      "share": 4.84
+    },
+    {
+      "name": "Monaihe",
+      "category": "w",
+      "quality": 5,
+      "count": 8673,
+      "share": 4.83
+    },
+    {
+      "name": "Opus: The Living",
+      "category": "w",
+      "quality": 5,
+      "count": 8635,
+      "share": 4.81
+    },
+    {
+      "name": "Wild Wanderer",
+      "category": "w",
+      "quality": 5,
+      "count": 8631,
+      "share": 4.81
+    },
+    {
+      "name": "Aspirant",
+      "category": "w",
+      "quality": 5,
+      "count": 8611,
+      "share": 4.8
+    },
+    {
+      "name": "Twelve Questions",
+      "category": "w",
+      "quality": 5,
+      "count": 8605,
+      "share": 4.8
+    },
+    {
+      "name": "OBJ Edge of Lightness",
+      "category": "w",
+      "quality": 5,
+      "count": 8569,
+      "share": 4.78
+    },
+    {
+      "name": "OBJ Razorhorn",
+      "category": "w",
+      "quality": 5,
+      "count": 8556,
+      "share": 4.77
+    }
+  ],
+  "estimated": {
+    "players": 5744,
+    "totalPulls": 2115964,
+    "topItems": [
+      {
+        "name": "Wedge",
+        "category": "w",
+        "quality": 6,
+        "count": 8934,
+        "share": 8.04
+      },
+      {
+        "name": "JET",
+        "category": "w",
+        "quality": 6,
+        "count": 6807,
+        "share": 6.13
+      },
+      {
+        "name": "Valiant",
+        "category": "w",
+        "quality": 6,
+        "count": 6308,
+        "share": 5.68
+      },
+      {
+        "name": "Chivalric Virtues",
+        "category": "w",
+        "quality": 6,
+        "count": 6073,
+        "share": 5.47
+      },
+      {
+        "name": "Clannibal",
+        "category": "w",
+        "quality": 6,
+        "count": 5965,
+        "share": 5.37
+      },
+      {
+        "name": "Oblivion",
+        "category": "w",
+        "quality": 6,
+        "count": 5237,
+        "share": 4.71
+      },
+      {
+        "name": "Detonation Unit",
+        "category": "w",
+        "quality": 6,
+        "count": 5145,
+        "share": 4.63
+      },
+      {
+        "name": "Former Finery",
+        "category": "w",
+        "quality": 6,
+        "count": 5016,
+        "share": 4.52
+      },
+      {
+        "name": "Wild Wanderer",
+        "category": "w",
+        "quality": 5,
+        "count": 17688,
+        "share": 4.89
+      },
+      {
+        "name": "Monaihe",
+        "category": "w",
+        "quality": 5,
+        "count": 17607,
+        "share": 4.87
+      },
+      {
+        "name": "Opus: The Living",
+        "category": "w",
+        "quality": 5,
+        "count": 17539,
+        "share": 4.85
+      },
+      {
+        "name": "Twelve Questions",
+        "category": "w",
+        "quality": 5,
+        "count": 17465,
+        "share": 4.83
+      },
+      {
+        "name": "Stanza of Memorials",
+        "category": "w",
+        "quality": 5,
+        "count": 17414,
+        "share": 4.81
+      },
+      {
+        "name": "Sundering Steel",
+        "category": "w",
+        "quality": 5,
+        "count": 17318,
+        "share": 4.79
+      },
+      {
+        "name": "Finishing Call",
+        "category": "w",
+        "quality": 5,
+        "count": 17301,
+        "share": 4.78
+      },
+      {
+        "name": "Finchaser 3.0",
+        "category": "w",
+        "quality": 5,
+        "count": 17267,
+        "share": 4.77
+      }
+    ],
+    "coverage": 0.494
+  }
+}

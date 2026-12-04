@@ -1,0 +1,728 @@
+{
+  "scope": "Site-reported special/Chartered Headhunting all-time histogram; not a sum of phases",
+  "source_updated_at": "2026-12-03T09:57:55.003Z",
+  "reported_six_star_count": 31272,
+  "histogram_count": 30119,
+  "distribution": [
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 1,
+      "count": 426,
+      "histogram_total": 30119,
+      "probability": 0.01414389587967728,
+      "cdf": 0.01414389587967728
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 2,
+      "count": 384,
+      "histogram_total": 30119,
+      "probability": 0.012749427271821774,
+      "cdf": 0.026893323151499053
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 3,
+      "count": 373,
+      "histogram_total": 30119,
+      "probability": 0.012384209303097712,
+      "cdf": 0.03927753245459677
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 4,
+      "count": 393,
+      "histogram_total": 30119,
+      "probability": 0.013048241973505096,
+      "cdf": 0.052325774428101865
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 5,
+      "count": 321,
+      "histogram_total": 30119,
+      "probability": 0.010657724360038513,
+      "cdf": 0.06298349878814037
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 6,
+      "count": 394,
+      "histogram_total": 30119,
+      "probability": 0.013081443607025466,
+      "cdf": 0.07606494239516584
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 7,
+      "count": 364,
+      "histogram_total": 30119,
+      "probability": 0.01208539460141439,
+      "cdf": 0.08815033699658023
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 8,
+      "count": 355,
+      "histogram_total": 30119,
+      "probability": 0.011786579899731068,
+      "cdf": 0.0999369168963113
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 9,
+      "count": 390,
+      "histogram_total": 30119,
+      "probability": 0.012948637072943988,
+      "cdf": 0.11288555396925529
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 10,
+      "count": 359,
+      "histogram_total": 30119,
+      "probability": 0.011919386433812544,
+      "cdf": 0.12480494040306783
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 11,
+      "count": 345,
+      "histogram_total": 30119,
+      "probability": 0.011454563564527375,
+      "cdf": 0.1362595039675952
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 12,
+      "count": 355,
+      "histogram_total": 30119,
+      "probability": 0.011786579899731068,
+      "cdf": 0.14804608386732626
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 13,
+      "count": 309,
+      "histogram_total": 30119,
+      "probability": 0.010259304757794083,
+      "cdf": 0.15830538862512036
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 14,
+      "count": 351,
+      "histogram_total": 30119,
+      "probability": 0.01165377336564959,
+      "cdf": 0.16995916199076994
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 15,
+      "count": 294,
+      "histogram_total": 30119,
+      "probability": 0.009761280254988545,
+      "cdf": 0.1797204422457585
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 16,
+      "count": 324,
+      "histogram_total": 30119,
+      "probability": 0.010757329260599621,
+      "cdf": 0.1904777715063581
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 17,
+      "count": 322,
+      "histogram_total": 30119,
+      "probability": 0.010690925993558883,
+      "cdf": 0.201168697499917
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 18,
+      "count": 291,
+      "histogram_total": 30119,
+      "probability": 0.009661675354427439,
+      "cdf": 0.21083037285434444
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 19,
+      "count": 312,
+      "histogram_total": 30119,
+      "probability": 0.010358909658355191,
+      "cdf": 0.22118928251269962
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 20,
+      "count": 301,
+      "histogram_total": 30119,
+      "probability": 0.00999369168963113,
+      "cdf": 0.23118297420233075
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 21,
+      "count": 319,
+      "histogram_total": 30119,
+      "probability": 0.010591321092997775,
+      "cdf": 0.24177429529532854
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 22,
+      "count": 273,
+      "histogram_total": 30119,
+      "probability": 0.009064045951060792,
+      "cdf": 0.2508383412463893
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 23,
+      "count": 266,
+      "histogram_total": 30119,
+      "probability": 0.008831634516418208,
+      "cdf": 0.25966997576280754
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 24,
+      "count": 296,
+      "histogram_total": 30119,
+      "probability": 0.009827683522029285,
+      "cdf": 0.2694976592848368
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 25,
+      "count": 224,
+      "histogram_total": 30119,
+      "probability": 0.0074371659085627016,
+      "cdf": 0.2769348251933995
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 26,
+      "count": 268,
+      "histogram_total": 30119,
+      "probability": 0.008898037783458946,
+      "cdf": 0.28583286297685845
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 27,
+      "count": 239,
+      "histogram_total": 30119,
+      "probability": 0.00793519041136824,
+      "cdf": 0.2937680533882267
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 28,
+      "count": 259,
+      "histogram_total": 30119,
+      "probability": 0.008599223081775624,
+      "cdf": 0.30236727647000233
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 29,
+      "count": 241,
+      "histogram_total": 30119,
+      "probability": 0.008001593678408978,
+      "cdf": 0.3103688701484113
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 30,
+      "count": 264,
+      "histogram_total": 30119,
+      "probability": 0.00876523124937747,
+      "cdf": 0.31913410139778875
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 31,
+      "count": 250,
+      "histogram_total": 30119,
+      "probability": 0.0083004083800923,
+      "cdf": 0.3274345097778811
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 32,
+      "count": 218,
+      "histogram_total": 30119,
+      "probability": 0.0072379561074404864,
+      "cdf": 0.33467246588532157
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 33,
+      "count": 235,
+      "histogram_total": 30119,
+      "probability": 0.007802383877286763,
+      "cdf": 0.34247484976260834
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 34,
+      "count": 225,
+      "histogram_total": 30119,
+      "probability": 0.007470367542083071,
+      "cdf": 0.3499452173046914
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 35,
+      "count": 239,
+      "histogram_total": 30119,
+      "probability": 0.00793519041136824,
+      "cdf": 0.3578804077160596
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 36,
+      "count": 216,
+      "histogram_total": 30119,
+      "probability": 0.0071715528403997475,
+      "cdf": 0.3650519605564594
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 37,
+      "count": 209,
+      "histogram_total": 30119,
+      "probability": 0.006939141405757163,
+      "cdf": 0.3719911019622165
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 38,
+      "count": 242,
+      "histogram_total": 30119,
+      "probability": 0.008034795311929348,
+      "cdf": 0.3800258972741459
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 39,
+      "count": 200,
+      "histogram_total": 30119,
+      "probability": 0.00664032670407384,
+      "cdf": 0.3866662239782197
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 40,
+      "count": 225,
+      "histogram_total": 30119,
+      "probability": 0.007470367542083071,
+      "cdf": 0.3941365915203028
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 41,
+      "count": 215,
+      "histogram_total": 30119,
+      "probability": 0.0071383512068793785,
+      "cdf": 0.40127494272718217
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 42,
+      "count": 219,
+      "histogram_total": 30119,
+      "probability": 0.0072711577409608555,
+      "cdf": 0.40854610046814305
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 43,
+      "count": 226,
+      "histogram_total": 30119,
+      "probability": 0.00750356917560344,
+      "cdf": 0.41604966964374646
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 44,
+      "count": 242,
+      "histogram_total": 30119,
+      "probability": 0.008034795311929348,
+      "cdf": 0.4240844649556758
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 45,
+      "count": 226,
+      "histogram_total": 30119,
+      "probability": 0.00750356917560344,
+      "cdf": 0.4315880341312793
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 46,
+      "count": 239,
+      "histogram_total": 30119,
+      "probability": 0.00793519041136824,
+      "cdf": 0.4395232245426475
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 47,
+      "count": 258,
+      "histogram_total": 30119,
+      "probability": 0.008566021448255254,
+      "cdf": 0.4480892459909028
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 48,
+      "count": 276,
+      "histogram_total": 30119,
+      "probability": 0.0091636508516219,
+      "cdf": 0.4572528968425246
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 49,
+      "count": 280,
+      "histogram_total": 30119,
+      "probability": 0.009296457385703377,
+      "cdf": 0.466549354228228
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 50,
+      "count": 264,
+      "histogram_total": 30119,
+      "probability": 0.00876523124937747,
+      "cdf": 0.4753145854776055
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 51,
+      "count": 277,
+      "histogram_total": 30119,
+      "probability": 0.009196852485142269,
+      "cdf": 0.48451143796274776
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 52,
+      "count": 264,
+      "histogram_total": 30119,
+      "probability": 0.00876523124937747,
+      "cdf": 0.49327666921212526
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 53,
+      "count": 270,
+      "histogram_total": 30119,
+      "probability": 0.008964441050499684,
+      "cdf": 0.502241110262625
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 54,
+      "count": 261,
+      "histogram_total": 30119,
+      "probability": 0.008665626348816362,
+      "cdf": 0.5109067366114413
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 55,
+      "count": 248,
+      "histogram_total": 30119,
+      "probability": 0.008234005113051562,
+      "cdf": 0.5191407417244929
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 56,
+      "count": 195,
+      "histogram_total": 30119,
+      "probability": 0.006474318536471994,
+      "cdf": 0.5256150602609648
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 57,
+      "count": 208,
+      "histogram_total": 30119,
+      "probability": 0.006905939772236794,
+      "cdf": 0.5325210000332017
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 58,
+      "count": 199,
+      "histogram_total": 30119,
+      "probability": 0.006607125070553471,
+      "cdf": 0.5391281251037551
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 59,
+      "count": 206,
+      "histogram_total": 30119,
+      "probability": 0.006839536505196055,
+      "cdf": 0.5459676616089512
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 60,
+      "count": 197,
+      "histogram_total": 30119,
+      "probability": 0.006540721803512733,
+      "cdf": 0.5525083834124639
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 61,
+      "count": 203,
+      "histogram_total": 30119,
+      "probability": 0.006739931604634948,
+      "cdf": 0.5592483150170988
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 62,
+      "count": 195,
+      "histogram_total": 30119,
+      "probability": 0.006474318536471994,
+      "cdf": 0.5657226335535709
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 63,
+      "count": 194,
+      "histogram_total": 30119,
+      "probability": 0.006441116902951625,
+      "cdf": 0.5721637504565225
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 64,
+      "count": 177,
+      "histogram_total": 30119,
+      "probability": 0.005876689133105349,
+      "cdf": 0.5780404395896278
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 65,
+      "count": 181,
+      "histogram_total": 30119,
+      "probability": 0.006009495667186826,
+      "cdf": 0.5840499352568146
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 66,
+      "count": 689,
+      "histogram_total": 30119,
+      "probability": 0.02287592549553438,
+      "cdf": 0.606925860752349
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 67,
+      "count": 1197,
+      "histogram_total": 30119,
+      "probability": 0.039742355323881935,
+      "cdf": 0.6466682160762309
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 68,
+      "count": 1545,
+      "histogram_total": 30119,
+      "probability": 0.05129652378897042,
+      "cdf": 0.6979647398652014
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 69,
+      "count": 1719,
+      "histogram_total": 30119,
+      "probability": 0.057073608021514656,
+      "cdf": 0.755038347886716
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 70,
+      "count": 1639,
+      "histogram_total": 30119,
+      "probability": 0.054417477339885126,
+      "cdf": 0.8094558252266012
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 71,
+      "count": 1410,
+      "histogram_total": 30119,
+      "probability": 0.046814303263720575,
+      "cdf": 0.8562701284903217
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 72,
+      "count": 1191,
+      "histogram_total": 30119,
+      "probability": 0.03954314552275972,
+      "cdf": 0.8958132740130814
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 73,
+      "count": 857,
+      "histogram_total": 30119,
+      "probability": 0.028453799926956406,
+      "cdf": 0.9242670739400378
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 74,
+      "count": 575,
+      "histogram_total": 30119,
+      "probability": 0.019090939274212293,
+      "cdf": 0.9433580132142502
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 75,
+      "count": 385,
+      "histogram_total": 30119,
+      "probability": 0.012782628905342142,
+      "cdf": 0.9561406421195923
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 76,
+      "count": 276,
+      "histogram_total": 30119,
+      "probability": 0.0091636508516219,
+      "cdf": 0.9653042929712142
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 77,
+      "count": 245,
+      "histogram_total": 30119,
+      "probability": 0.008134400212490454,
+      "cdf": 0.9734386931837047
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 78,
+      "count": 260,
+      "histogram_total": 30119,
+      "probability": 0.008632424715295992,
+      "cdf": 0.9820711178990006
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 79,
+      "count": 278,
+      "histogram_total": 30119,
+      "probability": 0.009230054118662638,
+      "cdf": 0.9913011720176633
+    },
+    {
+      "scope": "all_time",
+      "rarity": 6,
+      "pity": 80,
+      "count": 262,
+      "histogram_total": 30119,
+      "probability": 0.00869882798233673,
+      "cdf": 1.0
+    }
+  ]
+}
