@@ -1,0 +1,351 @@
+model,pull_since_last_top_rarity,chance_this_pull_percent,chance_by_this_pull_percent
+HSR,1,0.6,0.6
+HSR,2,0.6,1.2
+HSR,3,0.6,1.79
+HSR,4,0.6,2.38
+HSR,5,0.6,2.96
+HSR,6,0.6,3.55
+HSR,7,0.6,4.13
+HSR,8,0.6,4.7
+HSR,9,0.6,5.27
+HSR,10,0.6,5.84
+HSR,11,0.6,6.41
+HSR,12,0.6,6.97
+HSR,13,0.6,7.53
+HSR,14,0.6,8.08
+HSR,15,0.6,8.63
+HSR,16,0.6,9.18
+HSR,17,0.6,9.72
+HSR,18,0.6,10.27
+HSR,19,0.6,10.8
+HSR,20,0.6,11.34
+HSR,21,0.6,11.87
+HSR,22,0.6,12.4
+HSR,23,0.6,12.93
+HSR,24,0.6,13.45
+HSR,25,0.6,13.97
+HSR,26,0.6,14.48
+HSR,27,0.6,15.0
+HSR,28,0.6,15.51
+HSR,29,0.6,16.01
+HSR,30,0.6,16.52
+HSR,31,0.6,17.02
+HSR,32,0.6,17.52
+HSR,33,0.6,18.01
+HSR,34,0.6,18.5
+HSR,35,0.6,18.99
+HSR,36,0.6,19.48
+HSR,37,0.6,19.96
+HSR,38,0.6,20.44
+HSR,39,0.6,20.92
+HSR,40,0.6,21.39
+HSR,41,0.6,21.87
+HSR,42,0.6,22.33
+HSR,43,0.6,22.8
+HSR,44,0.6,23.26
+HSR,45,0.6,23.72
+HSR,46,0.6,24.18
+HSR,47,0.6,24.64
+HSR,48,0.6,25.09
+HSR,49,0.6,25.54
+HSR,50,0.6,25.99
+HSR,51,0.6,26.43
+HSR,52,0.6,26.87
+HSR,53,0.6,27.31
+HSR,54,0.6,27.75
+HSR,55,0.6,28.18
+HSR,56,0.6,28.61
+HSR,57,0.6,29.04
+HSR,58,0.6,29.46
+HSR,59,0.6,29.89
+HSR,60,0.6,30.31
+HSR,61,0.6,30.73
+HSR,62,0.6,31.14
+HSR,63,0.6,31.55
+HSR,64,0.6,31.97
+HSR,65,0.6,32.37
+HSR,66,0.6,32.78
+HSR,67,0.6,33.18
+HSR,68,0.6,33.58
+HSR,69,0.6,33.98
+HSR,70,0.6,34.38
+HSR,71,0.6,34.77
+HSR,72,0.6,35.16
+HSR,73,0.6,35.55
+HSR,74,0.6,35.94
+HSR,75,0.6,36.32
+HSR,76,0.6,36.71
+HSR,77,0.6,37.09
+HSR,78,0.6,37.46
+HSR,79,0.6,37.84
+HSR,80,0.6,38.21
+HSR,81,0.6,38.58
+HSR,82,0.6,38.95
+HSR,83,0.6,39.32
+HSR,84,0.6,39.68
+HSR,85,0.6,40.04
+HSR,86,0.6,40.4
+HSR,87,0.6,40.76
+HSR,88,0.6,41.12
+HSR,89,0.6,41.47
+HSR,90,100.0,100.0
+HSR soft pity from 74,1,0.6,0.6
+HSR soft pity from 74,2,0.6,1.2
+HSR soft pity from 74,3,0.6,1.79
+HSR soft pity from 74,4,0.6,2.38
+HSR soft pity from 74,5,0.6,2.96
+HSR soft pity from 74,6,0.6,3.55
+HSR soft pity from 74,7,0.6,4.13
+HSR soft pity from 74,8,0.6,4.7
+HSR soft pity from 74,9,0.6,5.27
+HSR soft pity from 74,10,0.6,5.84
+HSR soft pity from 74,11,0.6,6.41
+HSR soft pity from 74,12,0.6,6.97
+HSR soft pity from 74,13,0.6,7.53
+HSR soft pity from 74,14,0.6,8.08
+HSR soft pity from 74,15,0.6,8.63
+HSR soft pity from 74,16,0.6,9.18
+HSR soft pity from 74,17,0.6,9.72
+HSR soft pity from 74,18,0.6,10.27
+HSR soft pity from 74,19,0.6,10.8
+HSR soft pity from 74,20,0.6,11.34
+HSR soft pity from 74,21,0.6,11.87
+HSR soft pity from 74,22,0.6,12.4
+HSR soft pity from 74,23,0.6,12.93
+HSR soft pity from 74,24,0.6,13.45
+HSR soft pity from 74,25,0.6,13.97
+HSR soft pity from 74,26,0.6,14.48
+HSR soft pity from 74,27,0.6,15.0
+HSR soft pity from 74,28,0.6,15.51
+HSR soft pity from 74,29,0.6,16.01
+HSR soft pity from 74,30,0.6,16.52
+HSR soft pity from 74,31,0.6,17.02
+HSR soft pity from 74,32,0.6,17.52
+HSR soft pity from 74,33,0.6,18.01
+HSR soft pity from 74,34,0.6,18.5
+HSR soft pity from 74,35,0.6,18.99
+HSR soft pity from 74,36,0.6,19.48
+HSR soft pity from 74,37,0.6,19.96
+HSR soft pity from 74,38,0.6,20.44
+HSR soft pity from 74,39,0.6,20.92
+HSR soft pity from 74,40,0.6,21.39
+HSR soft pity from 74,41,0.6,21.87
+HSR soft pity from 74,42,0.6,22.33
+HSR soft pity from 74,43,0.6,22.8
+HSR soft pity from 74,44,0.6,23.26
+HSR soft pity from 74,45,0.6,23.72
+HSR soft pity from 74,46,0.6,24.18
+HSR soft pity from 74,47,0.6,24.64
+HSR soft pity from 74,48,0.6,25.09
+HSR soft pity from 74,49,0.6,25.54
+HSR soft pity from 74,50,0.6,25.99
+HSR soft pity from 74,51,0.6,26.43
+HSR soft pity from 74,52,0.6,26.87
+HSR soft pity from 74,53,0.6,27.31
+HSR soft pity from 74,54,0.6,27.75
+HSR soft pity from 74,55,0.6,28.18
+HSR soft pity from 74,56,0.6,28.61
+HSR soft pity from 74,57,0.6,29.04
+HSR soft pity from 74,58,0.6,29.46
+HSR soft pity from 74,59,0.6,29.89
+HSR soft pity from 74,60,0.6,30.31
+HSR soft pity from 74,61,0.6,30.73
+HSR soft pity from 74,62,0.6,31.14
+HSR soft pity from 74,63,0.6,31.55
+HSR soft pity from 74,64,0.6,31.97
+HSR soft pity from 74,65,0.6,32.37
+HSR soft pity from 74,66,0.6,32.78
+HSR soft pity from 74,67,0.6,33.18
+HSR soft pity from 74,68,0.6,33.58
+HSR soft pity from 74,69,0.6,33.98
+HSR soft pity from 74,70,0.6,34.38
+HSR soft pity from 74,71,0.6,34.77
+HSR soft pity from 74,72,0.6,35.16
+HSR soft pity from 74,73,0.6,35.55
+HSR soft pity from 74,74,6.6,39.81
+HSR soft pity from 74,75,12.6,47.39
+HSR soft pity from 74,76,18.6,57.18
+HSR soft pity from 74,77,24.6,67.71
+HSR soft pity from 74,78,30.6,77.59
+HSR soft pity from 74,79,36.6,85.79
+HSR soft pity from 74,80,42.6,91.85
+HSR soft pity from 74,81,48.6,95.81
+HSR soft pity from 74,82,54.6,98.1
+HSR soft pity from 74,83,60.6,99.25
+HSR soft pity from 74,84,66.6,99.75
+HSR soft pity from 74,85,72.6,99.93
+HSR soft pity from 74,86,78.6,99.99
+HSR soft pity from 74,87,84.6,100.0
+HSR soft pity from 74,88,90.6,100.0
+HSR soft pity from 74,89,96.6,100.0
+HSR soft pity from 74,90,100.0,100.0
+HSR 56.25% featured,1,0.6,0.6
+HSR 56.25% featured,2,0.6,1.2
+HSR 56.25% featured,3,0.6,1.79
+HSR 56.25% featured,4,0.6,2.38
+HSR 56.25% featured,5,0.6,2.96
+HSR 56.25% featured,6,0.6,3.55
+HSR 56.25% featured,7,0.6,4.13
+HSR 56.25% featured,8,0.6,4.7
+HSR 56.25% featured,9,0.6,5.27
+HSR 56.25% featured,10,0.6,5.84
+HSR 56.25% featured,11,0.6,6.41
+HSR 56.25% featured,12,0.6,6.97
+HSR 56.25% featured,13,0.6,7.53
+HSR 56.25% featured,14,0.6,8.08
+HSR 56.25% featured,15,0.6,8.63
+HSR 56.25% featured,16,0.6,9.18
+HSR 56.25% featured,17,0.6,9.72
+HSR 56.25% featured,18,0.6,10.27
+HSR 56.25% featured,19,0.6,10.8
+HSR 56.25% featured,20,0.6,11.34
+HSR 56.25% featured,21,0.6,11.87
+HSR 56.25% featured,22,0.6,12.4
+HSR 56.25% featured,23,0.6,12.93
+HSR 56.25% featured,24,0.6,13.45
+HSR 56.25% featured,25,0.6,13.97
+HSR 56.25% featured,26,0.6,14.48
+HSR 56.25% featured,27,0.6,15.0
+HSR 56.25% featured,28,0.6,15.51
+HSR 56.25% featured,29,0.6,16.01
+HSR 56.25% featured,30,0.6,16.52
+HSR 56.25% featured,31,0.6,17.02
+HSR 56.25% featured,32,0.6,17.52
+HSR 56.25% featured,33,0.6,18.01
+HSR 56.25% featured,34,0.6,18.5
+HSR 56.25% featured,35,0.6,18.99
+HSR 56.25% featured,36,0.6,19.48
+HSR 56.25% featured,37,0.6,19.96
+HSR 56.25% featured,38,0.6,20.44
+HSR 56.25% featured,39,0.6,20.92
+HSR 56.25% featured,40,0.6,21.39
+HSR 56.25% featured,41,0.6,21.87
+HSR 56.25% featured,42,0.6,22.33
+HSR 56.25% featured,43,0.6,22.8
+HSR 56.25% featured,44,0.6,23.26
+HSR 56.25% featured,45,0.6,23.72
+HSR 56.25% featured,46,0.6,24.18
+HSR 56.25% featured,47,0.6,24.64
+HSR 56.25% featured,48,0.6,25.09
+HSR 56.25% featured,49,0.6,25.54
+HSR 56.25% featured,50,0.6,25.99
+HSR 56.25% featured,51,0.6,26.43
+HSR 56.25% featured,52,0.6,26.87
+HSR 56.25% featured,53,0.6,27.31
+HSR 56.25% featured,54,0.6,27.75
+HSR 56.25% featured,55,0.6,28.18
+HSR 56.25% featured,56,0.6,28.61
+HSR 56.25% featured,57,0.6,29.04
+HSR 56.25% featured,58,0.6,29.46
+HSR 56.25% featured,59,0.6,29.89
+HSR 56.25% featured,60,0.6,30.31
+HSR 56.25% featured,61,0.6,30.73
+HSR 56.25% featured,62,0.6,31.14
+HSR 56.25% featured,63,0.6,31.55
+HSR 56.25% featured,64,0.6,31.97
+HSR 56.25% featured,65,0.6,32.37
+HSR 56.25% featured,66,0.6,32.78
+HSR 56.25% featured,67,0.6,33.18
+HSR 56.25% featured,68,0.6,33.58
+HSR 56.25% featured,69,0.6,33.98
+HSR 56.25% featured,70,0.6,34.38
+HSR 56.25% featured,71,0.6,34.77
+HSR 56.25% featured,72,0.6,35.16
+HSR 56.25% featured,73,0.6,35.55
+HSR 56.25% featured,74,0.6,35.94
+HSR 56.25% featured,75,0.6,36.32
+HSR 56.25% featured,76,0.6,36.71
+HSR 56.25% featured,77,0.6,37.09
+HSR 56.25% featured,78,0.6,37.46
+HSR 56.25% featured,79,0.6,37.84
+HSR 56.25% featured,80,0.6,38.21
+HSR 56.25% featured,81,0.6,38.58
+HSR 56.25% featured,82,0.6,38.95
+HSR 56.25% featured,83,0.6,39.32
+HSR 56.25% featured,84,0.6,39.68
+HSR 56.25% featured,85,0.6,40.04
+HSR 56.25% featured,86,0.6,40.4
+HSR 56.25% featured,87,0.6,40.76
+HSR 56.25% featured,88,0.6,41.12
+HSR 56.25% featured,89,0.6,41.47
+HSR 56.25% featured,90,100.0,100.0
+Endfield,1,0.8,0.8
+Endfield,2,0.8,1.59
+Endfield,3,0.8,2.38
+Endfield,4,0.8,3.16
+Endfield,5,0.8,3.94
+Endfield,6,0.8,4.71
+Endfield,7,0.8,5.47
+Endfield,8,0.8,6.22
+Endfield,9,0.8,6.97
+Endfield,10,0.8,7.72
+Endfield,11,0.8,8.46
+Endfield,12,0.8,9.19
+Endfield,13,0.8,9.92
+Endfield,14,0.8,10.64
+Endfield,15,0.8,11.35
+Endfield,16,0.8,12.06
+Endfield,17,0.8,12.76
+Endfield,18,0.8,13.46
+Endfield,19,0.8,14.15
+Endfield,20,0.8,14.84
+Endfield,21,0.8,15.52
+Endfield,22,0.8,16.2
+Endfield,23,0.8,16.87
+Endfield,24,0.8,17.53
+Endfield,25,0.8,18.19
+Endfield,26,0.8,18.85
+Endfield,27,0.8,19.5
+Endfield,28,0.8,20.14
+Endfield,29,0.8,20.78
+Endfield,30,0.8,21.41
+Endfield,31,0.8,22.04
+Endfield,32,0.8,22.67
+Endfield,33,0.8,23.28
+Endfield,34,0.8,23.9
+Endfield,35,0.8,24.51
+Endfield,36,0.8,25.11
+Endfield,37,0.8,25.71
+Endfield,38,0.8,26.3
+Endfield,39,0.8,26.89
+Endfield,40,0.8,27.48
+Endfield,41,0.8,28.06
+Endfield,42,0.8,28.63
+Endfield,43,0.8,29.21
+Endfield,44,0.8,29.77
+Endfield,45,0.8,30.33
+Endfield,46,0.8,30.89
+Endfield,47,0.8,31.44
+Endfield,48,0.8,31.99
+Endfield,49,0.8,32.54
+Endfield,50,0.8,33.08
+Endfield,51,0.8,33.61
+Endfield,52,0.8,34.14
+Endfield,53,0.8,34.67
+Endfield,54,0.8,35.19
+Endfield,55,0.8,35.71
+Endfield,56,0.8,36.22
+Endfield,57,0.8,36.73
+Endfield,58,0.8,37.24
+Endfield,59,0.8,37.74
+Endfield,60,0.8,38.24
+Endfield,61,0.8,38.74
+Endfield,62,0.8,39.23
+Endfield,63,0.8,39.71
+Endfield,64,0.8,40.19
+Endfield,65,0.8,40.67
+Endfield,66,5.8,44.11
+Endfield,67,10.8,50.15
+Endfield,68,15.8,58.03
+Endfield,69,20.8,66.76
+Endfield,70,25.8,75.33
+Endfield,71,30.8,82.93
+Endfield,72,35.8,89.04
+Endfield,73,40.8,93.51
+Endfield,74,45.8,96.48
+Endfield,75,50.8,98.27
+Endfield,76,55.8,99.24
+Endfield,77,60.8,99.7
+Endfield,78,65.8,99.9
+Endfield,79,70.8,99.97
+Endfield,80,100.0,100.0

@@ -1,0 +1,26 @@
+check,model,expected,simulated,result,note
+Chance of a drop within 50 pulls at 2% with no pity,no-pity test case,0.6358,0.6367,PASS,formula 1 - (1 - p)^n
+Average pulls between top-rarity drops,HSR,69.7,69.08,PASS,exact value from the rate curve
+Longest gap between top-rarity drops,HSR,at most 90,90,PASS,hard pity
+Featured share of top-rarity drops without a guarantee,HSR,0.5,0.5046,PASS,"50/50, or 0.5 + 0.5/8 for the 56.25% hypothesis"
+Slowest first copy in regular pulls,HSR,at most 180,180,PASS,guarantee cap
+Average first-copy pulls: gacha_sim.py vs monte_carlo_simulation.py,HSR,103.52,104.71,PASS,two separately written engines should agree
+Average pulls between top-rarity drops,HSR soft pity from 74,62.3,62.36,PASS,exact value from the rate curve
+Longest gap between top-rarity drops,HSR soft pity from 74,at most 90,87,PASS,hard pity
+Featured share of top-rarity drops without a guarantee,HSR soft pity from 74,0.5,0.51,PASS,"50/50, or 0.5 + 0.5/8 for the 56.25% hypothesis"
+Slowest first copy in regular pulls,HSR soft pity from 74,at most 180,167,PASS,guarantee cap
+Average first-copy pulls: gacha_sim.py vs monte_carlo_simulation.py,HSR soft pity from 74,92.97,92.84,PASS,two separately written engines should agree
+Average pulls between top-rarity drops,HSR 56.25% featured,69.7,69.34,PASS,exact value from the rate curve
+Longest gap between top-rarity drops,HSR 56.25% featured,at most 90,90,PASS,hard pity
+Featured share of top-rarity drops without a guarantee,HSR 56.25% featured,0.5625,0.5623,PASS,"50/50, or 0.5 + 0.5/8 for the 56.25% hypothesis"
+Slowest first copy in regular pulls,HSR 56.25% featured,at most 180,180,PASS,guarantee cap
+Average first-copy pulls: gacha_sim.py vs monte_carlo_simulation.py,HSR 56.25% featured,100.09,100.22,PASS,two separately written engines should agree
+Average pulls between top-rarity drops,Endfield,53.9,53.69,PASS,exact value from the rate curve
+Longest gap between top-rarity drops,Endfield,at most 80,80,PASS,hard pity
+Featured share of top-rarity drops without a guarantee,Endfield,0.5,0.4926,PASS,"50/50, or 0.5 + 0.5/8 for the 56.25% hypothesis"
+Slowest first copy in regular pulls,Endfield,at most 120,120,PASS,guarantee cap
+Average first-copy pulls: gacha_sim.py vs monte_carlo_simulation.py,Endfield,87.97,88.21,PASS,two separately written engines should agree
+Urgent pulls after 240 regular pulls,Endfield,10,10,PASS,one urgent ten-pull at 30
+Next-banner tickets after 240 regular pulls,Endfield,10,10,PASS,ten tickets at 60
+Tokens after 240 regular pulls,Endfield,1,1,PASS,one token every 240
+Pulls over budget under accounting A,all,0,0,PASS,"A caps every pull, free or paid"
