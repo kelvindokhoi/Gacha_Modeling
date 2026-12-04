@@ -2,7 +2,7 @@
 import random
 
 #PARAMATERS
-NUM_TRIALS = 10,000
+NUM_TRIALS = 10_000
 SEED = 6767 + sum([ord(x) for x in "HUSS! HUSS! HUSS!"])
 random.seed(SEED)
 
