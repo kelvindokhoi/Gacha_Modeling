@@ -41,6 +41,8 @@ The script uses only Python's standard library. It reuses and hash-checks an exi
 
 ## Comparison limits and source discrepancies
 
+The model now exports two exploratory Endfield comparison variants in `results/07_urgent_pull_comparison.csv` and the matching plot: urgent pulls excluded (regular-pull waiting time) and urgent pulls included with immediate use (total-attempt waiting time). Their full distributions are in `07_urgent_pull_distributions.csv`. The tracker data is unchanged. Player timing may vary if bonus pulls are saved, but these aggregates cannot establish that behavior or the site's counting convention. See ADR-003 for the modeling difficulty and the precise definitions; neither variant is confirmed as the site's method.
+
 The six-star histogram has **1,153 fewer entries** than the reported six-star count. Phase recorded pulls sum to **1,574,826**, which is **3,214 more** than the all-time character total. Phase six-star histograms sum to **30,091**, which is **28 fewer** than the all-time histogram. All values are preserved; the cause is not established. Do not add the all-time histogram to the phase histograms or assume phases form an exact partition.
 
 The source provides no per-pity exposure denominator, so these files do not calculate an observed per-pull hazard. Compare the normalized histogram/CDF with the simulated waiting time to any six-star, not the first featured copy or budget success probability. Whether free/urgent pulls, unknown initial pity, and the 120-pull featured guarantee are included or excluded from each statistic has not been verified; those definitions need checking before drawing conclusions about the simulation's mechanics.

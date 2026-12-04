@@ -1,0 +1,541 @@
+model,urgent_pulls,waiting_time_unit,wait,count,probability
+Endfield,Excluded,regular pulls,1,725,0.00725
+Endfield,Excluded,regular pulls,2,778,0.00778
+Endfield,Excluded,regular pulls,3,763,0.00763
+Endfield,Excluded,regular pulls,4,756,0.00756
+Endfield,Excluded,regular pulls,5,781,0.00781
+Endfield,Excluded,regular pulls,6,789,0.00789
+Endfield,Excluded,regular pulls,7,751,0.00751
+Endfield,Excluded,regular pulls,8,734,0.00734
+Endfield,Excluded,regular pulls,9,751,0.00751
+Endfield,Excluded,regular pulls,10,742,0.00742
+Endfield,Excluded,regular pulls,11,714,0.00714
+Endfield,Excluded,regular pulls,12,706,0.00706
+Endfield,Excluded,regular pulls,13,719,0.00719
+Endfield,Excluded,regular pulls,14,762,0.00762
+Endfield,Excluded,regular pulls,15,667,0.00667
+Endfield,Excluded,regular pulls,16,716,0.00716
+Endfield,Excluded,regular pulls,17,688,0.00688
+Endfield,Excluded,regular pulls,18,775,0.00775
+Endfield,Excluded,regular pulls,19,723,0.00723
+Endfield,Excluded,regular pulls,20,646,0.00646
+Endfield,Excluded,regular pulls,21,668,0.00668
+Endfield,Excluded,regular pulls,22,700,0.007
+Endfield,Excluded,regular pulls,23,649,0.00649
+Endfield,Excluded,regular pulls,24,673,0.00673
+Endfield,Excluded,regular pulls,25,607,0.00607
+Endfield,Excluded,regular pulls,26,665,0.00665
+Endfield,Excluded,regular pulls,27,649,0.00649
+Endfield,Excluded,regular pulls,28,676,0.00676
+Endfield,Excluded,regular pulls,29,624,0.00624
+Endfield,Excluded,regular pulls,30,654,0.00654
+Endfield,Excluded,regular pulls,31,627,0.00627
+Endfield,Excluded,regular pulls,32,622,0.00622
+Endfield,Excluded,regular pulls,33,597,0.00597
+Endfield,Excluded,regular pulls,34,622,0.00622
+Endfield,Excluded,regular pulls,35,620,0.0062
+Endfield,Excluded,regular pulls,36,539,0.00539
+Endfield,Excluded,regular pulls,37,603,0.00603
+Endfield,Excluded,regular pulls,38,622,0.00622
+Endfield,Excluded,regular pulls,39,547,0.00547
+Endfield,Excluded,regular pulls,40,620,0.0062
+Endfield,Excluded,regular pulls,41,567,0.00567
+Endfield,Excluded,regular pulls,42,565,0.00565
+Endfield,Excluded,regular pulls,43,567,0.00567
+Endfield,Excluded,regular pulls,44,575,0.00575
+Endfield,Excluded,regular pulls,45,571,0.00571
+Endfield,Excluded,regular pulls,46,531,0.00531
+Endfield,Excluded,regular pulls,47,538,0.00538
+Endfield,Excluded,regular pulls,48,528,0.00528
+Endfield,Excluded,regular pulls,49,569,0.00569
+Endfield,Excluded,regular pulls,50,595,0.00595
+Endfield,Excluded,regular pulls,51,530,0.0053
+Endfield,Excluded,regular pulls,52,545,0.00545
+Endfield,Excluded,regular pulls,53,551,0.00551
+Endfield,Excluded,regular pulls,54,526,0.00526
+Endfield,Excluded,regular pulls,55,537,0.00537
+Endfield,Excluded,regular pulls,56,483,0.00483
+Endfield,Excluded,regular pulls,57,514,0.00514
+Endfield,Excluded,regular pulls,58,530,0.0053
+Endfield,Excluded,regular pulls,59,535,0.00535
+Endfield,Excluded,regular pulls,60,523,0.00523
+Endfield,Excluded,regular pulls,61,491,0.00491
+Endfield,Excluded,regular pulls,62,483,0.00483
+Endfield,Excluded,regular pulls,63,473,0.00473
+Endfield,Excluded,regular pulls,64,470,0.0047
+Endfield,Excluded,regular pulls,65,453,0.00453
+Endfield,Excluded,regular pulls,66,478,0.00478
+Endfield,Excluded,regular pulls,67,3462,0.03462
+Endfield,Excluded,regular pulls,68,5976,0.05976
+Endfield,Excluded,regular pulls,69,7945,0.07945
+Endfield,Excluded,regular pulls,70,8607,0.08607
+Endfield,Excluded,regular pulls,71,8500,0.085
+Endfield,Excluded,regular pulls,72,7592,0.07592
+Endfield,Excluded,regular pulls,73,6092,0.06092
+Endfield,Excluded,regular pulls,74,4466,0.04466
+Endfield,Excluded,regular pulls,75,2884,0.02884
+Endfield,Excluded,regular pulls,76,1716,0.01716
+Endfield,Excluded,regular pulls,77,955,0.00955
+Endfield,Excluded,regular pulls,78,495,0.00495
+Endfield,Excluded,regular pulls,79,207,0.00207
+Endfield,Excluded,regular pulls,80,105,0.00105
+Endfield,Included immediately,total attempts,1,725,0.00725
+Endfield,Included immediately,total attempts,2,778,0.00778
+Endfield,Included immediately,total attempts,3,763,0.00763
+Endfield,Included immediately,total attempts,4,756,0.00756
+Endfield,Included immediately,total attempts,5,781,0.00781
+Endfield,Included immediately,total attempts,6,789,0.00789
+Endfield,Included immediately,total attempts,7,751,0.00751
+Endfield,Included immediately,total attempts,8,734,0.00734
+Endfield,Included immediately,total attempts,9,751,0.00751
+Endfield,Included immediately,total attempts,10,742,0.00742
+Endfield,Included immediately,total attempts,11,714,0.00714
+Endfield,Included immediately,total attempts,12,706,0.00706
+Endfield,Included immediately,total attempts,13,719,0.00719
+Endfield,Included immediately,total attempts,14,762,0.00762
+Endfield,Included immediately,total attempts,15,667,0.00667
+Endfield,Included immediately,total attempts,16,716,0.00716
+Endfield,Included immediately,total attempts,17,688,0.00688
+Endfield,Included immediately,total attempts,18,775,0.00775
+Endfield,Included immediately,total attempts,19,723,0.00723
+Endfield,Included immediately,total attempts,20,646,0.00646
+Endfield,Included immediately,total attempts,21,668,0.00668
+Endfield,Included immediately,total attempts,22,700,0.007
+Endfield,Included immediately,total attempts,23,649,0.00649
+Endfield,Included immediately,total attempts,24,673,0.00673
+Endfield,Included immediately,total attempts,25,607,0.00607
+Endfield,Included immediately,total attempts,26,665,0.00665
+Endfield,Included immediately,total attempts,27,649,0.00649
+Endfield,Included immediately,total attempts,28,676,0.00676
+Endfield,Included immediately,total attempts,29,624,0.00624
+Endfield,Included immediately,total attempts,30,654,0.00654
+Endfield,Included immediately,total attempts,31,608,0.00608
+Endfield,Included immediately,total attempts,32,641,0.00641
+Endfield,Included immediately,total attempts,33,654,0.00654
+Endfield,Included immediately,total attempts,34,596,0.00596
+Endfield,Included immediately,total attempts,35,611,0.00611
+Endfield,Included immediately,total attempts,36,618,0.00618
+Endfield,Included immediately,total attempts,37,612,0.00612
+Endfield,Included immediately,total attempts,38,552,0.00552
+Endfield,Included immediately,total attempts,39,563,0.00563
+Endfield,Included immediately,total attempts,40,593,0.00593
+Endfield,Included immediately,total attempts,41,586,0.00586
+Endfield,Included immediately,total attempts,42,577,0.00577
+Endfield,Included immediately,total attempts,43,543,0.00543
+Endfield,Included immediately,total attempts,44,571,0.00571
+Endfield,Included immediately,total attempts,45,582,0.00582
+Endfield,Included immediately,total attempts,46,497,0.00497
+Endfield,Included immediately,total attempts,47,564,0.00564
+Endfield,Included immediately,total attempts,48,565,0.00565
+Endfield,Included immediately,total attempts,49,509,0.00509
+Endfield,Included immediately,total attempts,50,565,0.00565
+Endfield,Included immediately,total attempts,51,526,0.00526
+Endfield,Included immediately,total attempts,52,518,0.00518
+Endfield,Included immediately,total attempts,53,509,0.00509
+Endfield,Included immediately,total attempts,54,541,0.00541
+Endfield,Included immediately,total attempts,55,521,0.00521
+Endfield,Included immediately,total attempts,56,490,0.0049
+Endfield,Included immediately,total attempts,57,503,0.00503
+Endfield,Included immediately,total attempts,58,489,0.00489
+Endfield,Included immediately,total attempts,59,526,0.00526
+Endfield,Included immediately,total attempts,60,547,0.00547
+Endfield,Included immediately,total attempts,61,474,0.00474
+Endfield,Included immediately,total attempts,62,509,0.00509
+Endfield,Included immediately,total attempts,63,509,0.00509
+Endfield,Included immediately,total attempts,64,477,0.00477
+Endfield,Included immediately,total attempts,65,504,0.00504
+Endfield,Included immediately,total attempts,66,446,0.00446
+Endfield,Included immediately,total attempts,67,469,0.00469
+Endfield,Included immediately,total attempts,68,489,0.00489
+Endfield,Included immediately,total attempts,69,499,0.00499
+Endfield,Included immediately,total attempts,70,491,0.00491
+Endfield,Included immediately,total attempts,71,434,0.00434
+Endfield,Included immediately,total attempts,72,453,0.00453
+Endfield,Included immediately,total attempts,73,431,0.00431
+Endfield,Included immediately,total attempts,74,427,0.00427
+Endfield,Included immediately,total attempts,75,448,0.00448
+Endfield,Included immediately,total attempts,76,444,0.00444
+Endfield,Included immediately,total attempts,77,420,0.0042
+Endfield,Included immediately,total attempts,78,440,0.0044
+Endfield,Included immediately,total attempts,79,457,0.00457
+Endfield,Included immediately,total attempts,80,418,0.00418
+Endfield,Included immediately,total attempts,81,418,0.00418
+Endfield,Included immediately,total attempts,82,411,0.00411
+Endfield,Included immediately,total attempts,83,409,0.00409
+Endfield,Included immediately,total attempts,84,401,0.00401
+Endfield,Included immediately,total attempts,85,399,0.00399
+Endfield,Included immediately,total attempts,86,412,0.00412
+Endfield,Included immediately,total attempts,87,2949,0.02949
+Endfield,Included immediately,total attempts,88,5102,0.05102
+Endfield,Included immediately,total attempts,89,6741,0.06741
+Endfield,Included immediately,total attempts,90,7349,0.07349
+Endfield,Included immediately,total attempts,91,7279,0.07279
+Endfield,Included immediately,total attempts,92,6457,0.06457
+Endfield,Included immediately,total attempts,93,5196,0.05196
+Endfield,Included immediately,total attempts,94,3808,0.03808
+Endfield,Included immediately,total attempts,95,2440,0.0244
+Endfield,Included immediately,total attempts,96,1473,0.01473
+Endfield,Included immediately,total attempts,97,799,0.00799
+Endfield,Included immediately,total attempts,98,419,0.00419
+Endfield,Included immediately,total attempts,99,185,0.00185
+Endfield,Included immediately,total attempts,100,86,0.00086
+Endfield first boost 66,Excluded,regular pulls,1,793,0.00793
+Endfield first boost 66,Excluded,regular pulls,2,795,0.00795
+Endfield first boost 66,Excluded,regular pulls,3,759,0.00759
+Endfield first boost 66,Excluded,regular pulls,4,804,0.00804
+Endfield first boost 66,Excluded,regular pulls,5,748,0.00748
+Endfield first boost 66,Excluded,regular pulls,6,794,0.00794
+Endfield first boost 66,Excluded,regular pulls,7,781,0.00781
+Endfield first boost 66,Excluded,regular pulls,8,727,0.00727
+Endfield first boost 66,Excluded,regular pulls,9,747,0.00747
+Endfield first boost 66,Excluded,regular pulls,10,777,0.00777
+Endfield first boost 66,Excluded,regular pulls,11,743,0.00743
+Endfield first boost 66,Excluded,regular pulls,12,745,0.00745
+Endfield first boost 66,Excluded,regular pulls,13,715,0.00715
+Endfield first boost 66,Excluded,regular pulls,14,728,0.00728
+Endfield first boost 66,Excluded,regular pulls,15,717,0.00717
+Endfield first boost 66,Excluded,regular pulls,16,707,0.00707
+Endfield first boost 66,Excluded,regular pulls,17,670,0.0067
+Endfield first boost 66,Excluded,regular pulls,18,681,0.00681
+Endfield first boost 66,Excluded,regular pulls,19,694,0.00694
+Endfield first boost 66,Excluded,regular pulls,20,721,0.00721
+Endfield first boost 66,Excluded,regular pulls,21,668,0.00668
+Endfield first boost 66,Excluded,regular pulls,22,662,0.00662
+Endfield first boost 66,Excluded,regular pulls,23,656,0.00656
+Endfield first boost 66,Excluded,regular pulls,24,657,0.00657
+Endfield first boost 66,Excluded,regular pulls,25,632,0.00632
+Endfield first boost 66,Excluded,regular pulls,26,638,0.00638
+Endfield first boost 66,Excluded,regular pulls,27,694,0.00694
+Endfield first boost 66,Excluded,regular pulls,28,610,0.0061
+Endfield first boost 66,Excluded,regular pulls,29,574,0.00574
+Endfield first boost 66,Excluded,regular pulls,30,637,0.00637
+Endfield first boost 66,Excluded,regular pulls,31,604,0.00604
+Endfield first boost 66,Excluded,regular pulls,32,588,0.00588
+Endfield first boost 66,Excluded,regular pulls,33,638,0.00638
+Endfield first boost 66,Excluded,regular pulls,34,610,0.0061
+Endfield first boost 66,Excluded,regular pulls,35,581,0.00581
+Endfield first boost 66,Excluded,regular pulls,36,600,0.006
+Endfield first boost 66,Excluded,regular pulls,37,611,0.00611
+Endfield first boost 66,Excluded,regular pulls,38,583,0.00583
+Endfield first boost 66,Excluded,regular pulls,39,621,0.00621
+Endfield first boost 66,Excluded,regular pulls,40,557,0.00557
+Endfield first boost 66,Excluded,regular pulls,41,638,0.00638
+Endfield first boost 66,Excluded,regular pulls,42,564,0.00564
+Endfield first boost 66,Excluded,regular pulls,43,530,0.0053
+Endfield first boost 66,Excluded,regular pulls,44,590,0.0059
+Endfield first boost 66,Excluded,regular pulls,45,574,0.00574
+Endfield first boost 66,Excluded,regular pulls,46,544,0.00544
+Endfield first boost 66,Excluded,regular pulls,47,545,0.00545
+Endfield first boost 66,Excluded,regular pulls,48,545,0.00545
+Endfield first boost 66,Excluded,regular pulls,49,561,0.00561
+Endfield first boost 66,Excluded,regular pulls,50,532,0.00532
+Endfield first boost 66,Excluded,regular pulls,51,519,0.00519
+Endfield first boost 66,Excluded,regular pulls,52,522,0.00522
+Endfield first boost 66,Excluded,regular pulls,53,528,0.00528
+Endfield first boost 66,Excluded,regular pulls,54,530,0.0053
+Endfield first boost 66,Excluded,regular pulls,55,519,0.00519
+Endfield first boost 66,Excluded,regular pulls,56,498,0.00498
+Endfield first boost 66,Excluded,regular pulls,57,540,0.0054
+Endfield first boost 66,Excluded,regular pulls,58,504,0.00504
+Endfield first boost 66,Excluded,regular pulls,59,477,0.00477
+Endfield first boost 66,Excluded,regular pulls,60,502,0.00502
+Endfield first boost 66,Excluded,regular pulls,61,484,0.00484
+Endfield first boost 66,Excluded,regular pulls,62,498,0.00498
+Endfield first boost 66,Excluded,regular pulls,63,483,0.00483
+Endfield first boost 66,Excluded,regular pulls,64,492,0.00492
+Endfield first boost 66,Excluded,regular pulls,65,462,0.00462
+Endfield first boost 66,Excluded,regular pulls,66,3419,0.03419
+Endfield first boost 66,Excluded,regular pulls,67,5966,0.05966
+Endfield first boost 66,Excluded,regular pulls,68,7908,0.07908
+Endfield first boost 66,Excluded,regular pulls,69,8693,0.08693
+Endfield first boost 66,Excluded,regular pulls,70,8658,0.08658
+Endfield first boost 66,Excluded,regular pulls,71,7706,0.07706
+Endfield first boost 66,Excluded,regular pulls,72,6083,0.06083
+Endfield first boost 66,Excluded,regular pulls,73,4511,0.04511
+Endfield first boost 66,Excluded,regular pulls,74,3017,0.03017
+Endfield first boost 66,Excluded,regular pulls,75,1846,0.01846
+Endfield first boost 66,Excluded,regular pulls,76,975,0.00975
+Endfield first boost 66,Excluded,regular pulls,77,470,0.0047
+Endfield first boost 66,Excluded,regular pulls,78,191,0.00191
+Endfield first boost 66,Excluded,regular pulls,79,70,0.0007
+Endfield first boost 66,Excluded,regular pulls,80,39,0.00039
+Endfield first boost 66,Included immediately,total attempts,1,793,0.00793
+Endfield first boost 66,Included immediately,total attempts,2,795,0.00795
+Endfield first boost 66,Included immediately,total attempts,3,759,0.00759
+Endfield first boost 66,Included immediately,total attempts,4,804,0.00804
+Endfield first boost 66,Included immediately,total attempts,5,748,0.00748
+Endfield first boost 66,Included immediately,total attempts,6,794,0.00794
+Endfield first boost 66,Included immediately,total attempts,7,781,0.00781
+Endfield first boost 66,Included immediately,total attempts,8,727,0.00727
+Endfield first boost 66,Included immediately,total attempts,9,747,0.00747
+Endfield first boost 66,Included immediately,total attempts,10,777,0.00777
+Endfield first boost 66,Included immediately,total attempts,11,743,0.00743
+Endfield first boost 66,Included immediately,total attempts,12,745,0.00745
+Endfield first boost 66,Included immediately,total attempts,13,715,0.00715
+Endfield first boost 66,Included immediately,total attempts,14,728,0.00728
+Endfield first boost 66,Included immediately,total attempts,15,717,0.00717
+Endfield first boost 66,Included immediately,total attempts,16,707,0.00707
+Endfield first boost 66,Included immediately,total attempts,17,670,0.0067
+Endfield first boost 66,Included immediately,total attempts,18,681,0.00681
+Endfield first boost 66,Included immediately,total attempts,19,694,0.00694
+Endfield first boost 66,Included immediately,total attempts,20,721,0.00721
+Endfield first boost 66,Included immediately,total attempts,21,668,0.00668
+Endfield first boost 66,Included immediately,total attempts,22,662,0.00662
+Endfield first boost 66,Included immediately,total attempts,23,656,0.00656
+Endfield first boost 66,Included immediately,total attempts,24,657,0.00657
+Endfield first boost 66,Included immediately,total attempts,25,632,0.00632
+Endfield first boost 66,Included immediately,total attempts,26,638,0.00638
+Endfield first boost 66,Included immediately,total attempts,27,694,0.00694
+Endfield first boost 66,Included immediately,total attempts,28,610,0.0061
+Endfield first boost 66,Included immediately,total attempts,29,574,0.00574
+Endfield first boost 66,Included immediately,total attempts,30,637,0.00637
+Endfield first boost 66,Included immediately,total attempts,31,613,0.00613
+Endfield first boost 66,Included immediately,total attempts,32,640,0.0064
+Endfield first boost 66,Included immediately,total attempts,33,603,0.00603
+Endfield first boost 66,Included immediately,total attempts,34,612,0.00612
+Endfield first boost 66,Included immediately,total attempts,35,613,0.00613
+Endfield first boost 66,Included immediately,total attempts,36,621,0.00621
+Endfield first boost 66,Included immediately,total attempts,37,600,0.006
+Endfield first boost 66,Included immediately,total attempts,38,623,0.00623
+Endfield first boost 66,Included immediately,total attempts,39,609,0.00609
+Endfield first boost 66,Included immediately,total attempts,40,596,0.00596
+Endfield first boost 66,Included immediately,total attempts,41,557,0.00557
+Endfield first boost 66,Included immediately,total attempts,42,546,0.00546
+Endfield first boost 66,Included immediately,total attempts,43,591,0.00591
+Endfield first boost 66,Included immediately,total attempts,44,567,0.00567
+Endfield first boost 66,Included immediately,total attempts,45,546,0.00546
+Endfield first boost 66,Included immediately,total attempts,46,553,0.00553
+Endfield first boost 66,Included immediately,total attempts,47,568,0.00568
+Endfield first boost 66,Included immediately,total attempts,48,542,0.00542
+Endfield first boost 66,Included immediately,total attempts,49,575,0.00575
+Endfield first boost 66,Included immediately,total attempts,50,512,0.00512
+Endfield first boost 66,Included immediately,total attempts,51,587,0.00587
+Endfield first boost 66,Included immediately,total attempts,52,527,0.00527
+Endfield first boost 66,Included immediately,total attempts,53,493,0.00493
+Endfield first boost 66,Included immediately,total attempts,54,534,0.00534
+Endfield first boost 66,Included immediately,total attempts,55,534,0.00534
+Endfield first boost 66,Included immediately,total attempts,56,500,0.005
+Endfield first boost 66,Included immediately,total attempts,57,492,0.00492
+Endfield first boost 66,Included immediately,total attempts,58,506,0.00506
+Endfield first boost 66,Included immediately,total attempts,59,513,0.00513
+Endfield first boost 66,Included immediately,total attempts,60,500,0.005
+Endfield first boost 66,Included immediately,total attempts,61,479,0.00479
+Endfield first boost 66,Included immediately,total attempts,62,475,0.00475
+Endfield first boost 66,Included immediately,total attempts,63,483,0.00483
+Endfield first boost 66,Included immediately,total attempts,64,479,0.00479
+Endfield first boost 66,Included immediately,total attempts,65,474,0.00474
+Endfield first boost 66,Included immediately,total attempts,66,466,0.00466
+Endfield first boost 66,Included immediately,total attempts,67,499,0.00499
+Endfield first boost 66,Included immediately,total attempts,68,479,0.00479
+Endfield first boost 66,Included immediately,total attempts,69,440,0.0044
+Endfield first boost 66,Included immediately,total attempts,70,451,0.00451
+Endfield first boost 66,Included immediately,total attempts,71,402,0.00402
+Endfield first boost 66,Included immediately,total attempts,72,446,0.00446
+Endfield first boost 66,Included immediately,total attempts,73,458,0.00458
+Endfield first boost 66,Included immediately,total attempts,74,453,0.00453
+Endfield first boost 66,Included immediately,total attempts,75,436,0.00436
+Endfield first boost 66,Included immediately,total attempts,76,445,0.00445
+Endfield first boost 66,Included immediately,total attempts,77,459,0.00459
+Endfield first boost 66,Included immediately,total attempts,78,427,0.00427
+Endfield first boost 66,Included immediately,total attempts,79,451,0.00451
+Endfield first boost 66,Included immediately,total attempts,80,413,0.00413
+Endfield first boost 66,Included immediately,total attempts,81,420,0.0042
+Endfield first boost 66,Included immediately,total attempts,82,424,0.00424
+Endfield first boost 66,Included immediately,total attempts,83,408,0.00408
+Endfield first boost 66,Included immediately,total attempts,84,421,0.00421
+Endfield first boost 66,Included immediately,total attempts,85,393,0.00393
+Endfield first boost 66,Included immediately,total attempts,86,2928,0.02928
+Endfield first boost 66,Included immediately,total attempts,87,5051,0.05051
+Endfield first boost 66,Included immediately,total attempts,88,6665,0.06665
+Endfield first boost 66,Included immediately,total attempts,89,7435,0.07435
+Endfield first boost 66,Included immediately,total attempts,90,7359,0.07359
+Endfield first boost 66,Included immediately,total attempts,91,6557,0.06557
+Endfield first boost 66,Included immediately,total attempts,92,5195,0.05195
+Endfield first boost 66,Included immediately,total attempts,93,3824,0.03824
+Endfield first boost 66,Included immediately,total attempts,94,2596,0.02596
+Endfield first boost 66,Included immediately,total attempts,95,1560,0.0156
+Endfield first boost 66,Included immediately,total attempts,96,848,0.00848
+Endfield first boost 66,Included immediately,total attempts,97,400,0.004
+Endfield first boost 66,Included immediately,total attempts,98,160,0.0016
+Endfield first boost 66,Included immediately,total attempts,99,61,0.00061
+Endfield first boost 66,Included immediately,total attempts,100,33,0.00033
+Endfield 55.6% featured,Excluded,regular pulls,1,792,0.00792
+Endfield 55.6% featured,Excluded,regular pulls,2,787,0.00787
+Endfield 55.6% featured,Excluded,regular pulls,3,772,0.00772
+Endfield 55.6% featured,Excluded,regular pulls,4,788,0.00788
+Endfield 55.6% featured,Excluded,regular pulls,5,765,0.00765
+Endfield 55.6% featured,Excluded,regular pulls,6,761,0.00761
+Endfield 55.6% featured,Excluded,regular pulls,7,758,0.00758
+Endfield 55.6% featured,Excluded,regular pulls,8,774,0.00774
+Endfield 55.6% featured,Excluded,regular pulls,9,780,0.0078
+Endfield 55.6% featured,Excluded,regular pulls,10,766,0.00766
+Endfield 55.6% featured,Excluded,regular pulls,11,767,0.00767
+Endfield 55.6% featured,Excluded,regular pulls,12,742,0.00742
+Endfield 55.6% featured,Excluded,regular pulls,13,708,0.00708
+Endfield 55.6% featured,Excluded,regular pulls,14,705,0.00705
+Endfield 55.6% featured,Excluded,regular pulls,15,780,0.0078
+Endfield 55.6% featured,Excluded,regular pulls,16,733,0.00733
+Endfield 55.6% featured,Excluded,regular pulls,17,701,0.00701
+Endfield 55.6% featured,Excluded,regular pulls,18,687,0.00687
+Endfield 55.6% featured,Excluded,regular pulls,19,695,0.00695
+Endfield 55.6% featured,Excluded,regular pulls,20,735,0.00735
+Endfield 55.6% featured,Excluded,regular pulls,21,654,0.00654
+Endfield 55.6% featured,Excluded,regular pulls,22,659,0.00659
+Endfield 55.6% featured,Excluded,regular pulls,23,664,0.00664
+Endfield 55.6% featured,Excluded,regular pulls,24,616,0.00616
+Endfield 55.6% featured,Excluded,regular pulls,25,635,0.00635
+Endfield 55.6% featured,Excluded,regular pulls,26,641,0.00641
+Endfield 55.6% featured,Excluded,regular pulls,27,614,0.00614
+Endfield 55.6% featured,Excluded,regular pulls,28,663,0.00663
+Endfield 55.6% featured,Excluded,regular pulls,29,613,0.00613
+Endfield 55.6% featured,Excluded,regular pulls,30,629,0.00629
+Endfield 55.6% featured,Excluded,regular pulls,31,644,0.00644
+Endfield 55.6% featured,Excluded,regular pulls,32,657,0.00657
+Endfield 55.6% featured,Excluded,regular pulls,33,633,0.00633
+Endfield 55.6% featured,Excluded,regular pulls,34,612,0.00612
+Endfield 55.6% featured,Excluded,regular pulls,35,596,0.00596
+Endfield 55.6% featured,Excluded,regular pulls,36,610,0.0061
+Endfield 55.6% featured,Excluded,regular pulls,37,562,0.00562
+Endfield 55.6% featured,Excluded,regular pulls,38,610,0.0061
+Endfield 55.6% featured,Excluded,regular pulls,39,571,0.00571
+Endfield 55.6% featured,Excluded,regular pulls,40,594,0.00594
+Endfield 55.6% featured,Excluded,regular pulls,41,568,0.00568
+Endfield 55.6% featured,Excluded,regular pulls,42,556,0.00556
+Endfield 55.6% featured,Excluded,regular pulls,43,576,0.00576
+Endfield 55.6% featured,Excluded,regular pulls,44,601,0.00601
+Endfield 55.6% featured,Excluded,regular pulls,45,560,0.0056
+Endfield 55.6% featured,Excluded,regular pulls,46,565,0.00565
+Endfield 55.6% featured,Excluded,regular pulls,47,524,0.00524
+Endfield 55.6% featured,Excluded,regular pulls,48,566,0.00566
+Endfield 55.6% featured,Excluded,regular pulls,49,544,0.00544
+Endfield 55.6% featured,Excluded,regular pulls,50,549,0.00549
+Endfield 55.6% featured,Excluded,regular pulls,51,535,0.00535
+Endfield 55.6% featured,Excluded,regular pulls,52,570,0.0057
+Endfield 55.6% featured,Excluded,regular pulls,53,517,0.00517
+Endfield 55.6% featured,Excluded,regular pulls,54,491,0.00491
+Endfield 55.6% featured,Excluded,regular pulls,55,556,0.00556
+Endfield 55.6% featured,Excluded,regular pulls,56,534,0.00534
+Endfield 55.6% featured,Excluded,regular pulls,57,524,0.00524
+Endfield 55.6% featured,Excluded,regular pulls,58,496,0.00496
+Endfield 55.6% featured,Excluded,regular pulls,59,477,0.00477
+Endfield 55.6% featured,Excluded,regular pulls,60,453,0.00453
+Endfield 55.6% featured,Excluded,regular pulls,61,473,0.00473
+Endfield 55.6% featured,Excluded,regular pulls,62,501,0.00501
+Endfield 55.6% featured,Excluded,regular pulls,63,515,0.00515
+Endfield 55.6% featured,Excluded,regular pulls,64,467,0.00467
+Endfield 55.6% featured,Excluded,regular pulls,65,463,0.00463
+Endfield 55.6% featured,Excluded,regular pulls,66,480,0.0048
+Endfield 55.6% featured,Excluded,regular pulls,67,3493,0.03493
+Endfield 55.6% featured,Excluded,regular pulls,68,6032,0.06032
+Endfield 55.6% featured,Excluded,regular pulls,69,7853,0.07853
+Endfield 55.6% featured,Excluded,regular pulls,70,8676,0.08676
+Endfield 55.6% featured,Excluded,regular pulls,71,8577,0.08577
+Endfield 55.6% featured,Excluded,regular pulls,72,7449,0.07449
+Endfield 55.6% featured,Excluded,regular pulls,73,5970,0.0597
+Endfield 55.6% featured,Excluded,regular pulls,74,4455,0.04455
+Endfield 55.6% featured,Excluded,regular pulls,75,2884,0.02884
+Endfield 55.6% featured,Excluded,regular pulls,76,1740,0.0174
+Endfield 55.6% featured,Excluded,regular pulls,77,968,0.00968
+Endfield 55.6% featured,Excluded,regular pulls,78,453,0.00453
+Endfield 55.6% featured,Excluded,regular pulls,79,219,0.00219
+Endfield 55.6% featured,Excluded,regular pulls,80,97,0.00097
+Endfield 55.6% featured,Included immediately,total attempts,1,792,0.00792
+Endfield 55.6% featured,Included immediately,total attempts,2,787,0.00787
+Endfield 55.6% featured,Included immediately,total attempts,3,772,0.00772
+Endfield 55.6% featured,Included immediately,total attempts,4,788,0.00788
+Endfield 55.6% featured,Included immediately,total attempts,5,765,0.00765
+Endfield 55.6% featured,Included immediately,total attempts,6,761,0.00761
+Endfield 55.6% featured,Included immediately,total attempts,7,758,0.00758
+Endfield 55.6% featured,Included immediately,total attempts,8,774,0.00774
+Endfield 55.6% featured,Included immediately,total attempts,9,780,0.0078
+Endfield 55.6% featured,Included immediately,total attempts,10,766,0.00766
+Endfield 55.6% featured,Included immediately,total attempts,11,767,0.00767
+Endfield 55.6% featured,Included immediately,total attempts,12,742,0.00742
+Endfield 55.6% featured,Included immediately,total attempts,13,708,0.00708
+Endfield 55.6% featured,Included immediately,total attempts,14,705,0.00705
+Endfield 55.6% featured,Included immediately,total attempts,15,780,0.0078
+Endfield 55.6% featured,Included immediately,total attempts,16,733,0.00733
+Endfield 55.6% featured,Included immediately,total attempts,17,701,0.00701
+Endfield 55.6% featured,Included immediately,total attempts,18,687,0.00687
+Endfield 55.6% featured,Included immediately,total attempts,19,695,0.00695
+Endfield 55.6% featured,Included immediately,total attempts,20,735,0.00735
+Endfield 55.6% featured,Included immediately,total attempts,21,654,0.00654
+Endfield 55.6% featured,Included immediately,total attempts,22,659,0.00659
+Endfield 55.6% featured,Included immediately,total attempts,23,664,0.00664
+Endfield 55.6% featured,Included immediately,total attempts,24,616,0.00616
+Endfield 55.6% featured,Included immediately,total attempts,25,635,0.00635
+Endfield 55.6% featured,Included immediately,total attempts,26,641,0.00641
+Endfield 55.6% featured,Included immediately,total attempts,27,614,0.00614
+Endfield 55.6% featured,Included immediately,total attempts,28,663,0.00663
+Endfield 55.6% featured,Included immediately,total attempts,29,613,0.00613
+Endfield 55.6% featured,Included immediately,total attempts,30,629,0.00629
+Endfield 55.6% featured,Included immediately,total attempts,31,627,0.00627
+Endfield 55.6% featured,Included immediately,total attempts,32,633,0.00633
+Endfield 55.6% featured,Included immediately,total attempts,33,618,0.00618
+Endfield 55.6% featured,Included immediately,total attempts,34,646,0.00646
+Endfield 55.6% featured,Included immediately,total attempts,35,647,0.00647
+Endfield 55.6% featured,Included immediately,total attempts,36,619,0.00619
+Endfield 55.6% featured,Included immediately,total attempts,37,587,0.00587
+Endfield 55.6% featured,Included immediately,total attempts,38,586,0.00586
+Endfield 55.6% featured,Included immediately,total attempts,39,599,0.00599
+Endfield 55.6% featured,Included immediately,total attempts,40,551,0.00551
+Endfield 55.6% featured,Included immediately,total attempts,41,598,0.00598
+Endfield 55.6% featured,Included immediately,total attempts,42,603,0.00603
+Endfield 55.6% featured,Included immediately,total attempts,43,594,0.00594
+Endfield 55.6% featured,Included immediately,total attempts,44,551,0.00551
+Endfield 55.6% featured,Included immediately,total attempts,45,555,0.00555
+Endfield 55.6% featured,Included immediately,total attempts,46,557,0.00557
+Endfield 55.6% featured,Included immediately,total attempts,47,520,0.0052
+Endfield 55.6% featured,Included immediately,total attempts,48,556,0.00556
+Endfield 55.6% featured,Included immediately,total attempts,49,529,0.00529
+Endfield 55.6% featured,Included immediately,total attempts,50,536,0.00536
+Endfield 55.6% featured,Included immediately,total attempts,51,526,0.00526
+Endfield 55.6% featured,Included immediately,total attempts,52,516,0.00516
+Endfield 55.6% featured,Included immediately,total attempts,53,536,0.00536
+Endfield 55.6% featured,Included immediately,total attempts,54,546,0.00546
+Endfield 55.6% featured,Included immediately,total attempts,55,517,0.00517
+Endfield 55.6% featured,Included immediately,total attempts,56,514,0.00514
+Endfield 55.6% featured,Included immediately,total attempts,57,488,0.00488
+Endfield 55.6% featured,Included immediately,total attempts,58,519,0.00519
+Endfield 55.6% featured,Included immediately,total attempts,59,497,0.00497
+Endfield 55.6% featured,Included immediately,total attempts,60,515,0.00515
+Endfield 55.6% featured,Included immediately,total attempts,61,485,0.00485
+Endfield 55.6% featured,Included immediately,total attempts,62,526,0.00526
+Endfield 55.6% featured,Included immediately,total attempts,63,479,0.00479
+Endfield 55.6% featured,Included immediately,total attempts,64,448,0.00448
+Endfield 55.6% featured,Included immediately,total attempts,65,511,0.00511
+Endfield 55.6% featured,Included immediately,total attempts,66,492,0.00492
+Endfield 55.6% featured,Included immediately,total attempts,67,483,0.00483
+Endfield 55.6% featured,Included immediately,total attempts,68,457,0.00457
+Endfield 55.6% featured,Included immediately,total attempts,69,438,0.00438
+Endfield 55.6% featured,Included immediately,total attempts,70,409,0.00409
+Endfield 55.6% featured,Included immediately,total attempts,71,472,0.00472
+Endfield 55.6% featured,Included immediately,total attempts,72,460,0.0046
+Endfield 55.6% featured,Included immediately,total attempts,73,460,0.0046
+Endfield 55.6% featured,Included immediately,total attempts,74,450,0.0045
+Endfield 55.6% featured,Included immediately,total attempts,75,486,0.00486
+Endfield 55.6% featured,Included immediately,total attempts,76,417,0.00417
+Endfield 55.6% featured,Included immediately,total attempts,77,447,0.00447
+Endfield 55.6% featured,Included immediately,total attempts,78,447,0.00447
+Endfield 55.6% featured,Included immediately,total attempts,79,448,0.00448
+Endfield 55.6% featured,Included immediately,total attempts,80,438,0.00438
+Endfield 55.6% featured,Included immediately,total attempts,81,402,0.00402
+Endfield 55.6% featured,Included immediately,total attempts,82,424,0.00424
+Endfield 55.6% featured,Included immediately,total attempts,83,436,0.00436
+Endfield 55.6% featured,Included immediately,total attempts,84,400,0.004
+Endfield 55.6% featured,Included immediately,total attempts,85,395,0.00395
+Endfield 55.6% featured,Included immediately,total attempts,86,415,0.00415
+Endfield 55.6% featured,Included immediately,total attempts,87,2959,0.02959
+Endfield 55.6% featured,Included immediately,total attempts,88,5127,0.05127
+Endfield 55.6% featured,Included immediately,total attempts,89,6682,0.06682
+Endfield 55.6% featured,Included immediately,total attempts,90,7346,0.07346
+Endfield 55.6% featured,Included immediately,total attempts,91,7249,0.07249
+Endfield 55.6% featured,Included immediately,total attempts,92,6374,0.06374
+Endfield 55.6% featured,Included immediately,total attempts,93,5073,0.05073
+Endfield 55.6% featured,Included immediately,total attempts,94,3789,0.03789
+Endfield 55.6% featured,Included immediately,total attempts,95,2451,0.02451
+Endfield 55.6% featured,Included immediately,total attempts,96,1495,0.01495
+Endfield 55.6% featured,Included immediately,total attempts,97,816,0.00816
+Endfield 55.6% featured,Included immediately,total attempts,98,381,0.00381
+Endfield 55.6% featured,Included immediately,total attempts,99,184,0.00184
+Endfield 55.6% featured,Included immediately,total attempts,100,79,0.00079

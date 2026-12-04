@@ -1,0 +1,53 @@
+HEADLINE NUMBERS
+Trials per configuration: 10000. Pity comparison: 100000 simulated drops per model. Seed: 7899.
+First-copy pulls are regular pulls; an Endfield urgent-pull win counts as the pull that triggered it.
+
+VALIDATION: 36 of 36 checks passed (05_validation_checks.csv)
+
+PULLS UNTIL THE FIRST FEATURED COPY, NO BUDGET LIMIT (02_first_copy_unlimited.csv)
+  HSR: mean 104.3 (95% 103.4-105.3), median 90.0, 90% of players by 180.0, slowest 180
+  HSR first boost 74: mean 93.1 (95% 92.3-94.0), median 80.0, 90% of players by 155.0, slowest 166
+  HSR first boost 75: mean 94.1 (95% 93.3-95.0), median 81.0, 90% of players by 157.0, slowest 169
+  HSR first boost 76: mean 94.9 (95% 94.0-95.7), median 82.0, 90% of players by 159.0, slowest 174
+  HSR 56.25% featured: mean 100.0 (95% 99.0-100.9), median 90.0, 90% of players by 180.0, slowest 180
+  Endfield: mean 77.9 (95% 77.2-78.6), median 72.0, 90% of players by 120.0, slowest 120
+  Endfield first boost 66: mean 77.5 (95% 76.8-78.2), median 71.0, 90% of players by 120.0, slowest 120
+  Endfield 55.6% featured: mean 74.9 (95% 74.2-75.6), median 72.0, 90% of players by 120.0, slowest 120
+
+CHANCE OF THE FEATURED CHARACTER IN PATCH 1, EQUAL PULLS (04_budget_results.csv)
+  HSR: 80 pulls: 23.4%; 120 pulls: 66.7%; 160 pulls: 78.5%
+  HSR first boost 74: 80 pulls: 51.6%; 120 pulls: 70.4%; 160 pulls: 98.5%
+  HSR first boost 75: 80 pulls: 48.3%; 120 pulls: 70.4%; 160 pulls: 96.2%
+  HSR first boost 76: 80 pulls: 43.4%; 120 pulls: 70.4%; 160 pulls: 92.9%
+  HSR 56.25% featured: 80 pulls: 25.1%; 120 pulls: 70.7%; 160 pulls: 80.9%
+  Endfield: 80 pulls: A 27.6% / B 59.3%; 120 pulls: A 63.6% / B 100.0%; 160 pulls: A 100.0% / B 100.0%
+  Endfield first boost 66: 80 pulls: A 28.0% / B 59.4%; 120 pulls: A 64.2% / B 100.0%; 160 pulls: A 100.0% / B 100.0%
+  Endfield 55.6% featured: 80 pulls: A 30.6% / B 64.4%; 120 pulls: A 69.1% / B 100.0%; 160 pulls: A 100.0% / B 100.0%
+
+PATCH 1 -> PATCH 2 WITH 120 PULLS PER PATCH (unspent pulls carry over)
+  HSR: chance 66.7% -> 85.1%, expected dupes 0.131 -> 0.249
+  Endfield (A): chance 63.6% -> 68.1%, expected dupes 0.188 -> 0.256
+  Endfield (B): chance 100.0% -> 100.0%, expected dupes 0.306 -> 0.387
+
+WHICH MODEL MATCHES THE OBSERVED PITY DATA (06_pity_comparison.csv; smaller is closer)
+  HSR: Wasserstein 9.678 pulls, KS 0.5994, average pity 69.76 vs observed 60.08
+  HSR first boost 74: Wasserstein 2.296 pulls, KS 0.0465, average pity 62.37 vs observed 60.08  <- closest
+  HSR first boost 75: Wasserstein 2.926 pulls, KS 0.1284, average pity 63.0 vs observed 60.08
+  HSR first boost 76: Wasserstein 3.494 pulls, KS 0.2228, average pity 63.57 vs observed 60.08
+  HSR 56.25% featured: Wasserstein 9.646 pulls, KS 0.6007, average pity 69.72 vs observed 60.08
+  Endfield: Wasserstein 8.103 pulls, KS 0.2029, average pity 54.57 vs observed 46.6
+  Endfield first boost 66: Wasserstein 7.496 pulls, KS 0.1766, average pity 53.82 vs observed 46.6  <- closest
+  Endfield 55.6% featured: Wasserstein 8.093 pulls, KS 0.2033, average pity 54.56 vs observed 46.6
+
+NOT FOR REPORTING YET: the F2P and Monthly Pass budgets (90 and 110 per patch) are placeholders (ADR-003).
+
+FILES
+  01_pull_chance.csv / .png          model chance on each pull, with the observed rate from tracker data
+  02_first_copy_unlimited.csv        first-copy statistics with no budget limit
+  03_first_copy_distribution.csv     share of trials getting the first copy on each pull
+  02_first_copy_unlimited.png        cumulative share of players with a copy
+  04_budget_results.csv / .png       chance, first-copy stats, dupes and copy shares by budget, accounting and patch
+  05_validation_checks.csv           every check with expected vs simulated and PASS/FAIL
+  06_pity_comparison.csv / .png      simulated vs observed pity at each top-rarity drop
+  07_urgent_pull_comparison.csv / .png  Endfield urgent pulls excluded vs included immediately; exploratory
+  07_urgent_pull_distributions.csv    first top-rarity waits under both conventions

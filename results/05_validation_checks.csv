@@ -1,0 +1,37 @@
+check,model,expected,simulated,result
+"No pity, 2% per pull: chance of a drop within 50 pulls",test case,0.6358,0.6361 (95% 0.6314-0.6408),PASS
+Longest wait for a top-rarity drop,HSR,at most 90,90,PASS
+Average pity at a top-rarity drop vs exact value from the rate curve,HSR,69.7,69.76,PASS
+First pull with a soft-pity boost,HSR,none,none,PASS
+Slowest first featured copy (regular pulls),HSR,at most 180,180,PASS
+Longest wait for a top-rarity drop,HSR first boost 74,at most 90,89,PASS
+Average pity at a top-rarity drop vs exact value from the rate curve,HSR first boost 74,62.3,62.37,PASS
+First pull with a soft-pity boost,HSR first boost 74,74,74,PASS
+Slowest first featured copy (regular pulls),HSR first boost 74,at most 180,166,PASS
+Longest wait for a top-rarity drop,HSR first boost 75,at most 90,89,PASS
+Average pity at a top-rarity drop vs exact value from the rate curve,HSR first boost 75,62.92,63.0,PASS
+First pull with a soft-pity boost,HSR first boost 75,75,75,PASS
+Slowest first featured copy (regular pulls),HSR first boost 75,at most 180,169,PASS
+Longest wait for a top-rarity drop,HSR first boost 76,at most 90,90,PASS
+Average pity at a top-rarity drop vs exact value from the rate curve,HSR first boost 76,63.55,63.57,PASS
+First pull with a soft-pity boost,HSR first boost 76,76,76,PASS
+Slowest first featured copy (regular pulls),HSR first boost 76,at most 180,174,PASS
+Longest wait for a top-rarity drop,HSR 56.25% featured,at most 90,90,PASS
+Average pity at a top-rarity drop vs exact value from the rate curve,HSR 56.25% featured,69.7,69.72,PASS
+First pull with a soft-pity boost,HSR 56.25% featured,none,none,PASS
+Slowest first featured copy (regular pulls),HSR 56.25% featured,at most 180,180,PASS
+Longest wait for a top-rarity drop,Endfield,at most 80,80,PASS
+Average pity at a top-rarity drop vs exact value from the rate curve,Endfield,54.47,54.57,PASS
+First pull with a soft-pity boost,Endfield,67,67,PASS
+Slowest first featured copy (regular pulls),Endfield,at most 120,120,PASS
+Longest wait for a top-rarity drop,Endfield first boost 66,at most 80,80,PASS
+Average pity at a top-rarity drop vs exact value from the rate curve,Endfield first boost 66,53.9,53.82,PASS
+First pull with a soft-pity boost,Endfield first boost 66,66,66,PASS
+Slowest first featured copy (regular pulls),Endfield first boost 66,at most 120,120,PASS
+Longest wait for a top-rarity drop,Endfield 55.6% featured,at most 80,80,PASS
+Average pity at a top-rarity drop vs exact value from the rate curve,Endfield 55.6% featured,54.47,54.56,PASS
+First pull with a soft-pity boost,Endfield 55.6% featured,67,67,PASS
+Slowest first featured copy (regular pulls),Endfield 55.6% featured,at most 120,120,PASS
+Accounting A: pulls over the budget,all,0,0,PASS
+Accounting B: paid pulls left unspent,all,0,0,PASS
+Accounting B: pulls made minus budget (never below 0),all,at least 0,0,PASS

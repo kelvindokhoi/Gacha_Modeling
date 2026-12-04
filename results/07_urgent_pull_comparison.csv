@@ -1,0 +1,7 @@
+model,urgent_pulls,waiting_time_unit,trials,mean_wait,ks_distance,wasserstein_distance,comparison_status
+Endfield,Excluded,regular pulls,100000,54.585,0.2021,8.121,exploratory: tracker counting convention unverified
+Endfield,Included immediately,total attempts,100000,65.09,0.5273,18.492,exploratory: tracker counting convention unverified
+Endfield first boost 66,Excluded,regular pulls,100000,53.995,0.1796,7.663,exploratory: tracker counting convention unverified
+Endfield first boost 66,Included immediately,total attempts,100000,64.545,0.5274,17.948,exploratory: tracker counting convention unverified
+Endfield 55.6% featured,Excluded,regular pulls,100000,54.444,0.2004,7.982,exploratory: tracker counting convention unverified
+Endfield 55.6% featured,Included immediately,total attempts,100000,64.886,0.5248,18.289,exploratory: tracker counting convention unverified

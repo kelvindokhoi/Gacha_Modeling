@@ -115,7 +115,10 @@ def play_patch(engine, new_paid_pulls, accounting, saved_paid_pulls):
     regular_pulls = 0
     while attempts < attempt_limit and paid_pulls_available > 0:
         urgent_pulls_before = engine.extra_pull_count
-        engine.pull()
+        # Reserve one attempt for the regular pull. Only simulate bonus pulls
+        # that fit under A's cap, so excess wins never enter the distribution.
+        urgent_pull_limit = min(10, attempt_limit - attempts - 1) if accounting == "A" else 10
+        engine.pull(urgent_pull_limit=urgent_pull_limit)
         paid_pulls_available -= 1
         regular_pulls += 1
         attempts += 1 + engine.extra_pull_count - urgent_pulls_before
@@ -154,6 +157,65 @@ def pity_at_drop_trial(model):
     while not engine.history:
         engine.pull()
     return engine.history[0][0]
+
+
+def urgent_comparison_trial(model):
+    """Paired first-drop waits: regular-only pity and all attempts in order."""
+    engine = make_engine(model)
+    first_including_urgent = None
+    while not engine.history:
+        urgent_before = engine.extra_pull_count
+        extra_wins_before = len(engine.extra_history)
+        engine.pull()
+        if first_including_urgent is None:
+            # The regular pull happens before its milestone reward.
+            if engine.history:
+                first_including_urgent = engine.pull_number + urgent_before
+            elif len(engine.extra_history) > extra_wins_before:
+                _, urgent_index, _ = engine.extra_history[extra_wins_before]
+                first_including_urgent = engine.pull_number + urgent_before + urgent_index + 1
+    return engine.history[0][0], first_including_urgent
+
+
+def run_urgent_comparison(observed_counts, base_seed, output_folder, trial_count=PITY_TRIALS):
+    rows, distributions = [], []
+    figure, axes = plt.subplots(1, 3, figsize=(16, 4.8), sharey=True)
+    models = [model for model in MODELS if model["game"] == "Endfield"]
+    observed = observed_counts["Endfield"]
+    observed_cdf = mc.cumulative_distribution(observed)
+    for axis, model in zip(axes, models):
+        seed = mc.seed_from_labels(base_seed, model["name"], "urgent inclusion sensitivity")
+        trials = mc.run_trials(lambda: urgent_comparison_trial(model), trial_count, seed)
+        axis.step(list(observed_cdf), [100 * x for x in observed_cdf.values()], where="post", color="black", label="Tracker: counting unknown")
+        for index, label, units in (
+            (0, "Excluded", "regular pulls"),
+            (1, "Included immediately", "total attempts"),
+        ):
+            values = [trial[index] for trial in trials]
+            counts = mc.histogram(values)
+            cumulative = mc.cumulative_distribution(counts)
+            rows.append({
+                "model": model["name"], "urgent_pulls": label, "waiting_time_unit": units,
+                "trials": trial_count, "mean_wait": rounded(float(numpy.mean(values)), 3),
+                "ks_distance": rounded(mc.kolmogorov_smirnov_distance(counts, observed), 4),
+                "wasserstein_distance": rounded(mc.wasserstein_distance(counts, observed), 3),
+                "comparison_status": "exploratory: tracker counting convention unverified",
+            })
+            for wait, count in sorted(counts.items()):
+                distributions.append({"model": model["name"], "urgent_pulls": label,
+                    "waiting_time_unit": units, "wait": wait, "count": count,
+                    "probability": count / trial_count})
+            axis.step(list(cumulative), [100 * x for x in cumulative.values()], where="post", label=f"{label} ({units})")
+        axis.set(title=model["name"], xlabel="Attempts to first top-rarity drop", ylabel="Cumulative share (%)")
+        axis.grid(alpha=0.3)
+        axis.legend(fontsize=7)
+    figure.suptitle("Urgent-pull sensitivity: regular-only pity vs total attempts (different counting conventions)")
+    figure.tight_layout()
+    figure.savefig(output_folder / "07_urgent_pull_comparison.png", dpi=150)
+    plt.close(figure)
+    write_csv(rows, output_folder / "07_urgent_pull_comparison.csv")
+    write_csv(distributions, output_folder / "07_urgent_pull_distributions.csv")
+    return rows
 
 
 def rounded(value, digits=1):
@@ -599,6 +661,8 @@ def headline_text(trial_count, base_seed, validation_rows, first_copy_rows, budg
         "  04_budget_results.csv / .png       chance, first-copy stats, dupes and copy shares by budget, accounting and patch",
         "  05_validation_checks.csv           every check with expected vs simulated and PASS/FAIL",
         "  06_pity_comparison.csv / .png      simulated vs observed pity at each top-rarity drop",
+        "  07_urgent_pull_comparison.csv / .png  Endfield urgent pulls excluded vs included immediately; exploratory",
+        "  07_urgent_pull_distributions.csv    first top-rarity waiting-time distributions under both conventions",
     ]
     return "\n".join(lines) + "\n"
 
@@ -643,6 +707,7 @@ def main():
         print(f"Pity comparison done: {model['name']}", flush=True)
     write_csv(comparison_rows, output_folder / "06_pity_comparison.csv")
     plot_pity_comparison(simulated_counts_by_model, observed_counts, output_folder / "06_pity_comparison.png")
+    run_urgent_comparison(observed_counts, base_seed, output_folder)
 
     budget_checks = {
         "most_pulls_over_budget_under_A": -math.inf,

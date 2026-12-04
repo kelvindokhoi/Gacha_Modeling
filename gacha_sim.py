@@ -106,7 +106,7 @@ class GachaSystem:
         guarantee_pull = self.params["first_featured_guarantee"]
         return guarantee_pull is not None and self.pull_number == guarantee_pull and not self.won_featured_on_regular_pull
 
-    def pull(self):
+    def pull(self, urgent_pull_limit=10):
         rate = self.current_rate()
         self.pull_number += 1
         self.pity += 1
@@ -121,10 +121,10 @@ class GachaSystem:
                 self.record_history()
             else:
                 self.record_history(False)
-        self.claim_bonus()
+        self.claim_bonus(urgent_pull_limit)
 
-    def urgent_pulls(self):
-        for i in range(10):
+    def urgent_pulls(self, count=10):
+        for i in range(count):
             self.extra_pull_count += 1
             if self.pull_helper(self.params["base_rate"]):
                 if self.wins_featured():
@@ -133,12 +133,12 @@ class GachaSystem:
                 else:
                     self.record_extra_history(i,False)
 
-    def claim_bonus(self):
+    def claim_bonus(self, urgent_pull_limit=10):
         bonus = self.params["bonus_pull"]
         if bonus is None or self.pull_number not in bonus["milestone"]:
             return
         reward = bonus["extra"][bonus["milestone"].index(self.pull_number)]
         if reward == 10:
-            self.urgent_pulls()
+            self.urgent_pulls(min(10, urgent_pull_limit))
         elif reward == "char":
             self.tokens += 1

@@ -35,6 +35,8 @@ Without refunds, the only free pulls left are Endfield's urgent ten-pulls at 30 
 
 We still compute both versions. HSR can be reported once.
 
+Accounting A enforces its cap before executing urgent pulls. If a milestone's ten-pull reward exceeds the remaining allowance, only the urgent pulls that fit are simulated. The rest are excluded from copy counts, first-copy outcomes, histories and distributions, and are not carried to the next banner. For example, a budget of 31 permits 30 regular pulls plus one urgent pull. Accounting B still executes the full reward. This fixes the previous loop, which checked the cap only after executing all ten urgent pulls and could exceed it by up to ten attempts.
+
 ### Budgets
 
 We keep all three budget types from the proposal. Equal pulls stay as planned. The F2P and monthly-pass amounts in `pull_budget` (90 and 110 pulls per patch) are placeholders until we collect real income numbers, which we plan to do soon. Results for those two budgets shouldn't be reported until then.
@@ -63,6 +65,14 @@ The proposal's "refund-impact comparisons" deliverable is gone, and the report's
 Since A and B are identical for HSR, the HSR results tables can be half as long. The Endfield comparison between A and B is now really a question about whether urgent pulls should count as part of a budget.
 
 ## Still open
+
+### Difficulty: urgent-pull use and tracker counting
+
+We could not verify whether TrackMyPulls includes urgent pulls in its published pity histogram. Players may save bonus pulls instead of using them immediately, so a single immediate-use assumption may not describe the uploaded histories. This is a possible source of variation, not a measured behavior in the aggregate data. The data does not identify each player's redemption timing, and whether a particular reward can be saved must be checked against the game rules.
+
+We therefore report two Endfield waiting-time conventions in the separate `07_urgent_pull_comparison` outputs. Both start at zero pity on a fresh banner and use paired trials. The excluded version records the regular-pull wait to the first regular top-rarity drop, ignoring urgent attempts and their drops. The included version uses the engine's immediate-redemption assumption and counts every regular and urgent attempt through the first top-rarity drop of either type, in chronological order. A regular drop takes place before its milestone's urgent pulls. Urgent drops do not reset regular pity.
+
+These are different counting conventions, not accounting A/B and not a fitted model of delayed redemption. Excluding urgent pulls is a useful comparison scenario but does not reconstruct the behavior of a player who later redeems saved pulls. The included version can exceed the regular hard-pity number in total attempts. Distances to the same tracker histogram are exploratory until its counting convention is known; a closer fit alone does not establish the website's convention. The existing Endfield simplification of immediate rewards at both 30 and 60 regular pulls still applies. Budget results and regular-pity validation remain separate.
 
 - Real F2P and monthly-pass income for HSR and Endfield.
 - Whether CZN comes back.

@@ -1,0 +1,9 @@
+model,game,first_boosted_pull,simulated_drops,observed_drops,simulated_average_pity,observed_average_pity,ks_distance,wasserstein_distance_pulls
+HSR,HSR,none,100000,16777012,69.76,60.08,0.5994,9.678
+HSR first boost 74,HSR,74,100000,16777012,62.37,60.08,0.0465,2.296
+HSR first boost 75,HSR,75,100000,16777012,63.0,60.08,0.1284,2.926
+HSR first boost 76,HSR,76,100000,16777012,63.57,60.08,0.2228,3.494
+HSR 56.25% featured,HSR,none,100000,16777012,69.72,60.08,0.6007,9.646
+Endfield,Endfield,67,100000,30119,54.57,46.6,0.2029,8.103
+Endfield first boost 66,Endfield,66,100000,30119,53.82,46.6,0.1766,7.496
+Endfield 55.6% featured,Endfield,67,100000,30119,54.56,46.6,0.2033,8.093

@@ -1,0 +1,1227 @@
+model,first_copy_on_pull,trials,percent_of_trials,cumulative_percent
+HSR,1,32,0.32,0.32
+HSR,2,28,0.28,0.6
+HSR,3,26,0.26,0.86
+HSR,4,30,0.3,1.16
+HSR,5,23,0.23,1.39
+HSR,6,33,0.33,1.72
+HSR,7,31,0.31,2.03
+HSR,8,26,0.26,2.29
+HSR,9,30,0.3,2.59
+HSR,10,33,0.33,2.92
+HSR,11,26,0.26,3.18
+HSR,12,41,0.41,3.59
+HSR,13,38,0.38,3.97
+HSR,14,31,0.31,4.28
+HSR,15,32,0.32,4.6
+HSR,16,23,0.23,4.83
+HSR,17,34,0.34,5.17
+HSR,18,26,0.26,5.43
+HSR,19,35,0.35,5.78
+HSR,20,24,0.24,6.02
+HSR,21,26,0.26,6.28
+HSR,22,22,0.22,6.5
+HSR,23,21,0.21,6.71
+HSR,24,27,0.27,6.98
+HSR,25,34,0.34,7.32
+HSR,26,14,0.14,7.46
+HSR,27,22,0.22,7.68
+HSR,28,22,0.22,7.9
+HSR,29,32,0.32,8.22
+HSR,30,25,0.25,8.47
+HSR,31,34,0.34,8.81
+HSR,32,34,0.34,9.15
+HSR,33,37,0.37,9.52
+HSR,34,28,0.28,9.8
+HSR,35,26,0.26,10.06
+HSR,36,36,0.36,10.42
+HSR,37,30,0.3,10.72
+HSR,38,25,0.25,10.97
+HSR,39,38,0.38,11.35
+HSR,40,36,0.36,11.71
+HSR,41,31,0.31,12.02
+HSR,42,28,0.28,12.3
+HSR,43,28,0.28,12.58
+HSR,44,35,0.35,12.93
+HSR,45,18,0.18,13.11
+HSR,46,35,0.35,13.46
+HSR,47,26,0.26,13.72
+HSR,48,20,0.2,13.92
+HSR,49,27,0.27,14.19
+HSR,50,22,0.22,14.41
+HSR,51,30,0.3,14.71
+HSR,52,36,0.36,15.07
+HSR,53,32,0.32,15.39
+HSR,54,32,0.32,15.71
+HSR,55,17,0.17,15.88
+HSR,56,31,0.31,16.19
+HSR,57,24,0.24,16.43
+HSR,58,34,0.34,16.77
+HSR,59,35,0.35,17.12
+HSR,60,32,0.32,17.44
+HSR,61,13,0.13,17.57
+HSR,62,27,0.27,17.84
+HSR,63,29,0.29,18.13
+HSR,64,27,0.27,18.4
+HSR,65,28,0.28,18.68
+HSR,66,24,0.24,18.92
+HSR,67,35,0.35,19.27
+HSR,68,28,0.28,19.55
+HSR,69,44,0.44,19.99
+HSR,70,21,0.21,20.2
+HSR,71,38,0.38,20.58
+HSR,72,25,0.25,20.83
+HSR,73,28,0.28,21.11
+HSR,74,30,0.3,21.41
+HSR,75,29,0.29,21.7
+HSR,76,27,0.27,21.97
+HSR,77,29,0.29,22.26
+HSR,78,27,0.27,22.53
+HSR,79,22,0.22,22.75
+HSR,80,25,0.25,23.0
+HSR,81,17,0.17,23.17
+HSR,82,29,0.29,23.46
+HSR,83,34,0.34,23.8
+HSR,84,27,0.27,24.07
+HSR,85,26,0.26,24.33
+HSR,86,33,0.33,24.66
+HSR,87,33,0.33,24.99
+HSR,88,30,0.3,25.29
+HSR,89,34,0.34,25.63
+HSR,90,3021,30.21,55.84
+HSR,91,42,0.42,56.26
+HSR,92,42,0.42,56.68
+HSR,93,51,0.51,57.19
+HSR,94,36,0.36,57.55
+HSR,95,52,0.52,58.07
+HSR,96,28,0.28,58.35
+HSR,97,44,0.44,58.79
+HSR,98,30,0.3,59.09
+HSR,99,54,0.54,59.63
+HSR,100,50,0.5,60.13
+HSR,101,37,0.37,60.5
+HSR,102,42,0.42,60.92
+HSR,103,42,0.42,61.34
+HSR,104,29,0.29,61.63
+HSR,105,43,0.43,62.06
+HSR,106,35,0.35,62.41
+HSR,107,40,0.4,62.81
+HSR,108,42,0.42,63.23
+HSR,109,36,0.36,63.59
+HSR,110,45,0.45,64.04
+HSR,111,40,0.4,64.44
+HSR,112,35,0.35,64.79
+HSR,113,40,0.4,65.19
+HSR,114,31,0.31,65.5
+HSR,115,34,0.34,65.84
+HSR,116,30,0.3,66.14
+HSR,117,35,0.35,66.49
+HSR,118,39,0.39,66.88
+HSR,119,35,0.35,67.23
+HSR,120,29,0.29,67.52
+HSR,121,36,0.36,67.88
+HSR,122,30,0.3,68.18
+HSR,123,33,0.33,68.51
+HSR,124,43,0.43,68.94
+HSR,125,40,0.4,69.34
+HSR,126,24,0.24,69.58
+HSR,127,27,0.27,69.85
+HSR,128,30,0.3,70.15
+HSR,129,38,0.38,70.53
+HSR,130,26,0.26,70.79
+HSR,131,32,0.32,71.11
+HSR,132,33,0.33,71.44
+HSR,133,24,0.24,71.68
+HSR,134,28,0.28,71.96
+HSR,135,32,0.32,72.28
+HSR,136,29,0.29,72.57
+HSR,137,35,0.35,72.92
+HSR,138,32,0.32,73.24
+HSR,139,26,0.26,73.5
+HSR,140,23,0.23,73.73
+HSR,141,26,0.26,73.99
+HSR,142,27,0.27,74.26
+HSR,143,26,0.26,74.52
+HSR,144,29,0.29,74.81
+HSR,145,27,0.27,75.08
+HSR,146,19,0.19,75.27
+HSR,147,19,0.19,75.46
+HSR,148,34,0.34,75.8
+HSR,149,31,0.31,76.11
+HSR,150,28,0.28,76.39
+HSR,151,24,0.24,76.63
+HSR,152,23,0.23,76.86
+HSR,153,22,0.22,77.08
+HSR,154,23,0.23,77.31
+HSR,155,24,0.24,77.55
+HSR,156,22,0.22,77.77
+HSR,157,23,0.23,78.0
+HSR,158,25,0.25,78.25
+HSR,159,22,0.22,78.47
+HSR,160,28,0.28,78.75
+HSR,161,21,0.21,78.96
+HSR,162,30,0.3,79.26
+HSR,163,33,0.33,79.59
+HSR,164,19,0.19,79.78
+HSR,165,19,0.19,79.97
+HSR,166,24,0.24,80.21
+HSR,167,23,0.23,80.44
+HSR,168,21,0.21,80.65
+HSR,169,31,0.31,80.96
+HSR,170,20,0.2,81.16
+HSR,171,14,0.14,81.3
+HSR,172,31,0.31,81.61
+HSR,173,25,0.25,81.86
+HSR,174,18,0.18,82.04
+HSR,175,18,0.18,82.22
+HSR,176,23,0.23,82.45
+HSR,177,19,0.19,82.64
+HSR,178,17,0.17,82.81
+HSR,179,23,0.23,83.04
+HSR,180,1696,16.96,100.0
+HSR first boost 74,1,29,0.29,0.29
+HSR first boost 74,2,35,0.35,0.64
+HSR first boost 74,3,34,0.34,0.98
+HSR first boost 74,4,26,0.26,1.24
+HSR first boost 74,5,26,0.26,1.5
+HSR first boost 74,6,32,0.32,1.82
+HSR first boost 74,7,32,0.32,2.14
+HSR first boost 74,8,25,0.25,2.39
+HSR first boost 74,9,36,0.36,2.75
+HSR first boost 74,10,33,0.33,3.08
+HSR first boost 74,11,29,0.29,3.37
+HSR first boost 74,12,28,0.28,3.65
+HSR first boost 74,13,23,0.23,3.88
+HSR first boost 74,14,36,0.36,4.24
+HSR first boost 74,15,37,0.37,4.61
+HSR first boost 74,16,31,0.31,4.92
+HSR first boost 74,17,27,0.27,5.19
+HSR first boost 74,18,31,0.31,5.5
+HSR first boost 74,19,27,0.27,5.77
+HSR first boost 74,20,26,0.26,6.03
+HSR first boost 74,21,28,0.28,6.31
+HSR first boost 74,22,27,0.27,6.58
+HSR first boost 74,23,26,0.26,6.84
+HSR first boost 74,24,25,0.25,7.09
+HSR first boost 74,25,31,0.31,7.4
+HSR first boost 74,26,36,0.36,7.76
+HSR first boost 74,27,47,0.47,8.23
+HSR first boost 74,28,38,0.38,8.61
+HSR first boost 74,29,34,0.34,8.95
+HSR first boost 74,30,25,0.25,9.2
+HSR first boost 74,31,37,0.37,9.57
+HSR first boost 74,32,29,0.29,9.86
+HSR first boost 74,33,22,0.22,10.08
+HSR first boost 74,34,30,0.3,10.38
+HSR first boost 74,35,36,0.36,10.74
+HSR first boost 74,36,28,0.28,11.02
+HSR first boost 74,37,25,0.25,11.27
+HSR first boost 74,38,26,0.26,11.53
+HSR first boost 74,39,21,0.21,11.74
+HSR first boost 74,40,31,0.31,12.05
+HSR first boost 74,41,32,0.32,12.37
+HSR first boost 74,42,24,0.24,12.61
+HSR first boost 74,43,25,0.25,12.86
+HSR first boost 74,44,24,0.24,13.1
+HSR first boost 74,45,35,0.35,13.45
+HSR first boost 74,46,26,0.26,13.71
+HSR first boost 74,47,30,0.3,14.01
+HSR first boost 74,48,26,0.26,14.27
+HSR first boost 74,49,38,0.38,14.65
+HSR first boost 74,50,30,0.3,14.95
+HSR first boost 74,51,32,0.32,15.27
+HSR first boost 74,52,32,0.32,15.59
+HSR first boost 74,53,24,0.24,15.83
+HSR first boost 74,54,32,0.32,16.15
+HSR first boost 74,55,28,0.28,16.43
+HSR first boost 74,56,34,0.34,16.77
+HSR first boost 74,57,25,0.25,17.02
+HSR first boost 74,58,26,0.26,17.28
+HSR first boost 74,59,30,0.3,17.58
+HSR first boost 74,60,23,0.23,17.81
+HSR first boost 74,61,27,0.27,18.08
+HSR first boost 74,62,26,0.26,18.34
+HSR first boost 74,63,35,0.35,18.69
+HSR first boost 74,64,25,0.25,18.94
+HSR first boost 74,65,33,0.33,19.27
+HSR first boost 74,66,26,0.26,19.53
+HSR first boost 74,67,36,0.36,19.89
+HSR first boost 74,68,27,0.27,20.16
+HSR first boost 74,69,26,0.26,20.42
+HSR first boost 74,70,24,0.24,20.66
+HSR first boost 74,71,30,0.3,20.96
+HSR first boost 74,72,28,0.28,21.24
+HSR first boost 74,73,36,0.36,21.6
+HSR first boost 74,74,234,2.34,23.94
+HSR first boost 74,75,363,3.63,27.57
+HSR first boost 74,76,482,4.82,32.39
+HSR first boost 74,77,548,5.48,37.87
+HSR first boost 74,78,550,5.5,43.37
+HSR first boost 74,79,443,4.43,47.8
+HSR first boost 74,80,314,3.14,50.94
+HSR first boost 74,81,226,2.26,53.2
+HSR first boost 74,82,158,1.58,54.78
+HSR first boost 74,83,113,1.13,55.91
+HSR first boost 74,84,81,0.81,56.72
+HSR first boost 74,85,60,0.6,57.32
+HSR first boost 74,86,48,0.48,57.8
+HSR first boost 74,87,35,0.35,58.15
+HSR first boost 74,88,54,0.54,58.69
+HSR first boost 74,89,39,0.39,59.08
+HSR first boost 74,90,39,0.39,59.47
+HSR first boost 74,91,47,0.47,59.94
+HSR first boost 74,92,43,0.43,60.37
+HSR first boost 74,93,53,0.53,60.9
+HSR first boost 74,94,33,0.33,61.23
+HSR first boost 74,95,30,0.3,61.53
+HSR first boost 74,96,41,0.41,61.94
+HSR first boost 74,97,49,0.49,62.43
+HSR first boost 74,98,32,0.32,62.75
+HSR first boost 74,99,36,0.36,63.11
+HSR first boost 74,100,39,0.39,63.5
+HSR first boost 74,101,38,0.38,63.88
+HSR first boost 74,102,37,0.37,64.25
+HSR first boost 74,103,41,0.41,64.66
+HSR first boost 74,104,39,0.39,65.05
+HSR first boost 74,105,47,0.47,65.52
+HSR first boost 74,106,41,0.41,65.93
+HSR first boost 74,107,41,0.41,66.34
+HSR first boost 74,108,42,0.42,66.76
+HSR first boost 74,109,38,0.38,67.14
+HSR first boost 74,110,41,0.41,67.55
+HSR first boost 74,111,37,0.37,67.92
+HSR first boost 74,112,35,0.35,68.27
+HSR first boost 74,113,38,0.38,68.65
+HSR first boost 74,114,41,0.41,69.06
+HSR first boost 74,115,33,0.33,69.39
+HSR first boost 74,116,34,0.34,69.73
+HSR first boost 74,117,31,0.31,70.04
+HSR first boost 74,118,24,0.24,70.28
+HSR first boost 74,119,34,0.34,70.62
+HSR first boost 74,120,24,0.24,70.86
+HSR first boost 74,121,38,0.38,71.24
+HSR first boost 74,122,36,0.36,71.6
+HSR first boost 74,123,28,0.28,71.88
+HSR first boost 74,124,34,0.34,72.22
+HSR first boost 74,125,25,0.25,72.47
+HSR first boost 74,126,31,0.31,72.78
+HSR first boost 74,127,26,0.26,73.04
+HSR first boost 74,128,29,0.29,73.33
+HSR first boost 74,129,32,0.32,73.65
+HSR first boost 74,130,28,0.28,73.93
+HSR first boost 74,131,31,0.31,74.24
+HSR first boost 74,132,29,0.29,74.53
+HSR first boost 74,133,29,0.29,74.82
+HSR first boost 74,134,26,0.26,75.08
+HSR first boost 74,135,32,0.32,75.4
+HSR first boost 74,136,33,0.33,75.73
+HSR first boost 74,137,36,0.36,76.09
+HSR first boost 74,138,32,0.32,76.41
+HSR first boost 74,139,28,0.28,76.69
+HSR first boost 74,140,25,0.25,76.94
+HSR first boost 74,141,24,0.24,77.18
+HSR first boost 74,142,22,0.22,77.4
+HSR first boost 74,143,17,0.17,77.57
+HSR first boost 74,144,29,0.29,77.86
+HSR first boost 74,145,29,0.29,78.15
+HSR first boost 74,146,27,0.27,78.42
+HSR first boost 74,147,23,0.23,78.65
+HSR first boost 74,148,41,0.41,79.06
+HSR first boost 74,149,51,0.51,79.57
+HSR first boost 74,150,83,0.83,80.4
+HSR first boost 74,151,120,1.2,81.6
+HSR first boost 74,152,159,1.59,83.19
+HSR first boost 74,153,205,2.05,85.24
+HSR first boost 74,154,249,2.49,87.73
+HSR first boost 74,155,251,2.51,90.24
+HSR first boost 74,156,232,2.32,92.56
+HSR first boost 74,157,198,1.98,94.54
+HSR first boost 74,158,177,1.77,96.31
+HSR first boost 74,159,133,1.33,97.64
+HSR first boost 74,160,81,0.81,98.45
+HSR first boost 74,161,61,0.61,99.06
+HSR first boost 74,162,52,0.52,99.58
+HSR first boost 74,163,21,0.21,99.79
+HSR first boost 74,164,17,0.17,99.96
+HSR first boost 74,165,3,0.03,99.99
+HSR first boost 74,166,1,0.01,100.0
+HSR first boost 75,1,38,0.38,0.38
+HSR first boost 75,2,28,0.28,0.66
+HSR first boost 75,3,23,0.23,0.89
+HSR first boost 75,4,25,0.25,1.14
+HSR first boost 75,5,24,0.24,1.38
+HSR first boost 75,6,30,0.3,1.68
+HSR first boost 75,7,28,0.28,1.96
+HSR first boost 75,8,23,0.23,2.19
+HSR first boost 75,9,30,0.3,2.49
+HSR first boost 75,10,24,0.24,2.73
+HSR first boost 75,11,25,0.25,2.98
+HSR first boost 75,12,38,0.38,3.36
+HSR first boost 75,13,27,0.27,3.63
+HSR first boost 75,14,37,0.37,4.0
+HSR first boost 75,15,34,0.34,4.34
+HSR first boost 75,16,32,0.32,4.66
+HSR first boost 75,17,37,0.37,5.03
+HSR first boost 75,18,34,0.34,5.37
+HSR first boost 75,19,29,0.29,5.66
+HSR first boost 75,20,33,0.33,5.99
+HSR first boost 75,21,34,0.34,6.33
+HSR first boost 75,22,29,0.29,6.62
+HSR first boost 75,23,37,0.37,6.99
+HSR first boost 75,24,38,0.38,7.37
+HSR first boost 75,25,33,0.33,7.7
+HSR first boost 75,26,32,0.32,8.02
+HSR first boost 75,27,37,0.37,8.39
+HSR first boost 75,28,32,0.32,8.71
+HSR first boost 75,29,29,0.29,9.0
+HSR first boost 75,30,28,0.28,9.28
+HSR first boost 75,31,26,0.26,9.54
+HSR first boost 75,32,26,0.26,9.8
+HSR first boost 75,33,28,0.28,10.08
+HSR first boost 75,34,27,0.27,10.35
+HSR first boost 75,35,29,0.29,10.64
+HSR first boost 75,36,32,0.32,10.96
+HSR first boost 75,37,27,0.27,11.23
+HSR first boost 75,38,23,0.23,11.46
+HSR first boost 75,39,34,0.34,11.8
+HSR first boost 75,40,33,0.33,12.13
+HSR first boost 75,41,20,0.2,12.33
+HSR first boost 75,42,23,0.23,12.56
+HSR first boost 75,43,30,0.3,12.86
+HSR first boost 75,44,21,0.21,13.07
+HSR first boost 75,45,27,0.27,13.34
+HSR first boost 75,46,30,0.3,13.64
+HSR first boost 75,47,35,0.35,13.99
+HSR first boost 75,48,43,0.43,14.42
+HSR first boost 75,49,26,0.26,14.68
+HSR first boost 75,50,32,0.32,15.0
+HSR first boost 75,51,31,0.31,15.31
+HSR first boost 75,52,32,0.32,15.63
+HSR first boost 75,53,35,0.35,15.98
+HSR first boost 75,54,29,0.29,16.27
+HSR first boost 75,55,28,0.28,16.55
+HSR first boost 75,56,25,0.25,16.8
+HSR first boost 75,57,35,0.35,17.15
+HSR first boost 75,58,26,0.26,17.41
+HSR first boost 75,59,22,0.22,17.63
+HSR first boost 75,60,18,0.18,17.81
+HSR first boost 75,61,25,0.25,18.06
+HSR first boost 75,62,19,0.19,18.25
+HSR first boost 75,63,25,0.25,18.5
+HSR first boost 75,64,28,0.28,18.78
+HSR first boost 75,65,25,0.25,19.03
+HSR first boost 75,66,33,0.33,19.36
+HSR first boost 75,67,26,0.26,19.62
+HSR first boost 75,68,27,0.27,19.89
+HSR first boost 75,69,30,0.3,20.19
+HSR first boost 75,70,20,0.2,20.39
+HSR first boost 75,71,30,0.3,20.69
+HSR first boost 75,72,27,0.27,20.96
+HSR first boost 75,73,30,0.3,21.26
+HSR first boost 75,74,38,0.38,21.64
+HSR first boost 75,75,238,2.38,24.02
+HSR first boost 75,76,375,3.75,27.77
+HSR first boost 75,77,474,4.74,32.51
+HSR first boost 75,78,559,5.59,38.1
+HSR first boost 75,79,523,5.23,43.33
+HSR first boost 75,80,452,4.52,47.85
+HSR first boost 75,81,311,3.11,50.96
+HSR first boost 75,82,248,2.48,53.44
+HSR first boost 75,83,174,1.74,55.18
+HSR first boost 75,84,112,1.12,56.3
+HSR first boost 75,85,78,0.78,57.08
+HSR first boost 75,86,60,0.6,57.68
+HSR first boost 75,87,49,0.49,58.17
+HSR first boost 75,88,36,0.36,58.53
+HSR first boost 75,89,41,0.41,58.94
+HSR first boost 75,90,36,0.36,59.3
+HSR first boost 75,91,43,0.43,59.73
+HSR first boost 75,92,45,0.45,60.18
+HSR first boost 75,93,35,0.35,60.53
+HSR first boost 75,94,34,0.34,60.87
+HSR first boost 75,95,43,0.43,61.3
+HSR first boost 75,96,35,0.35,61.65
+HSR first boost 75,97,41,0.41,62.06
+HSR first boost 75,98,35,0.35,62.41
+HSR first boost 75,99,51,0.51,62.92
+HSR first boost 75,100,25,0.25,63.17
+HSR first boost 75,101,45,0.45,63.62
+HSR first boost 75,102,41,0.41,64.03
+HSR first boost 75,103,36,0.36,64.39
+HSR first boost 75,104,41,0.41,64.8
+HSR first boost 75,105,43,0.43,65.23
+HSR first boost 75,106,36,0.36,65.59
+HSR first boost 75,107,43,0.43,66.02
+HSR first boost 75,108,40,0.4,66.42
+HSR first boost 75,109,36,0.36,66.78
+HSR first boost 75,110,41,0.41,67.19
+HSR first boost 75,111,42,0.42,67.61
+HSR first boost 75,112,40,0.4,68.01
+HSR first boost 75,113,34,0.34,68.35
+HSR first boost 75,114,37,0.37,68.72
+HSR first boost 75,115,27,0.27,68.99
+HSR first boost 75,116,32,0.32,69.31
+HSR first boost 75,117,42,0.42,69.73
+HSR first boost 75,118,31,0.31,70.04
+HSR first boost 75,119,42,0.42,70.46
+HSR first boost 75,120,36,0.36,70.82
+HSR first boost 75,121,21,0.21,71.03
+HSR first boost 75,122,34,0.34,71.37
+HSR first boost 75,123,21,0.21,71.58
+HSR first boost 75,124,25,0.25,71.83
+HSR first boost 75,125,35,0.35,72.18
+HSR first boost 75,126,36,0.36,72.54
+HSR first boost 75,127,35,0.35,72.89
+HSR first boost 75,128,22,0.22,73.11
+HSR first boost 75,129,27,0.27,73.38
+HSR first boost 75,130,35,0.35,73.73
+HSR first boost 75,131,22,0.22,73.95
+HSR first boost 75,132,29,0.29,74.24
+HSR first boost 75,133,31,0.31,74.55
+HSR first boost 75,134,26,0.26,74.81
+HSR first boost 75,135,34,0.34,75.15
+HSR first boost 75,136,23,0.23,75.38
+HSR first boost 75,137,35,0.35,75.73
+HSR first boost 75,138,21,0.21,75.94
+HSR first boost 75,139,37,0.37,76.31
+HSR first boost 75,140,20,0.2,76.51
+HSR first boost 75,141,26,0.26,76.77
+HSR first boost 75,142,27,0.27,77.04
+HSR first boost 75,143,22,0.22,77.26
+HSR first boost 75,144,20,0.2,77.46
+HSR first boost 75,145,23,0.23,77.69
+HSR first boost 75,146,20,0.2,77.89
+HSR first boost 75,147,27,0.27,78.16
+HSR first boost 75,148,29,0.29,78.45
+HSR first boost 75,149,24,0.24,78.69
+HSR first boost 75,150,29,0.29,78.98
+HSR first boost 75,151,61,0.61,79.59
+HSR first boost 75,152,86,0.86,80.45
+HSR first boost 75,153,147,1.47,81.92
+HSR first boost 75,154,167,1.67,83.59
+HSR first boost 75,155,209,2.09,85.68
+HSR first boost 75,156,254,2.54,88.22
+HSR first boost 75,157,227,2.27,90.49
+HSR first boost 75,158,224,2.24,92.73
+HSR first boost 75,159,203,2.03,94.76
+HSR first boost 75,160,151,1.51,96.27
+HSR first boost 75,161,138,1.38,97.65
+HSR first boost 75,162,81,0.81,98.46
+HSR first boost 75,163,75,0.75,99.21
+HSR first boost 75,164,34,0.34,99.55
+HSR first boost 75,165,21,0.21,99.76
+HSR first boost 75,166,14,0.14,99.9
+HSR first boost 75,167,7,0.07,99.97
+HSR first boost 75,168,1,0.01,99.98
+HSR first boost 75,169,2,0.02,100.0
+HSR first boost 76,1,31,0.31,0.31
+HSR first boost 76,2,33,0.33,0.64
+HSR first boost 76,3,22,0.22,0.86
+HSR first boost 76,4,34,0.34,1.2
+HSR first boost 76,5,30,0.3,1.5
+HSR first boost 76,6,29,0.29,1.79
+HSR first boost 76,7,32,0.32,2.11
+HSR first boost 76,8,34,0.34,2.45
+HSR first boost 76,9,28,0.28,2.73
+HSR first boost 76,10,30,0.3,3.03
+HSR first boost 76,11,34,0.34,3.37
+HSR first boost 76,12,32,0.32,3.69
+HSR first boost 76,13,32,0.32,4.01
+HSR first boost 76,14,27,0.27,4.28
+HSR first boost 76,15,31,0.31,4.59
+HSR first boost 76,16,23,0.23,4.82
+HSR first boost 76,17,31,0.31,5.13
+HSR first boost 76,18,22,0.22,5.35
+HSR first boost 76,19,19,0.19,5.54
+HSR first boost 76,20,32,0.32,5.86
+HSR first boost 76,21,20,0.2,6.06
+HSR first boost 76,22,30,0.3,6.36
+HSR first boost 76,23,28,0.28,6.64
+HSR first boost 76,24,32,0.32,6.96
+HSR first boost 76,25,29,0.29,7.25
+HSR first boost 76,26,24,0.24,7.49
+HSR first boost 76,27,34,0.34,7.83
+HSR first boost 76,28,32,0.32,8.15
+HSR first boost 76,29,37,0.37,8.52
+HSR first boost 76,30,41,0.41,8.93
+HSR first boost 76,31,35,0.35,9.28
+HSR first boost 76,32,22,0.22,9.5
+HSR first boost 76,33,35,0.35,9.85
+HSR first boost 76,34,27,0.27,10.12
+HSR first boost 76,35,37,0.37,10.49
+HSR first boost 76,36,28,0.28,10.77
+HSR first boost 76,37,31,0.31,11.08
+HSR first boost 76,38,27,0.27,11.35
+HSR first boost 76,39,23,0.23,11.58
+HSR first boost 76,40,37,0.37,11.95
+HSR first boost 76,41,21,0.21,12.16
+HSR first boost 76,42,24,0.24,12.4
+HSR first boost 76,43,30,0.3,12.7
+HSR first boost 76,44,29,0.29,12.99
+HSR first boost 76,45,21,0.21,13.2
+HSR first boost 76,46,40,0.4,13.6
+HSR first boost 76,47,38,0.38,13.98
+HSR first boost 76,48,51,0.51,14.49
+HSR first boost 76,49,24,0.24,14.73
+HSR first boost 76,50,36,0.36,15.09
+HSR first boost 76,51,27,0.27,15.36
+HSR first boost 76,52,28,0.28,15.64
+HSR first boost 76,53,22,0.22,15.86
+HSR first boost 76,54,34,0.34,16.2
+HSR first boost 76,55,25,0.25,16.45
+HSR first boost 76,56,24,0.24,16.69
+HSR first boost 76,57,28,0.28,16.97
+HSR first boost 76,58,23,0.23,17.2
+HSR first boost 76,59,26,0.26,17.46
+HSR first boost 76,60,24,0.24,17.7
+HSR first boost 76,61,28,0.28,17.98
+HSR first boost 76,62,21,0.21,18.19
+HSR first boost 76,63,25,0.25,18.44
+HSR first boost 76,64,39,0.39,18.83
+HSR first boost 76,65,24,0.24,19.07
+HSR first boost 76,66,36,0.36,19.43
+HSR first boost 76,67,36,0.36,19.79
+HSR first boost 76,68,30,0.3,20.09
+HSR first boost 76,69,26,0.26,20.35
+HSR first boost 76,70,25,0.25,20.6
+HSR first boost 76,71,23,0.23,20.83
+HSR first boost 76,72,28,0.28,21.11
+HSR first boost 76,73,29,0.29,21.4
+HSR first boost 76,74,39,0.39,21.79
+HSR first boost 76,75,31,0.31,22.1
+HSR first boost 76,76,208,2.08,24.18
+HSR first boost 76,77,359,3.59,27.77
+HSR first boost 76,78,498,4.98,32.75
+HSR first boost 76,79,556,5.56,38.31
+HSR first boost 76,80,501,5.01,43.32
+HSR first boost 76,81,430,4.3,47.62
+HSR first boost 76,82,363,3.63,51.25
+HSR first boost 76,83,239,2.39,53.64
+HSR first boost 76,84,166,1.66,55.3
+HSR first boost 76,85,106,1.06,56.36
+HSR first boost 76,86,89,0.89,57.25
+HSR first boost 76,87,59,0.59,57.84
+HSR first boost 76,88,50,0.5,58.34
+HSR first boost 76,89,42,0.42,58.76
+HSR first boost 76,90,45,0.45,59.21
+HSR first boost 76,91,45,0.45,59.66
+HSR first boost 76,92,45,0.45,60.11
+HSR first boost 76,93,37,0.37,60.48
+HSR first boost 76,94,44,0.44,60.92
+HSR first boost 76,95,31,0.31,61.23
+HSR first boost 76,96,36,0.36,61.59
+HSR first boost 76,97,36,0.36,61.95
+HSR first boost 76,98,44,0.44,62.39
+HSR first boost 76,99,50,0.5,62.89
+HSR first boost 76,100,38,0.38,63.27
+HSR first boost 76,101,36,0.36,63.63
+HSR first boost 76,102,31,0.31,63.94
+HSR first boost 76,103,42,0.42,64.36
+HSR first boost 76,104,35,0.35,64.71
+HSR first boost 76,105,36,0.36,65.07
+HSR first boost 76,106,36,0.36,65.43
+HSR first boost 76,107,38,0.38,65.81
+HSR first boost 76,108,39,0.39,66.2
+HSR first boost 76,109,47,0.47,66.67
+HSR first boost 76,110,44,0.44,67.11
+HSR first boost 76,111,33,0.33,67.44
+HSR first boost 76,112,38,0.38,67.82
+HSR first boost 76,113,36,0.36,68.18
+HSR first boost 76,114,37,0.37,68.55
+HSR first boost 76,115,34,0.34,68.89
+HSR first boost 76,116,33,0.33,69.22
+HSR first boost 76,117,31,0.31,69.53
+HSR first boost 76,118,36,0.36,69.89
+HSR first boost 76,119,27,0.27,70.16
+HSR first boost 76,120,29,0.29,70.45
+HSR first boost 76,121,37,0.37,70.82
+HSR first boost 76,122,28,0.28,71.1
+HSR first boost 76,123,37,0.37,71.47
+HSR first boost 76,124,28,0.28,71.75
+HSR first boost 76,125,28,0.28,72.03
+HSR first boost 76,126,36,0.36,72.39
+HSR first boost 76,127,40,0.4,72.79
+HSR first boost 76,128,28,0.28,73.07
+HSR first boost 76,129,42,0.42,73.49
+HSR first boost 76,130,31,0.31,73.8
+HSR first boost 76,131,21,0.21,74.01
+HSR first boost 76,132,29,0.29,74.3
+HSR first boost 76,133,24,0.24,74.54
+HSR first boost 76,134,21,0.21,74.75
+HSR first boost 76,135,31,0.31,75.06
+HSR first boost 76,136,31,0.31,75.37
+HSR first boost 76,137,26,0.26,75.63
+HSR first boost 76,138,26,0.26,75.89
+HSR first boost 76,139,30,0.3,76.19
+HSR first boost 76,140,26,0.26,76.45
+HSR first boost 76,141,26,0.26,76.71
+HSR first boost 76,142,31,0.31,77.02
+HSR first boost 76,143,35,0.35,77.37
+HSR first boost 76,144,31,0.31,77.68
+HSR first boost 76,145,28,0.28,77.96
+HSR first boost 76,146,30,0.3,78.26
+HSR first boost 76,147,25,0.25,78.51
+HSR first boost 76,148,37,0.37,78.88
+HSR first boost 76,149,30,0.3,79.18
+HSR first boost 76,150,34,0.34,79.52
+HSR first boost 76,151,27,0.27,79.79
+HSR first boost 76,152,32,0.32,80.11
+HSR first boost 76,153,53,0.53,80.64
+HSR first boost 76,154,84,0.84,81.48
+HSR first boost 76,155,129,1.29,82.77
+HSR first boost 76,156,157,1.57,84.34
+HSR first boost 76,157,205,2.05,86.39
+HSR first boost 76,158,233,2.33,88.72
+HSR first boost 76,159,218,2.18,90.9
+HSR first boost 76,160,197,1.97,92.87
+HSR first boost 76,161,190,1.9,94.77
+HSR first boost 76,162,163,1.63,96.4
+HSR first boost 76,163,129,1.29,97.69
+HSR first boost 76,164,94,0.94,98.63
+HSR first boost 76,165,68,0.68,99.31
+HSR first boost 76,166,30,0.3,99.61
+HSR first boost 76,167,19,0.19,99.8
+HSR first boost 76,168,12,0.12,99.92
+HSR first boost 76,169,5,0.05,99.97
+HSR first boost 76,170,2,0.02,99.99
+HSR first boost 76,174,1,0.01,100.0
+HSR 56.25% featured,1,28,0.28,0.28
+HSR 56.25% featured,2,28,0.28,0.56
+HSR 56.25% featured,3,44,0.44,1.0
+HSR 56.25% featured,4,38,0.38,1.38
+HSR 56.25% featured,5,34,0.34,1.72
+HSR 56.25% featured,6,42,0.42,2.14
+HSR 56.25% featured,7,41,0.41,2.55
+HSR 56.25% featured,8,36,0.36,2.91
+HSR 56.25% featured,9,38,0.38,3.29
+HSR 56.25% featured,10,26,0.26,3.55
+HSR 56.25% featured,11,26,0.26,3.81
+HSR 56.25% featured,12,31,0.31,4.12
+HSR 56.25% featured,13,37,0.37,4.49
+HSR 56.25% featured,14,30,0.3,4.79
+HSR 56.25% featured,15,31,0.31,5.1
+HSR 56.25% featured,16,34,0.34,5.44
+HSR 56.25% featured,17,31,0.31,5.75
+HSR 56.25% featured,18,37,0.37,6.12
+HSR 56.25% featured,19,30,0.3,6.42
+HSR 56.25% featured,20,33,0.33,6.75
+HSR 56.25% featured,21,34,0.34,7.09
+HSR 56.25% featured,22,27,0.27,7.36
+HSR 56.25% featured,23,38,0.38,7.74
+HSR 56.25% featured,24,34,0.34,8.08
+HSR 56.25% featured,25,32,0.32,8.4
+HSR 56.25% featured,26,32,0.32,8.72
+HSR 56.25% featured,27,27,0.27,8.99
+HSR 56.25% featured,28,40,0.4,9.39
+HSR 56.25% featured,29,39,0.39,9.78
+HSR 56.25% featured,30,25,0.25,10.03
+HSR 56.25% featured,31,30,0.3,10.33
+HSR 56.25% featured,32,32,0.32,10.65
+HSR 56.25% featured,33,32,0.32,10.97
+HSR 56.25% featured,34,31,0.31,11.28
+HSR 56.25% featured,35,32,0.32,11.6
+HSR 56.25% featured,36,40,0.4,12.0
+HSR 56.25% featured,37,20,0.2,12.2
+HSR 56.25% featured,38,35,0.35,12.55
+HSR 56.25% featured,39,35,0.35,12.9
+HSR 56.25% featured,40,37,0.37,13.27
+HSR 56.25% featured,41,19,0.19,13.46
+HSR 56.25% featured,42,25,0.25,13.71
+HSR 56.25% featured,43,31,0.31,14.02
+HSR 56.25% featured,44,32,0.32,14.34
+HSR 56.25% featured,45,33,0.33,14.67
+HSR 56.25% featured,46,32,0.32,14.99
+HSR 56.25% featured,47,37,0.37,15.36
+HSR 56.25% featured,48,35,0.35,15.71
+HSR 56.25% featured,49,33,0.33,16.04
+HSR 56.25% featured,50,37,0.37,16.41
+HSR 56.25% featured,51,34,0.34,16.75
+HSR 56.25% featured,52,32,0.32,17.07
+HSR 56.25% featured,53,41,0.41,17.48
+HSR 56.25% featured,54,35,0.35,17.83
+HSR 56.25% featured,55,39,0.39,18.22
+HSR 56.25% featured,56,32,0.32,18.54
+HSR 56.25% featured,57,33,0.33,18.87
+HSR 56.25% featured,58,26,0.26,19.13
+HSR 56.25% featured,59,42,0.42,19.55
+HSR 56.25% featured,60,40,0.4,19.95
+HSR 56.25% featured,61,23,0.23,20.18
+HSR 56.25% featured,62,36,0.36,20.54
+HSR 56.25% featured,63,21,0.21,20.75
+HSR 56.25% featured,64,31,0.31,21.06
+HSR 56.25% featured,65,18,0.18,21.24
+HSR 56.25% featured,66,31,0.31,21.55
+HSR 56.25% featured,67,22,0.22,21.77
+HSR 56.25% featured,68,28,0.28,22.05
+HSR 56.25% featured,69,21,0.21,22.26
+HSR 56.25% featured,70,21,0.21,22.47
+HSR 56.25% featured,71,29,0.29,22.76
+HSR 56.25% featured,72,30,0.3,23.06
+HSR 56.25% featured,73,31,0.31,23.37
+HSR 56.25% featured,74,25,0.25,23.62
+HSR 56.25% featured,75,28,0.28,23.9
+HSR 56.25% featured,76,30,0.3,24.2
+HSR 56.25% featured,77,28,0.28,24.48
+HSR 56.25% featured,78,26,0.26,24.74
+HSR 56.25% featured,79,31,0.31,25.05
+HSR 56.25% featured,80,30,0.3,25.35
+HSR 56.25% featured,81,20,0.2,25.55
+HSR 56.25% featured,82,25,0.25,25.8
+HSR 56.25% featured,83,21,0.21,26.01
+HSR 56.25% featured,84,31,0.31,26.32
+HSR 56.25% featured,85,29,0.29,26.61
+HSR 56.25% featured,86,20,0.2,26.81
+HSR 56.25% featured,87,27,0.27,27.08
+HSR 56.25% featured,88,28,0.28,27.36
+HSR 56.25% featured,89,38,0.38,27.74
+HSR 56.25% featured,90,3323,33.23,60.97
+HSR 56.25% featured,91,32,0.32,61.29
+HSR 56.25% featured,92,35,0.35,61.64
+HSR 56.25% featured,93,40,0.4,62.04
+HSR 56.25% featured,94,42,0.42,62.46
+HSR 56.25% featured,95,37,0.37,62.83
+HSR 56.25% featured,96,32,0.32,63.15
+HSR 56.25% featured,97,38,0.38,63.53
+HSR 56.25% featured,98,30,0.3,63.83
+HSR 56.25% featured,99,24,0.24,64.07
+HSR 56.25% featured,100,29,0.29,64.36
+HSR 56.25% featured,101,34,0.34,64.7
+HSR 56.25% featured,102,30,0.3,65.0
+HSR 56.25% featured,103,38,0.38,65.38
+HSR 56.25% featured,104,29,0.29,65.67
+HSR 56.25% featured,105,32,0.32,65.99
+HSR 56.25% featured,106,31,0.31,66.3
+HSR 56.25% featured,107,30,0.3,66.6
+HSR 56.25% featured,108,40,0.4,67.0
+HSR 56.25% featured,109,34,0.34,67.34
+HSR 56.25% featured,110,34,0.34,67.68
+HSR 56.25% featured,111,41,0.41,68.09
+HSR 56.25% featured,112,34,0.34,68.43
+HSR 56.25% featured,113,33,0.33,68.76
+HSR 56.25% featured,114,33,0.33,69.09
+HSR 56.25% featured,115,29,0.29,69.38
+HSR 56.25% featured,116,30,0.3,69.68
+HSR 56.25% featured,117,30,0.3,69.98
+HSR 56.25% featured,118,34,0.34,70.32
+HSR 56.25% featured,119,27,0.27,70.59
+HSR 56.25% featured,120,29,0.29,70.88
+HSR 56.25% featured,121,31,0.31,71.19
+HSR 56.25% featured,122,32,0.32,71.51
+HSR 56.25% featured,123,34,0.34,71.85
+HSR 56.25% featured,124,34,0.34,72.19
+HSR 56.25% featured,125,25,0.25,72.44
+HSR 56.25% featured,126,26,0.26,72.7
+HSR 56.25% featured,127,32,0.32,73.02
+HSR 56.25% featured,128,37,0.37,73.39
+HSR 56.25% featured,129,29,0.29,73.68
+HSR 56.25% featured,130,44,0.44,74.12
+HSR 56.25% featured,131,41,0.41,74.53
+HSR 56.25% featured,132,41,0.41,74.94
+HSR 56.25% featured,133,29,0.29,75.23
+HSR 56.25% featured,134,28,0.28,75.51
+HSR 56.25% featured,135,25,0.25,75.76
+HSR 56.25% featured,136,16,0.16,75.92
+HSR 56.25% featured,137,23,0.23,76.15
+HSR 56.25% featured,138,26,0.26,76.41
+HSR 56.25% featured,139,29,0.29,76.7
+HSR 56.25% featured,140,23,0.23,76.93
+HSR 56.25% featured,141,25,0.25,77.18
+HSR 56.25% featured,142,22,0.22,77.4
+HSR 56.25% featured,143,26,0.26,77.66
+HSR 56.25% featured,144,22,0.22,77.88
+HSR 56.25% featured,145,23,0.23,78.11
+HSR 56.25% featured,146,27,0.27,78.38
+HSR 56.25% featured,147,26,0.26,78.64
+HSR 56.25% featured,148,24,0.24,78.88
+HSR 56.25% featured,149,24,0.24,79.12
+HSR 56.25% featured,150,16,0.16,79.28
+HSR 56.25% featured,151,17,0.17,79.45
+HSR 56.25% featured,152,21,0.21,79.66
+HSR 56.25% featured,153,21,0.21,79.87
+HSR 56.25% featured,154,28,0.28,80.15
+HSR 56.25% featured,155,19,0.19,80.34
+HSR 56.25% featured,156,23,0.23,80.57
+HSR 56.25% featured,157,18,0.18,80.75
+HSR 56.25% featured,158,25,0.25,81.0
+HSR 56.25% featured,159,18,0.18,81.18
+HSR 56.25% featured,160,22,0.22,81.4
+HSR 56.25% featured,161,26,0.26,81.66
+HSR 56.25% featured,162,16,0.16,81.82
+HSR 56.25% featured,163,19,0.19,82.01
+HSR 56.25% featured,164,20,0.2,82.21
+HSR 56.25% featured,165,14,0.14,82.35
+HSR 56.25% featured,166,28,0.28,82.63
+HSR 56.25% featured,167,23,0.23,82.86
+HSR 56.25% featured,168,20,0.2,83.06
+HSR 56.25% featured,169,31,0.31,83.37
+HSR 56.25% featured,170,19,0.19,83.56
+HSR 56.25% featured,171,22,0.22,83.78
+HSR 56.25% featured,172,17,0.17,83.95
+HSR 56.25% featured,173,18,0.18,84.13
+HSR 56.25% featured,174,14,0.14,84.27
+HSR 56.25% featured,175,18,0.18,84.45
+HSR 56.25% featured,176,13,0.13,84.58
+HSR 56.25% featured,177,21,0.21,84.79
+HSR 56.25% featured,178,15,0.15,84.94
+HSR 56.25% featured,179,15,0.15,85.09
+HSR 56.25% featured,180,1491,14.91,100.0
+Endfield,1,49,0.49,0.49
+Endfield,2,58,0.58,1.07
+Endfield,3,43,0.43,1.5
+Endfield,4,40,0.4,1.9
+Endfield,5,38,0.38,2.28
+Endfield,6,32,0.32,2.6
+Endfield,7,41,0.41,3.01
+Endfield,8,33,0.33,3.34
+Endfield,9,40,0.4,3.74
+Endfield,10,44,0.44,4.18
+Endfield,11,38,0.38,4.56
+Endfield,12,44,0.44,5.0
+Endfield,13,36,0.36,5.36
+Endfield,14,46,0.46,5.82
+Endfield,15,32,0.32,6.14
+Endfield,16,43,0.43,6.57
+Endfield,17,43,0.43,7.0
+Endfield,18,41,0.41,7.41
+Endfield,19,29,0.29,7.7
+Endfield,20,40,0.4,8.1
+Endfield,21,39,0.39,8.49
+Endfield,22,35,0.35,8.84
+Endfield,23,39,0.39,9.23
+Endfield,24,42,0.42,9.65
+Endfield,25,33,0.33,9.98
+Endfield,26,38,0.38,10.36
+Endfield,27,40,0.4,10.76
+Endfield,28,47,0.47,11.23
+Endfield,29,32,0.32,11.55
+Endfield,30,367,3.67,15.22
+Endfield,31,27,0.27,15.49
+Endfield,32,31,0.31,15.8
+Endfield,33,37,0.37,16.17
+Endfield,34,25,0.25,16.42
+Endfield,35,36,0.36,16.78
+Endfield,36,33,0.33,17.11
+Endfield,37,32,0.32,17.43
+Endfield,38,37,0.37,17.8
+Endfield,39,31,0.31,18.11
+Endfield,40,35,0.35,18.46
+Endfield,41,36,0.36,18.82
+Endfield,42,33,0.33,19.15
+Endfield,43,32,0.32,19.47
+Endfield,44,33,0.33,19.8
+Endfield,45,25,0.25,20.05
+Endfield,46,32,0.32,20.37
+Endfield,47,32,0.32,20.69
+Endfield,48,43,0.43,21.12
+Endfield,49,38,0.38,21.5
+Endfield,50,31,0.31,21.81
+Endfield,51,32,0.32,22.13
+Endfield,52,25,0.25,22.38
+Endfield,53,34,0.34,22.72
+Endfield,54,44,0.44,23.16
+Endfield,55,32,0.32,23.48
+Endfield,56,29,0.29,23.77
+Endfield,57,38,0.38,24.15
+Endfield,58,27,0.27,24.42
+Endfield,59,31,0.31,24.73
+Endfield,60,343,3.43,28.16
+Endfield,61,27,0.27,28.43
+Endfield,62,30,0.3,28.73
+Endfield,63,36,0.36,29.09
+Endfield,64,25,0.25,29.34
+Endfield,65,32,0.32,29.66
+Endfield,66,24,0.24,29.9
+Endfield,67,195,1.95,31.85
+Endfield,68,280,2.8,34.65
+Endfield,69,361,3.61,38.26
+Endfield,70,414,4.14,42.4
+Endfield,71,413,4.13,46.53
+Endfield,72,369,3.69,50.22
+Endfield,73,290,2.9,53.12
+Endfield,74,230,2.3,55.42
+Endfield,75,160,1.6,57.02
+Endfield,76,96,0.96,57.98
+Endfield,77,76,0.76,58.74
+Endfield,78,50,0.5,59.24
+Endfield,79,35,0.35,59.59
+Endfield,80,29,0.29,59.88
+Endfield,81,34,0.34,60.22
+Endfield,82,35,0.35,60.57
+Endfield,83,32,0.32,60.89
+Endfield,84,27,0.27,61.16
+Endfield,85,24,0.24,61.4
+Endfield,86,28,0.28,61.68
+Endfield,87,28,0.28,61.96
+Endfield,88,21,0.21,62.17
+Endfield,89,19,0.19,62.36
+Endfield,90,26,0.26,62.62
+Endfield,91,26,0.26,62.88
+Endfield,92,34,0.34,63.22
+Endfield,93,19,0.19,63.41
+Endfield,94,21,0.21,63.62
+Endfield,95,16,0.16,63.78
+Endfield,96,26,0.26,64.04
+Endfield,97,24,0.24,64.28
+Endfield,98,21,0.21,64.49
+Endfield,99,19,0.19,64.68
+Endfield,100,30,0.3,64.98
+Endfield,101,20,0.2,65.18
+Endfield,102,17,0.17,65.35
+Endfield,103,13,0.13,65.48
+Endfield,104,29,0.29,65.77
+Endfield,105,21,0.21,65.98
+Endfield,106,30,0.3,66.28
+Endfield,107,14,0.14,66.42
+Endfield,108,28,0.28,66.7
+Endfield,109,21,0.21,66.91
+Endfield,110,27,0.27,67.18
+Endfield,111,15,0.15,67.33
+Endfield,112,15,0.15,67.48
+Endfield,113,26,0.26,67.74
+Endfield,114,21,0.21,67.95
+Endfield,115,20,0.2,68.15
+Endfield,116,13,0.13,68.28
+Endfield,117,25,0.25,68.53
+Endfield,118,28,0.28,68.81
+Endfield,119,21,0.21,69.02
+Endfield,120,3098,30.98,100.0
+Endfield first boost 66,1,50,0.5,0.5
+Endfield first boost 66,2,59,0.59,1.09
+Endfield first boost 66,3,38,0.38,1.47
+Endfield first boost 66,4,48,0.48,1.95
+Endfield first boost 66,5,25,0.25,2.2
+Endfield first boost 66,6,37,0.37,2.57
+Endfield first boost 66,7,27,0.27,2.84
+Endfield first boost 66,8,34,0.34,3.18
+Endfield first boost 66,9,47,0.47,3.65
+Endfield first boost 66,10,30,0.3,3.95
+Endfield first boost 66,11,41,0.41,4.36
+Endfield first boost 66,12,50,0.5,4.86
+Endfield first boost 66,13,42,0.42,5.28
+Endfield first boost 66,14,41,0.41,5.69
+Endfield first boost 66,15,35,0.35,6.04
+Endfield first boost 66,16,40,0.4,6.44
+Endfield first boost 66,17,49,0.49,6.93
+Endfield first boost 66,18,51,0.51,7.44
+Endfield first boost 66,19,40,0.4,7.84
+Endfield first boost 66,20,47,0.47,8.31
+Endfield first boost 66,21,42,0.42,8.73
+Endfield first boost 66,22,49,0.49,9.22
+Endfield first boost 66,23,47,0.47,9.69
+Endfield first boost 66,24,29,0.29,9.98
+Endfield first boost 66,25,36,0.36,10.34
+Endfield first boost 66,26,25,0.25,10.59
+Endfield first boost 66,27,33,0.33,10.92
+Endfield first boost 66,28,36,0.36,11.28
+Endfield first boost 66,29,25,0.25,11.53
+Endfield first boost 66,30,432,4.32,15.85
+Endfield first boost 66,31,32,0.32,16.17
+Endfield first boost 66,32,30,0.3,16.47
+Endfield first boost 66,33,35,0.35,16.82
+Endfield first boost 66,34,34,0.34,17.16
+Endfield first boost 66,35,39,0.39,17.55
+Endfield first boost 66,36,32,0.32,17.87
+Endfield first boost 66,37,37,0.37,18.24
+Endfield first boost 66,38,34,0.34,18.58
+Endfield first boost 66,39,28,0.28,18.86
+Endfield first boost 66,40,33,0.33,19.19
+Endfield first boost 66,41,32,0.32,19.51
+Endfield first boost 66,42,41,0.41,19.92
+Endfield first boost 66,43,31,0.31,20.23
+Endfield first boost 66,44,23,0.23,20.46
+Endfield first boost 66,45,22,0.22,20.68
+Endfield first boost 66,46,35,0.35,21.03
+Endfield first boost 66,47,29,0.29,21.32
+Endfield first boost 66,48,24,0.24,21.56
+Endfield first boost 66,49,22,0.22,21.78
+Endfield first boost 66,50,38,0.38,22.16
+Endfield first boost 66,51,28,0.28,22.44
+Endfield first boost 66,52,39,0.39,22.83
+Endfield first boost 66,53,38,0.38,23.21
+Endfield first boost 66,54,25,0.25,23.46
+Endfield first boost 66,55,31,0.31,23.77
+Endfield first boost 66,56,30,0.3,24.07
+Endfield first boost 66,57,36,0.36,24.43
+Endfield first boost 66,58,38,0.38,24.81
+Endfield first boost 66,59,29,0.29,25.1
+Endfield first boost 66,60,353,3.53,28.63
+Endfield first boost 66,61,32,0.32,28.95
+Endfield first boost 66,62,25,0.25,29.2
+Endfield first boost 66,63,22,0.22,29.42
+Endfield first boost 66,64,26,0.26,29.68
+Endfield first boost 66,65,31,0.31,29.99
+Endfield first boost 66,66,179,1.79,31.78
+Endfield first boost 66,67,274,2.74,34.52
+Endfield first boost 66,68,365,3.65,38.17
+Endfield first boost 66,69,423,4.23,42.4
+Endfield first boost 66,70,419,4.19,46.59
+Endfield first boost 66,71,354,3.54,50.13
+Endfield first boost 66,72,285,2.85,52.98
+Endfield first boost 66,73,212,2.12,55.1
+Endfield first boost 66,74,161,1.61,56.71
+Endfield first boost 66,75,109,1.09,57.8
+Endfield first boost 66,76,65,0.65,58.45
+Endfield first boost 66,77,39,0.39,58.84
+Endfield first boost 66,78,33,0.33,59.17
+Endfield first boost 66,79,31,0.31,59.48
+Endfield first boost 66,80,24,0.24,59.72
+Endfield first boost 66,81,19,0.19,59.91
+Endfield first boost 66,82,28,0.28,60.19
+Endfield first boost 66,83,24,0.24,60.43
+Endfield first boost 66,84,26,0.26,60.69
+Endfield first boost 66,85,24,0.24,60.93
+Endfield first boost 66,86,30,0.3,61.23
+Endfield first boost 66,87,23,0.23,61.46
+Endfield first boost 66,88,18,0.18,61.64
+Endfield first boost 66,89,22,0.22,61.86
+Endfield first boost 66,90,19,0.19,62.05
+Endfield first boost 66,91,27,0.27,62.32
+Endfield first boost 66,92,29,0.29,62.61
+Endfield first boost 66,93,30,0.3,62.91
+Endfield first boost 66,94,17,0.17,63.08
+Endfield first boost 66,95,30,0.3,63.38
+Endfield first boost 66,96,32,0.32,63.7
+Endfield first boost 66,97,22,0.22,63.92
+Endfield first boost 66,98,22,0.22,64.14
+Endfield first boost 66,99,24,0.24,64.38
+Endfield first boost 66,100,20,0.2,64.58
+Endfield first boost 66,101,25,0.25,64.83
+Endfield first boost 66,102,21,0.21,65.04
+Endfield first boost 66,103,27,0.27,65.31
+Endfield first boost 66,104,20,0.2,65.51
+Endfield first boost 66,105,29,0.29,65.8
+Endfield first boost 66,106,24,0.24,66.04
+Endfield first boost 66,107,28,0.28,66.32
+Endfield first boost 66,108,20,0.2,66.52
+Endfield first boost 66,109,28,0.28,66.8
+Endfield first boost 66,110,24,0.24,67.04
+Endfield first boost 66,111,19,0.19,67.23
+Endfield first boost 66,112,21,0.21,67.44
+Endfield first boost 66,113,19,0.19,67.63
+Endfield first boost 66,114,13,0.13,67.76
+Endfield first boost 66,115,23,0.23,67.99
+Endfield first boost 66,116,15,0.15,68.14
+Endfield first boost 66,117,25,0.25,68.39
+Endfield first boost 66,118,21,0.21,68.6
+Endfield first boost 66,119,18,0.18,68.78
+Endfield first boost 66,120,3122,31.22,100.0
+Endfield 55.6% featured,1,41,0.41,0.41
+Endfield 55.6% featured,2,54,0.54,0.95
+Endfield 55.6% featured,3,35,0.35,1.3
+Endfield 55.6% featured,4,48,0.48,1.78
+Endfield 55.6% featured,5,42,0.42,2.2
+Endfield 55.6% featured,6,45,0.45,2.65
+Endfield 55.6% featured,7,46,0.46,3.11
+Endfield 55.6% featured,8,30,0.3,3.41
+Endfield 55.6% featured,9,49,0.49,3.9
+Endfield 55.6% featured,10,43,0.43,4.33
+Endfield 55.6% featured,11,49,0.49,4.82
+Endfield 55.6% featured,12,40,0.4,5.22
+Endfield 55.6% featured,13,48,0.48,5.7
+Endfield 55.6% featured,14,40,0.4,6.1
+Endfield 55.6% featured,15,32,0.32,6.42
+Endfield 55.6% featured,16,39,0.39,6.81
+Endfield 55.6% featured,17,44,0.44,7.25
+Endfield 55.6% featured,18,39,0.39,7.64
+Endfield 55.6% featured,19,37,0.37,8.01
+Endfield 55.6% featured,20,45,0.45,8.46
+Endfield 55.6% featured,21,37,0.37,8.83
+Endfield 55.6% featured,22,29,0.29,9.12
+Endfield 55.6% featured,23,24,0.24,9.36
+Endfield 55.6% featured,24,39,0.39,9.75
+Endfield 55.6% featured,25,49,0.49,10.24
+Endfield 55.6% featured,26,30,0.3,10.54
+Endfield 55.6% featured,27,32,0.32,10.86
+Endfield 55.6% featured,28,44,0.44,11.3
+Endfield 55.6% featured,29,50,0.5,11.8
+Endfield 55.6% featured,30,440,4.4,16.2
+Endfield 55.6% featured,31,41,0.41,16.61
+Endfield 55.6% featured,32,32,0.32,16.93
+Endfield 55.6% featured,33,45,0.45,17.38
+Endfield 55.6% featured,34,53,0.53,17.91
+Endfield 55.6% featured,35,38,0.38,18.29
+Endfield 55.6% featured,36,41,0.41,18.7
+Endfield 55.6% featured,37,23,0.23,18.93
+Endfield 55.6% featured,38,34,0.34,19.27
+Endfield 55.6% featured,39,31,0.31,19.58
+Endfield 55.6% featured,40,40,0.4,19.98
+Endfield 55.6% featured,41,28,0.28,20.26
+Endfield 55.6% featured,42,36,0.36,20.62
+Endfield 55.6% featured,43,38,0.38,21.0
+Endfield 55.6% featured,44,37,0.37,21.37
+Endfield 55.6% featured,45,33,0.33,21.7
+Endfield 55.6% featured,46,36,0.36,22.06
+Endfield 55.6% featured,47,34,0.34,22.4
+Endfield 55.6% featured,48,21,0.21,22.61
+Endfield 55.6% featured,49,33,0.33,22.94
+Endfield 55.6% featured,50,34,0.34,23.28
+Endfield 55.6% featured,51,23,0.23,23.51
+Endfield 55.6% featured,52,27,0.27,23.78
+Endfield 55.6% featured,53,32,0.32,24.1
+Endfield 55.6% featured,54,34,0.34,24.44
+Endfield 55.6% featured,55,33,0.33,24.77
+Endfield 55.6% featured,56,24,0.24,25.01
+Endfield 55.6% featured,57,34,0.34,25.35
+Endfield 55.6% featured,58,39,0.39,25.74
+Endfield 55.6% featured,59,33,0.33,26.07
+Endfield 55.6% featured,60,365,3.65,29.72
+Endfield 55.6% featured,61,31,0.31,30.03
+Endfield 55.6% featured,62,40,0.4,30.43
+Endfield 55.6% featured,63,36,0.36,30.79
+Endfield 55.6% featured,64,26,0.26,31.05
+Endfield 55.6% featured,65,22,0.22,31.27
+Endfield 55.6% featured,66,24,0.24,31.51
+Endfield 55.6% featured,67,200,2.0,33.51
+Endfield 55.6% featured,68,316,3.16,36.67
+Endfield 55.6% featured,69,422,4.22,40.89
+Endfield 55.6% featured,70,454,4.54,45.43
+Endfield 55.6% featured,71,446,4.46,49.89
+Endfield 55.6% featured,72,426,4.26,54.15
+Endfield 55.6% featured,73,304,3.04,57.19
+Endfield 55.6% featured,74,257,2.57,59.76
+Endfield 55.6% featured,75,180,1.8,61.56
+Endfield 55.6% featured,76,138,1.38,62.94
+Endfield 55.6% featured,77,58,0.58,63.52
+Endfield 55.6% featured,78,38,0.38,63.9
+Endfield 55.6% featured,79,42,0.42,64.32
+Endfield 55.6% featured,80,33,0.33,64.65
+Endfield 55.6% featured,81,29,0.29,64.94
+Endfield 55.6% featured,82,31,0.31,65.25
+Endfield 55.6% featured,83,27,0.27,65.52
+Endfield 55.6% featured,84,31,0.31,65.83
+Endfield 55.6% featured,85,21,0.21,66.04
+Endfield 55.6% featured,86,24,0.24,66.28
+Endfield 55.6% featured,87,24,0.24,66.52
+Endfield 55.6% featured,88,26,0.26,66.78
+Endfield 55.6% featured,89,31,0.31,67.09
+Endfield 55.6% featured,90,24,0.24,67.33
+Endfield 55.6% featured,91,28,0.28,67.61
+Endfield 55.6% featured,92,16,0.16,67.77
+Endfield 55.6% featured,93,29,0.29,68.06
+Endfield 55.6% featured,94,22,0.22,68.28
+Endfield 55.6% featured,95,25,0.25,68.53
+Endfield 55.6% featured,96,23,0.23,68.76
+Endfield 55.6% featured,97,24,0.24,69.0
+Endfield 55.6% featured,98,27,0.27,69.27
+Endfield 55.6% featured,99,25,0.25,69.52
+Endfield 55.6% featured,100,19,0.19,69.71
+Endfield 55.6% featured,101,24,0.24,69.95
+Endfield 55.6% featured,102,21,0.21,70.16
+Endfield 55.6% featured,103,21,0.21,70.37
+Endfield 55.6% featured,104,28,0.28,70.65
+Endfield 55.6% featured,105,26,0.26,70.91
+Endfield 55.6% featured,106,23,0.23,71.14
+Endfield 55.6% featured,107,29,0.29,71.43
+Endfield 55.6% featured,108,28,0.28,71.71
+Endfield 55.6% featured,109,17,0.17,71.88
+Endfield 55.6% featured,110,14,0.14,72.02
+Endfield 55.6% featured,111,24,0.24,72.26
+Endfield 55.6% featured,112,25,0.25,72.51
+Endfield 55.6% featured,113,25,0.25,72.76
+Endfield 55.6% featured,114,17,0.17,72.93
+Endfield 55.6% featured,115,17,0.17,73.1
+Endfield 55.6% featured,116,22,0.22,73.32
+Endfield 55.6% featured,117,12,0.12,73.44
+Endfield 55.6% featured,118,25,0.25,73.69
+Endfield 55.6% featured,119,15,0.15,73.84
+Endfield 55.6% featured,120,2616,26.16,100.0
