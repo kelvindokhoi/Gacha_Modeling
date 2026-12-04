@@ -14,9 +14,9 @@ HSR_params = {
     "featured_prob" : 50/100,
     "number_of_other_high_quality_char" : 7,
     "pull_budget" : {
-        "F2P" : 90,
-        "Monthly Pass" : 110
-        }, #random number, change later with monthly data
+        "F2P" : 100,
+        "Monthly Pass" : 125
+        }, #source: https://uu-top.com/en/blog/honkai-star-rail-4-6-pull-count 
     "bonus_pull": None,
     "guarantee_after_loss": True,
     "first_featured_guarantee": None,
@@ -29,9 +29,9 @@ AE_params = {
     "featured_prob" : 50/100,
     "number_of_other_high_quality_char" : 8,
     "pull_budget" : {
-        "F2P" : 90,
-        "Monthly Pass" : 110
-        }, #random number, change later with monthly data
+        "F2P" : 21,
+        "Monthly Pass" : 31
+        }, #source: https://www.playerauctions.com/arknights-endfield-guide/tips-guides/pity-system-guide-is-it-f2p-friendly/
     "bonus_pull": {
         "milestone": [30,60,*[240*(i+1) for i in range(10)]],
         "extra": [10,10,*["char"]*10],
