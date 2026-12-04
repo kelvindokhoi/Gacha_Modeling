@@ -1,0 +1,16 @@
+{
+  "title": "HSR intended (no soft pity)",
+  "states": ["N_base", "N_hard", "G_base", "G_hard"],
+  "initial": "N_base",
+  "transitions": [
+    {"from": "N_base", "to": "N_base", "label": "no drop, or drop and won 50/50"},
+    {"from": "N_base", "to": "N_hard", "label": "no drop, reaches hard pity"},
+    {"from": "N_base", "to": "G_base", "label": "drop, lost 50/50"},
+    {"from": "N_hard", "to": "N_base", "label": "forced drop, won 50/50"},
+    {"from": "N_hard", "to": "G_base", "label": "forced drop, lost 50/50"},
+    {"from": "G_base", "to": "G_base", "label": "no drop"},
+    {"from": "G_base", "to": "G_hard", "label": "no drop, reaches hard pity"},
+    {"from": "G_base", "to": "N_base", "label": "drop, guaranteed featured"},
+    {"from": "G_hard", "to": "N_base", "label": "forced drop, guaranteed featured"}
+  ]
+}

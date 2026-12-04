@@ -1,0 +1,13 @@
+{
+  "title": "Endfield intended",
+  "states": ["N_base", "N_soft", "N_hard"],
+  "initial": "N_base",
+  "transitions": [
+    {"from": "N_base", "to": "N_base", "label": "no drop, or any drop"},
+    {"from": "N_base", "to": "N_soft", "label": "no drop, enters soft pity"},
+    {"from": "N_soft", "to": "N_soft", "label": "no drop"},
+    {"from": "N_soft", "to": "N_hard", "label": "no drop, reaches hard pity"},
+    {"from": "N_soft", "to": "N_base", "label": "any drop"},
+    {"from": "N_hard", "to": "N_base", "label": "forced drop"}
+  ]
+}
