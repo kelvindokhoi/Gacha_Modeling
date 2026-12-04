@@ -1,0 +1,20 @@
+{
+  "configured_banners": 302,
+  "downloaded_responses": 302,
+  "banners_with_stats": 302,
+  "group_counts": {
+    "other_banners": 152,
+    "character_banners": 150
+  },
+  "status_counts": {
+    "permanent": 2,
+    "completed": 292,
+    "active": 8
+  },
+  "completed_character_banners_pooled": 146,
+  "pooled_five_star_count": 16777012,
+  "pity_rows": 45687,
+  "daily_rows": 8864,
+  "download_errors": {},
+  "data_checks": []
+}

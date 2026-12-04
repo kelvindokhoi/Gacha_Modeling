@@ -1,0 +1,2428 @@
+{
+  "source": "https://starrailstation.com/api/v1/",
+  "responses": {
+    "1001": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/1001",
+      "retrieved_at_utc": "2026-12-04T15:37:27.492323+00:00",
+      "http_status": 200,
+      "sha256": "8958826081fda334b79c679b03be5b46c1939c1e718c1c49f9793799e8d02d2d",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_1001.json"
+    },
+    "2003": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2003",
+      "retrieved_at_utc": "2026-12-04T15:37:28.057057+00:00",
+      "http_status": 200,
+      "sha256": "b59f72c16d20f1c3679246878752d0b1e251f62897c460fd3733bd591b1c482a",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2003.json"
+    },
+    "2004": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2004",
+      "retrieved_at_utc": "2026-12-04T15:37:28.607556+00:00",
+      "http_status": 200,
+      "sha256": "bb77ee4b51a6669701a938df6d96b445303fd540211d6fff806d9736888b4560",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2004.json"
+    },
+    "2005": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2005",
+      "retrieved_at_utc": "2026-12-04T15:37:29.244925+00:00",
+      "http_status": 200,
+      "sha256": "8d9726ed0643c07df5964f9f754048b7a80e7a61271546cddaab40aaba450da8",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2005.json"
+    },
+    "2006": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2006",
+      "retrieved_at_utc": "2026-12-04T15:37:29.768238+00:00",
+      "http_status": 200,
+      "sha256": "730d302e0c9e4e5a8f270d4f4bd552cec8395dcddc90dc7f45373464c9bcc085",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2006.json"
+    },
+    "2007": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2007",
+      "retrieved_at_utc": "2026-12-04T15:37:30.283566+00:00",
+      "http_status": 200,
+      "sha256": "1f2564dc1d37bd63e113b3abb8d4d1d6974059fe444fa95db89ddba831200f0e",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2007.json"
+    },
+    "2008": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2008",
+      "retrieved_at_utc": "2026-12-04T15:37:30.789746+00:00",
+      "http_status": 200,
+      "sha256": "0467db88a9db3715ee29c48a9c3531833a33151f454f6aef784fe9abe6130f49",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2008.json"
+    },
+    "2009": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2009",
+      "retrieved_at_utc": "2026-12-04T15:37:31.318163+00:00",
+      "http_status": 200,
+      "sha256": "de414f0b299856e0fa66794b5714762238935f0696ddd6707036630cabd4dae1",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2009.json"
+    },
+    "2010": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2010",
+      "retrieved_at_utc": "2026-12-04T15:37:31.966001+00:00",
+      "http_status": 200,
+      "sha256": "ceb95663503013b9894ba86a144ef57799f84b754a3af32920a1fb276d2a7a1d",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2010.json"
+    },
+    "2011": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2011",
+      "retrieved_at_utc": "2026-12-04T15:37:32.460522+00:00",
+      "http_status": 200,
+      "sha256": "04d6f350f8bc365d60c9a1ebb9d237be6fed53e5397a0e88d157b767b704e05d",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2011.json"
+    },
+    "2012": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2012",
+      "retrieved_at_utc": "2026-12-04T15:37:32.979095+00:00",
+      "http_status": 200,
+      "sha256": "8ecd8fc0a41308df26b7234d9f8396bed8cec8b6e88e7a1b270c9ccf1698e41c",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2012.json"
+    },
+    "2013": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2013",
+      "retrieved_at_utc": "2026-12-04T15:37:33.479688+00:00",
+      "http_status": 200,
+      "sha256": "2983fce3e2684240f7f0f7a78d27e89c11b43023331d83e112a80fdfe206c594",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2013.json"
+    },
+    "2014": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2014",
+      "retrieved_at_utc": "2026-12-04T15:37:34.054727+00:00",
+      "http_status": 200,
+      "sha256": "c745ced133b10ef50023af7839ebd7f71f754990898ca9817c83da5693b7d7e8",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2014.json"
+    },
+    "2015": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2015",
+      "retrieved_at_utc": "2026-12-04T15:37:34.587789+00:00",
+      "http_status": 200,
+      "sha256": "88dc20bedf9ba11e1280a8ad3c3cea964e54b54bd1fd79aedab2d2da00158855",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2015.json"
+    },
+    "2016": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2016",
+      "retrieved_at_utc": "2026-12-04T15:37:35.076776+00:00",
+      "http_status": 200,
+      "sha256": "bcdbcdf64a6994ee6ea7f6a93c374c92e364af15aa74119c6690514af29e9462",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2016.json"
+    },
+    "2017": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2017",
+      "retrieved_at_utc": "2026-12-04T15:37:35.610882+00:00",
+      "http_status": 200,
+      "sha256": "88fa22821127be5706e509afd87eca29c4fef99d8ac3775b71cc011b3ab279f5",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2017.json"
+    },
+    "2018": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2018",
+      "retrieved_at_utc": "2026-12-04T15:37:36.156937+00:00",
+      "http_status": 200,
+      "sha256": "3fd246478348c8c152acc58425695bffd24dd3195c57cc9adb2ec7a1d81c0a3c",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2018.json"
+    },
+    "2019": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2019",
+      "retrieved_at_utc": "2026-12-04T15:37:36.701726+00:00",
+      "http_status": 200,
+      "sha256": "82d10d527c42b9a95b1dbbd9b168fad4487faedf6dcbafbd14d1fb55755e4b2a",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2019.json"
+    },
+    "2020": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2020",
+      "retrieved_at_utc": "2026-12-04T15:37:37.189764+00:00",
+      "http_status": 200,
+      "sha256": "42996ae3ec24174061d2b18aba831915066e7d30ba744f98031d246f917454f4",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2020.json"
+    },
+    "2021": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2021",
+      "retrieved_at_utc": "2026-12-04T15:37:37.700516+00:00",
+      "http_status": 200,
+      "sha256": "13ea2565e8af8dcf76987ae1e07b7e7670bc6c0e56a13c824f8a713b88c2f2c6",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2021.json"
+    },
+    "2022": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2022",
+      "retrieved_at_utc": "2026-12-04T15:37:38.204323+00:00",
+      "http_status": 200,
+      "sha256": "7d2dc7f93c12a6b86cfb95c49d88ef767e96f35a784cb7296198c2606738177e",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2022.json"
+    },
+    "2023": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2023",
+      "retrieved_at_utc": "2026-12-04T15:37:38.739635+00:00",
+      "http_status": 200,
+      "sha256": "815c4e0861dfca6589e07915f5565f0882da25dfd99b00def3cbb8ee6abde94c",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2023.json"
+    },
+    "2024": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2024",
+      "retrieved_at_utc": "2026-12-04T15:37:39.232550+00:00",
+      "http_status": 200,
+      "sha256": "3732cddbbd577130cb737838901ee840d4ec6e2a381e965b2f73aef4337f8049",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2024.json"
+    },
+    "2025": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2025",
+      "retrieved_at_utc": "2026-12-04T15:37:39.728984+00:00",
+      "http_status": 200,
+      "sha256": "9fd48b87c0f1e9f8fe4a91bc7cbdbff5e804c7e584a12e7660ff5b242804d6ac",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2025.json"
+    },
+    "2026": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2026",
+      "retrieved_at_utc": "2026-12-04T15:37:40.188038+00:00",
+      "http_status": 200,
+      "sha256": "e996ef5ac4af1d3a2ccc8f040de6f4b46b83d2e3386f98585f0110733427ac55",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2026.json"
+    },
+    "2027": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2027",
+      "retrieved_at_utc": "2026-12-04T15:37:40.705508+00:00",
+      "http_status": 200,
+      "sha256": "2e493dbc095d343b3105b9f5c1ad84bc0ccd504f1a24660c85db8e70b5db16d9",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2027.json"
+    },
+    "2028": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2028",
+      "retrieved_at_utc": "2026-12-04T15:37:41.209202+00:00",
+      "http_status": 200,
+      "sha256": "28033c1c5ebb86b172d722be43d4cf8a2f16fb625ace834c513946b2ea7dd585",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2028.json"
+    },
+    "2029": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2029",
+      "retrieved_at_utc": "2026-12-04T15:37:41.724888+00:00",
+      "http_status": 200,
+      "sha256": "9756d467824cd0f7b62299e28cddf427083f99642d755da7db65d1418d84e839",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2029.json"
+    },
+    "2030": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2030",
+      "retrieved_at_utc": "2026-12-04T15:37:42.219163+00:00",
+      "http_status": 200,
+      "sha256": "4aef59cece2dba72150d8ac21aeaf84c490dc60ef1c6a2dddb1f27d18cb40267",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2030.json"
+    },
+    "2031": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2031",
+      "retrieved_at_utc": "2026-12-04T15:37:42.704565+00:00",
+      "http_status": 200,
+      "sha256": "d4dd06881e395549a6cff49e7c81524577e9489b21e09931be344ac2bba79ac2",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2031.json"
+    },
+    "2032": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2032",
+      "retrieved_at_utc": "2026-12-04T15:37:43.205798+00:00",
+      "http_status": 200,
+      "sha256": "53e6321963514edf3c28557eda18352b485ee91bb2dd408d926148fbe9085369",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2032.json"
+    },
+    "2033": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2033",
+      "retrieved_at_utc": "2026-12-04T15:37:43.704776+00:00",
+      "http_status": 200,
+      "sha256": "3617ce4a88b2a1c80657afc260057b3d8222549887164ac8e5b279d55720733e",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2033.json"
+    },
+    "2034": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2034",
+      "retrieved_at_utc": "2026-12-04T15:37:44.256546+00:00",
+      "http_status": 200,
+      "sha256": "73d789f9dfd9d674c481ed131e1920ddc33e6df41f168243781dfb9a1236b61f",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2034.json"
+    },
+    "2035": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2035",
+      "retrieved_at_utc": "2026-12-04T15:37:44.729880+00:00",
+      "http_status": 200,
+      "sha256": "6383efc4e90d9dc9223d9e4a3e54b488e5a9d2fb3f5e05177c6ea14064a0c520",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2035.json"
+    },
+    "2036": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2036",
+      "retrieved_at_utc": "2026-12-04T15:37:45.216842+00:00",
+      "http_status": 200,
+      "sha256": "f0f630239745aac1c6fbb178bef6f8720b110f20ae990c9f456198f87392562a",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2036.json"
+    },
+    "2037": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2037",
+      "retrieved_at_utc": "2026-12-04T15:37:45.702817+00:00",
+      "http_status": 200,
+      "sha256": "20a44b2c868723ba10c6722737b68d34bd023c49fc1d06174998932e299930dc",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2037.json"
+    },
+    "2038": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2038",
+      "retrieved_at_utc": "2026-12-04T15:37:46.206391+00:00",
+      "http_status": 200,
+      "sha256": "0727685b90cd0f6c18f86d3184020e32276602b28918f7bab4ff7ac84a506e56",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2038.json"
+    },
+    "2039": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2039",
+      "retrieved_at_utc": "2026-12-04T15:37:46.691320+00:00",
+      "http_status": 200,
+      "sha256": "634cf953b146d220aa15f1a233135ceeebc6aa8f9f40593ded382da1de83ccf4",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2039.json"
+    },
+    "2040": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2040",
+      "retrieved_at_utc": "2026-12-04T15:37:47.181590+00:00",
+      "http_status": 200,
+      "sha256": "e19c9cf0cb1eb2a4db858763f20dbe1ef0a31463eafeb9fc4b0e5770626002c4",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2040.json"
+    },
+    "2041": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2041",
+      "retrieved_at_utc": "2026-12-04T15:37:47.658928+00:00",
+      "http_status": 200,
+      "sha256": "70c1c657e935db77e0301ed1bae6c74dcbca4b82add7be00f1633cb3b0e64b6f",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2041.json"
+    },
+    "2042": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2042",
+      "retrieved_at_utc": "2026-12-04T15:37:48.261731+00:00",
+      "http_status": 200,
+      "sha256": "7d51b05045536a033953cea0696f121b62da981b1a7e5db69f06883cd3ac3fb8",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2042.json"
+    },
+    "2043": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2043",
+      "retrieved_at_utc": "2026-12-04T15:37:48.771695+00:00",
+      "http_status": 200,
+      "sha256": "65a42941336daa6944fb890695954b6a3e1446303d7d32e3c073b66990184006",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2043.json"
+    },
+    "2044": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2044",
+      "retrieved_at_utc": "2026-12-04T15:37:49.265867+00:00",
+      "http_status": 200,
+      "sha256": "62517a5ff12d19737897c651d9edab1be12454262e590dc699e4e731ecb71564",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2044.json"
+    },
+    "2045": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2045",
+      "retrieved_at_utc": "2026-12-04T15:37:49.772280+00:00",
+      "http_status": 200,
+      "sha256": "fc67d23a271dea085e2e904da2ae7c491c47c39e5d57656698529ac3202e1eef",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2045.json"
+    },
+    "2046": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2046",
+      "retrieved_at_utc": "2026-12-04T15:37:50.325789+00:00",
+      "http_status": 200,
+      "sha256": "53f79281d6821a8a3ac81a8a7f5cf5bb4aae775be81c6040d5ba06d17dbf6aca",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2046.json"
+    },
+    "2047": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2047",
+      "retrieved_at_utc": "2026-12-04T15:37:50.822714+00:00",
+      "http_status": 200,
+      "sha256": "be5f3ca0428aa03a4fe8181137eb506e716be9a1815387dc11a8abe93fc80469",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2047.json"
+    },
+    "2048": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2048",
+      "retrieved_at_utc": "2026-12-04T15:37:51.324339+00:00",
+      "http_status": 200,
+      "sha256": "87feb86c3892d519b0b924a5329b7765a8edca92aed984e055267d8bfed6f62d",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2048.json"
+    },
+    "2049": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2049",
+      "retrieved_at_utc": "2026-12-04T15:37:51.839345+00:00",
+      "http_status": 200,
+      "sha256": "fca2c1d6ffe0cb5f3482dd4962f10ebc08a4eebcb0636c230c004e8eece5c63d",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2049.json"
+    },
+    "2050": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2050",
+      "retrieved_at_utc": "2026-12-04T15:37:52.327007+00:00",
+      "http_status": 200,
+      "sha256": "52fdbdb2b2ce8c143dba22256d1fa0dc429576f8a12efb93c8b0bad41309e3f5",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2050.json"
+    },
+    "2051": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2051",
+      "retrieved_at_utc": "2026-12-04T15:37:52.822005+00:00",
+      "http_status": 200,
+      "sha256": "97617ca53c202557bb5972ae4ce6dbc6047288cff4a6b0e13ecde4f7e83828a9",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2051.json"
+    },
+    "2052": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2052",
+      "retrieved_at_utc": "2026-12-04T15:37:53.319326+00:00",
+      "http_status": 200,
+      "sha256": "3860c0c27f953b6132ba8e860793f3b0c3caece503192961cbfad75e7221e08e",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2052.json"
+    },
+    "2053": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2053",
+      "retrieved_at_utc": "2026-12-04T15:37:53.806580+00:00",
+      "http_status": 200,
+      "sha256": "addb23d9a730b36549e0d49b74337adc7b7a34857a8f3c1ea25855b3b8738e94",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2053.json"
+    },
+    "2054": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2054",
+      "retrieved_at_utc": "2026-12-04T15:37:54.300722+00:00",
+      "http_status": 200,
+      "sha256": "2937c043791778af6d328d3aac2cbd0905f0da29655a00e5974539e7ac1a586b",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2054.json"
+    },
+    "2055": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2055",
+      "retrieved_at_utc": "2026-12-04T15:37:54.801395+00:00",
+      "http_status": 200,
+      "sha256": "48f71646698f5bb17a89db8c7a3c9c50e973be257476e9ce46e5850af5d09abd",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2055.json"
+    },
+    "2056": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2056",
+      "retrieved_at_utc": "2026-12-04T15:37:55.299184+00:00",
+      "http_status": 200,
+      "sha256": "4db851ed7925bf17c0d1e8ee1339d17a38e54fcff2d60375e079d72c76b5f4bb",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2056.json"
+    },
+    "2057": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2057",
+      "retrieved_at_utc": "2026-12-04T15:37:55.786986+00:00",
+      "http_status": 200,
+      "sha256": "a9b4ddf05362a2b7b1aa6dafa38c4556eff3f1d9733aedc2de2e6ba104d956c5",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2057.json"
+    },
+    "2058": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2058",
+      "retrieved_at_utc": "2026-12-04T15:37:56.261281+00:00",
+      "http_status": 200,
+      "sha256": "ed633cddb8875f376329c3dc1a29b29e54600d0f6365008b81195861bf2d2057",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2058.json"
+    },
+    "2059": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2059",
+      "retrieved_at_utc": "2026-12-04T15:37:56.739690+00:00",
+      "http_status": 200,
+      "sha256": "65afc800ab8cc829de1b1535c4afe501cba2df443d0bd3e989f9f4a8b825f992",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2059.json"
+    },
+    "2060": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2060",
+      "retrieved_at_utc": "2026-12-04T15:37:57.237773+00:00",
+      "http_status": 200,
+      "sha256": "c082590f3e2956fb18322f8905db2e2690134b5fa3eab329b0fc095425f59e6b",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2060.json"
+    },
+    "2061": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2061",
+      "retrieved_at_utc": "2026-12-04T15:37:57.707195+00:00",
+      "http_status": 200,
+      "sha256": "1478c90adbb847ac9c1985906a20d832a9fecc3ee6059b65e5d88b0bec950691",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2061.json"
+    },
+    "2062": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2062",
+      "retrieved_at_utc": "2026-12-04T15:37:58.197446+00:00",
+      "http_status": 200,
+      "sha256": "0d9bfd2fd887f94c47340be13be6db4f27c876fd41f541f57d52a630dc6e9ca2",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2062.json"
+    },
+    "2063": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2063",
+      "retrieved_at_utc": "2026-12-04T15:37:58.688224+00:00",
+      "http_status": 200,
+      "sha256": "ce8a0f2328ada1e0a4721ccb40f213fd6a36f74d6c1bad641477817e30f85896",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2063.json"
+    },
+    "2064": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2064",
+      "retrieved_at_utc": "2026-12-04T15:37:59.158658+00:00",
+      "http_status": 200,
+      "sha256": "49556842f51664bcb86065444d55ac9101a0021f5b440c9c1dc8fee8d206ac93",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2064.json"
+    },
+    "2065": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2065",
+      "retrieved_at_utc": "2026-12-04T15:37:59.667276+00:00",
+      "http_status": 200,
+      "sha256": "5c2027249926f97cf99a568c27362c478232e457f2772caf37478f741da910f0",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2065.json"
+    },
+    "2066": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2066",
+      "retrieved_at_utc": "2026-12-04T15:38:00.153228+00:00",
+      "http_status": 200,
+      "sha256": "ebc75673aa71a87cb5f416bdef5960ed9ab29d0fa8c81dcc746253b9a6ebb1a5",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2066.json"
+    },
+    "2067": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2067",
+      "retrieved_at_utc": "2026-12-04T15:38:00.621481+00:00",
+      "http_status": 200,
+      "sha256": "b5b18b27da2b855b57b54978c87a6bdf9d2d6f2f4b4b0817f4ab976fe5d03332",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2067.json"
+    },
+    "2068": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2068",
+      "retrieved_at_utc": "2026-12-04T15:38:01.167085+00:00",
+      "http_status": 200,
+      "sha256": "f6c613cd6006d7b7c710a45765852579d8ffc10ceb7bf5b0d77a62d535389a55",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2068.json"
+    },
+    "2069": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2069",
+      "retrieved_at_utc": "2026-12-04T15:38:01.640663+00:00",
+      "http_status": 200,
+      "sha256": "637270524402f493c8c83d6f80b44c751a8546121c524f5980666b8a53250650",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2069.json"
+    },
+    "2070": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2070",
+      "retrieved_at_utc": "2026-12-04T15:38:02.115886+00:00",
+      "http_status": 200,
+      "sha256": "004586c98979ba0b7e7ceb1767186c69845d79a8c092c2a967e7dc8f54e0dde9",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2070.json"
+    },
+    "2071": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2071",
+      "retrieved_at_utc": "2026-12-04T15:38:02.592372+00:00",
+      "http_status": 200,
+      "sha256": "8cfe55aad1242aa276c92a452e651fc5282b0b878d0af26c52903dc4dc7d6255",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2071.json"
+    },
+    "2072": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2072",
+      "retrieved_at_utc": "2026-12-04T15:38:03.093742+00:00",
+      "http_status": 200,
+      "sha256": "b7bfa69c2647ef8a9697f784d3dfd96aa923495ae275c683f83d212770df8f83",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2072.json"
+    },
+    "2073": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2073",
+      "retrieved_at_utc": "2026-12-04T15:38:03.610484+00:00",
+      "http_status": 200,
+      "sha256": "618b0460f6ab3711f7234083d9f4af4ff6be6509727cde74e86a99d6c882a9a0",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2073.json"
+    },
+    "2074": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2074",
+      "retrieved_at_utc": "2026-12-04T15:38:04.652416+00:00",
+      "http_status": 200,
+      "sha256": "22e64598e45a535abebd98d23186c56b7e1db76cdd831f931f91a91b15a97030",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2074.json"
+    },
+    "2075": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2075",
+      "retrieved_at_utc": "2026-12-04T15:38:05.213193+00:00",
+      "http_status": 200,
+      "sha256": "539331d74847f180cab6843c83acc25567b65bc0adfb691f0198ed142b7f0c8c",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2075.json"
+    },
+    "2076": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2076",
+      "retrieved_at_utc": "2026-12-04T15:38:05.693950+00:00",
+      "http_status": 200,
+      "sha256": "e9aaf8cfd6ba557f63aed4c16c1d83afa0d4c6d9efce79621a2528480c7aa550",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2076.json"
+    },
+    "2077": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2077",
+      "retrieved_at_utc": "2026-12-04T15:38:06.199115+00:00",
+      "http_status": 200,
+      "sha256": "a63629d600f93706a290bb9e3cc1471baf0a0d415432e1f2dd8c98cd537e8110",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2077.json"
+    },
+    "2078": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2078",
+      "retrieved_at_utc": "2026-12-04T15:38:06.724532+00:00",
+      "http_status": 200,
+      "sha256": "11fe7a3addce5aa3a0d5b8ef505afbf609e6cf51c430fa222bcecc9c34b0ebc7",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2078.json"
+    },
+    "2079": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2079",
+      "retrieved_at_utc": "2026-12-04T15:38:07.237636+00:00",
+      "http_status": 200,
+      "sha256": "d666db6f1af607a879423924a46df65ce9fa08c61d803449d12e1f276985d04f",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2079.json"
+    },
+    "2080": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2080",
+      "retrieved_at_utc": "2026-12-04T15:38:07.762917+00:00",
+      "http_status": 200,
+      "sha256": "a47d70e66783d2e536294ca1dd3b4c8ee3dd3d23d5318f568b8c129940657e67",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2080.json"
+    },
+    "2081": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2081",
+      "retrieved_at_utc": "2026-12-04T15:38:08.263740+00:00",
+      "http_status": 200,
+      "sha256": "8ba6eb8bcbf3dd59f7efad6dfb54bc40fda95d990cb9b766404052c4ce6d1b6d",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2081.json"
+    },
+    "2082": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2082",
+      "retrieved_at_utc": "2026-12-04T15:38:08.804340+00:00",
+      "http_status": 200,
+      "sha256": "6ed324a59ad2f59bb4bf2fcf865c7f9d2ad0655d43397eba3515d46b2fe39421",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2082.json"
+    },
+    "2083": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2083",
+      "retrieved_at_utc": "2026-12-04T15:38:09.317071+00:00",
+      "http_status": 200,
+      "sha256": "649db5de88709c725916f32d855de6e8d2107edcfcaac5eb7cb1056ba07d11ec",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2083.json"
+    },
+    "2084": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2084",
+      "retrieved_at_utc": "2026-12-04T15:38:09.809321+00:00",
+      "http_status": 200,
+      "sha256": "ad79dbe7f939b8cb817c6f943501600f520504ccad547300bb2a8357c112e163",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2084.json"
+    },
+    "2085": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2085",
+      "retrieved_at_utc": "2026-12-04T15:38:10.291935+00:00",
+      "http_status": 200,
+      "sha256": "eb5017d90b43062ad9ee18def428b5f34a93e809bac331f18336d10720d6b476",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2085.json"
+    },
+    "2086": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2086",
+      "retrieved_at_utc": "2026-12-04T15:38:10.802013+00:00",
+      "http_status": 200,
+      "sha256": "cc9a9b01df6d3df13ddff1013729bd49032d2ac5b682d1ab324e9613de3e6e02",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2086.json"
+    },
+    "2087": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2087",
+      "retrieved_at_utc": "2026-12-04T15:38:11.276087+00:00",
+      "http_status": 200,
+      "sha256": "68bbbba20d48254d20153cc5c4de3e6012992de6c5cb87124a0e829c80e1aec5",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2087.json"
+    },
+    "2088": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2088",
+      "retrieved_at_utc": "2026-12-04T15:38:11.783414+00:00",
+      "http_status": 200,
+      "sha256": "04db0c0940d208965eebb20ef22bcfe76a0a151ad6960cdec7f6fb481e1ae12e",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2088.json"
+    },
+    "2089": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2089",
+      "retrieved_at_utc": "2026-12-04T15:38:12.267653+00:00",
+      "http_status": 200,
+      "sha256": "b01e56bcc049f507c901c3a641785afbfbd79dfa225c4e11c8806e6ba650a4bb",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2089.json"
+    },
+    "2090": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2090",
+      "retrieved_at_utc": "2026-12-04T15:38:12.772509+00:00",
+      "http_status": 200,
+      "sha256": "f87245e0b8c7453b7e35133f2fb4002449c5cf30477174ac136cdb9c4309e6c2",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2090.json"
+    },
+    "2091": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2091",
+      "retrieved_at_utc": "2026-12-04T15:38:13.305522+00:00",
+      "http_status": 200,
+      "sha256": "2351725d96380c756932f890867dbec9ef9068c6580f83ccac525b0af32bd8bf",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2091.json"
+    },
+    "2092": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2092",
+      "retrieved_at_utc": "2026-12-04T15:38:14.003203+00:00",
+      "http_status": 200,
+      "sha256": "0490342f693d6c70e730a48d97838f89c866977fb15e43ff06cc43cb7c230a7b",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2092.json"
+    },
+    "2093": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2093",
+      "retrieved_at_utc": "2026-12-04T15:38:14.499719+00:00",
+      "http_status": 200,
+      "sha256": "7726b1e0fcccac5088146e8fd206b9a78d99ef4a8bbff415c9012eca2bcf2055",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2093.json"
+    },
+    "2094": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2094",
+      "retrieved_at_utc": "2026-12-04T15:38:14.975982+00:00",
+      "http_status": 200,
+      "sha256": "ade371c2b44671166c7732c2f9313a852a3fef6e4a6e9f4fe7dc950049c2372f",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2094.json"
+    },
+    "2095": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2095",
+      "retrieved_at_utc": "2026-12-04T15:38:15.462059+00:00",
+      "http_status": 200,
+      "sha256": "e4ef69e4ea8609a547af0106008c4f6b914519cdcb6204d18e9b36ca91591af6",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2095.json"
+    },
+    "2096": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2096",
+      "retrieved_at_utc": "2026-12-04T15:38:15.940526+00:00",
+      "http_status": 200,
+      "sha256": "5154addeae2927b5b442c326e5bfa94ec99826605ba5e99cdef0d4c5608511f6",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2096.json"
+    },
+    "2097": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2097",
+      "retrieved_at_utc": "2026-12-04T15:38:16.397075+00:00",
+      "http_status": 200,
+      "sha256": "513296f1a100822aa04216533df20eed02a46d3b22150ce88086c5cefd0df75b",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2097.json"
+    },
+    "2098": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2098",
+      "retrieved_at_utc": "2026-12-04T15:38:16.894159+00:00",
+      "http_status": 200,
+      "sha256": "81bef9ad2946e20145e9d1f42f21d0bfc3a83dd7ed4b18f4aaee1769e16ddca1",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2098.json"
+    },
+    "2099": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2099",
+      "retrieved_at_utc": "2026-12-04T15:38:17.396344+00:00",
+      "http_status": 200,
+      "sha256": "b18348640af83040b22dec803d8a91bade418322f1c6af6c0c1dafa4ecf8b5e7",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2099.json"
+    },
+    "2100": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2100",
+      "retrieved_at_utc": "2026-12-04T15:38:17.896215+00:00",
+      "http_status": 200,
+      "sha256": "fa442b4070b8489a8369bf8fab55ec5ab601f1e92a1b2f5cdfc83ce26d3d9fc3",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2100.json"
+    },
+    "2101": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2101",
+      "retrieved_at_utc": "2026-12-04T15:38:18.489579+00:00",
+      "http_status": 200,
+      "sha256": "2fd80ac635b69caff4b1d747c0e57270c8c657ff4758d305a2ce9c156de60178",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2101.json"
+    },
+    "2102": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2102",
+      "retrieved_at_utc": "2026-12-04T15:38:18.996964+00:00",
+      "http_status": 200,
+      "sha256": "ba532a2b0266eecd3c4a9427063193e495782e44a691b81c4851fad045748983",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2102.json"
+    },
+    "2103": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2103",
+      "retrieved_at_utc": "2026-12-04T15:38:19.501210+00:00",
+      "http_status": 200,
+      "sha256": "7cf421391071fe88c4085f4aa53ff1da362e32bfb1036eefc7e8140071a6c07c",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2103.json"
+    },
+    "2104": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2104",
+      "retrieved_at_utc": "2026-12-04T15:38:19.989528+00:00",
+      "http_status": 200,
+      "sha256": "abbd42cf576c8a0e7609a2a1f6068f9c4268370a0606cca132899b5b0268e940",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2104.json"
+    },
+    "2105": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2105",
+      "retrieved_at_utc": "2026-12-04T15:38:20.472616+00:00",
+      "http_status": 200,
+      "sha256": "159525d2bdb1ae57809d032028c0e4f8d9305379b98b69d1a13b95b25eb5fc65",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2105.json"
+    },
+    "2106": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2106",
+      "retrieved_at_utc": "2026-12-04T15:38:21.019197+00:00",
+      "http_status": 200,
+      "sha256": "7ace1618c75a7330c53e6742021746e853dbd5b038dbeb5f84bafe0e421923b9",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2106.json"
+    },
+    "2107": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2107",
+      "retrieved_at_utc": "2026-12-04T15:38:21.514147+00:00",
+      "http_status": 200,
+      "sha256": "a2689528475723504c402aab0d9cd83d2f4c3d61b7eb22318d114464f265fcce",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2107.json"
+    },
+    "2108": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2108",
+      "retrieved_at_utc": "2026-12-04T15:38:22.019966+00:00",
+      "http_status": 200,
+      "sha256": "0b7e981a3f42e74d597a854d6945e72ae22afbd6b4c437cb2775dd5b44ffb4e9",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2108.json"
+    },
+    "2109": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2109",
+      "retrieved_at_utc": "2026-12-04T15:38:22.518550+00:00",
+      "http_status": 200,
+      "sha256": "b8e33cf0335bb4da7d8f8e1784cccab21354b531d7c1b9b123f5570863e38d65",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2109.json"
+    },
+    "2110": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2110",
+      "retrieved_at_utc": "2026-12-04T15:38:22.973384+00:00",
+      "http_status": 200,
+      "sha256": "e2ccf410de2570db72b2a4e81431149b15fc67d4675ac8a73abdee014ad4cf0d",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2110.json"
+    },
+    "2111": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2111",
+      "retrieved_at_utc": "2026-12-04T15:38:23.463165+00:00",
+      "http_status": 200,
+      "sha256": "cf0b90e0ef28da479aeb4cf2a2cbbe3378b6b75ebfc02cb57f0a79cf042363c6",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2111.json"
+    },
+    "2112": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2112",
+      "retrieved_at_utc": "2026-12-04T15:38:23.965568+00:00",
+      "http_status": 200,
+      "sha256": "878b74448d346c7dfd4e5db52598edbca9e075cc0862398bc252c6e9a8b9e07a",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2112.json"
+    },
+    "2113": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2113",
+      "retrieved_at_utc": "2026-12-04T15:38:24.469304+00:00",
+      "http_status": 200,
+      "sha256": "12cb30d82f37eafc8d874fd98927bf1eede58e2324b5c127bbd1ce5b741d4567",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2113.json"
+    },
+    "2114": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2114",
+      "retrieved_at_utc": "2026-12-04T15:38:24.930440+00:00",
+      "http_status": 200,
+      "sha256": "31e850e21fa0537d8ecb27134e92516bb8d2de5cd4bae7d547051a73649226ad",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2114.json"
+    },
+    "2115": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2115",
+      "retrieved_at_utc": "2026-12-04T15:38:25.406027+00:00",
+      "http_status": 200,
+      "sha256": "fabb6797b8f919e97d1ba02762bbb47ae2130b094c5215a6093d1c5eaa2166fe",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2115.json"
+    },
+    "2116": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2116",
+      "retrieved_at_utc": "2026-12-04T15:38:25.905229+00:00",
+      "http_status": 200,
+      "sha256": "149ceb66917ba463a01b8804a3169a39b6edd4211e0b2e5c58c379ae323491fe",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2116.json"
+    },
+    "2117": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2117",
+      "retrieved_at_utc": "2026-12-04T15:38:26.391752+00:00",
+      "http_status": 200,
+      "sha256": "cef34df122b18e9171484bc0d888a4717ff68238252279f4b41d812dfadb67f6",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2117.json"
+    },
+    "2118": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2118",
+      "retrieved_at_utc": "2026-12-04T15:38:26.901599+00:00",
+      "http_status": 200,
+      "sha256": "255f630fe649a366706ee590dbde4d350373af198fec6b7682c0f6a8c5dc4038",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2118.json"
+    },
+    "2119": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2119",
+      "retrieved_at_utc": "2026-12-04T15:38:27.397302+00:00",
+      "http_status": 200,
+      "sha256": "97abac6d803d72cc91f82f93ae89e0250b20e6abc74fd4698fa20e43cf6dfda8",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2119.json"
+    },
+    "2120": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2120",
+      "retrieved_at_utc": "2026-12-04T15:38:27.907648+00:00",
+      "http_status": 200,
+      "sha256": "e492436829391e2a09fbd173ee2caffede4ac7d8b1fa4bed4c66794d70787d1a",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2120.json"
+    },
+    "2121": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2121",
+      "retrieved_at_utc": "2026-12-04T15:38:28.382415+00:00",
+      "http_status": 200,
+      "sha256": "485b31d6c79601f6d85faa0c25f18b33aa2b36383f5c614f049260e2044b054e",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2121.json"
+    },
+    "2122": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2122",
+      "retrieved_at_utc": "2026-12-04T15:38:28.889753+00:00",
+      "http_status": 200,
+      "sha256": "445708fe58084c11143205b283a782d7e5eeddc8950620ac78c91bef5082ea04",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2122.json"
+    },
+    "2123": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2123",
+      "retrieved_at_utc": "2026-12-04T15:38:29.379453+00:00",
+      "http_status": 200,
+      "sha256": "8808875701bd3282351b224c77cb1f84be74ce6bdf821995f8c9f31c7e791aa6",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2123.json"
+    },
+    "2124": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2124",
+      "retrieved_at_utc": "2026-12-04T15:38:29.880272+00:00",
+      "http_status": 200,
+      "sha256": "6d108cff1ec7885d2e5006b53ed88a838eb731d53156940fd7550484f7e2db26",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2124.json"
+    },
+    "2125": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2125",
+      "retrieved_at_utc": "2026-12-04T15:38:30.386681+00:00",
+      "http_status": 200,
+      "sha256": "64141d9c185b69cd1fd2a1d07d3aa501650d755141915d7688d9e234c06c1f3b",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2125.json"
+    },
+    "2126": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2126",
+      "retrieved_at_utc": "2026-12-04T15:38:30.891802+00:00",
+      "http_status": 200,
+      "sha256": "1b6c936a2f7aef627d681f9674804b8cd7a869d8d701ba9cf24b817c9f4a2885",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2126.json"
+    },
+    "2127": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2127",
+      "retrieved_at_utc": "2026-12-04T15:38:31.406248+00:00",
+      "http_status": 200,
+      "sha256": "921aaacd3cf48b2e51c3a4d9f5761d9f40d91c8f3ab717b4c6aa672be7258d28",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2127.json"
+    },
+    "2128": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2128",
+      "retrieved_at_utc": "2026-12-04T15:38:31.922481+00:00",
+      "http_status": 200,
+      "sha256": "234438ed21e82ff7127ee43cdb4ada2ab7d4a1d6b44eea1a75b96d6d54439715",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2128.json"
+    },
+    "2129": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2129",
+      "retrieved_at_utc": "2026-12-04T15:38:32.378551+00:00",
+      "http_status": 200,
+      "sha256": "453deb8cfa9b7285ec6c890b553e93bf8a8a527068e866232f79a9d3ffc2c94b",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2129.json"
+    },
+    "2130": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2130",
+      "retrieved_at_utc": "2026-12-04T15:38:32.850457+00:00",
+      "http_status": 200,
+      "sha256": "f3f121ffb01d585b2bb43c4bb3c1afb3a975c8eea056c68384892e7d491d3a6d",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2130.json"
+    },
+    "2131": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2131",
+      "retrieved_at_utc": "2026-12-04T15:38:33.385699+00:00",
+      "http_status": 200,
+      "sha256": "bea602dc1da9821c8dea44204e4040c9e7011bd72d00e2ebc4f642534e8c26e0",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2131.json"
+    },
+    "2132": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2132",
+      "retrieved_at_utc": "2026-12-04T15:38:33.888667+00:00",
+      "http_status": 200,
+      "sha256": "fa6044159119475688bea406ef77605e5b21ef575c601921bd6198f137f9a804",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2132.json"
+    },
+    "2133": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2133",
+      "retrieved_at_utc": "2026-12-04T15:38:34.363749+00:00",
+      "http_status": 200,
+      "sha256": "8d24281d895565c8934837091d8129e3e0f70dbdd300751f47814e14adaa0498",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2133.json"
+    },
+    "2134": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2134",
+      "retrieved_at_utc": "2026-12-04T15:38:34.869640+00:00",
+      "http_status": 200,
+      "sha256": "e0e3705943a04ffdff1231613b47d528f4e633fd5136ad9fb6acf52ad9ac9808",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2134.json"
+    },
+    "2135": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2135",
+      "retrieved_at_utc": "2026-12-04T15:38:35.339480+00:00",
+      "http_status": 200,
+      "sha256": "e5f4d49d4d4c2b51d9248847bb47911c90c5588e885d4701da61ee1c8a3a9e8d",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2135.json"
+    },
+    "2136": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2136",
+      "retrieved_at_utc": "2026-12-04T15:38:35.851879+00:00",
+      "http_status": 200,
+      "sha256": "9d479a1325fa38f0dc8748121bc1adca2c7c855644fe25a5ea6430d37cdd0439",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2136.json"
+    },
+    "2137": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2137",
+      "retrieved_at_utc": "2026-12-04T15:38:36.352851+00:00",
+      "http_status": 200,
+      "sha256": "a6b0bab03513b54839c15e159860665d8da71d84756c9896ce1a10946158ef8e",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2137.json"
+    },
+    "2138": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2138",
+      "retrieved_at_utc": "2026-12-04T15:38:36.893685+00:00",
+      "http_status": 200,
+      "sha256": "fa7bf0875e690625737e6c1c2840142a68a59750a6c72cd30df578b65e1269fe",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2138.json"
+    },
+    "2139": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2139",
+      "retrieved_at_utc": "2026-12-04T15:38:37.346700+00:00",
+      "http_status": 200,
+      "sha256": "f7cf60bda95ea04fa50715859a989f859373b0a80d934fad8180ad86f2493e48",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2139.json"
+    },
+    "2140": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2140",
+      "retrieved_at_utc": "2026-12-04T15:38:37.844850+00:00",
+      "http_status": 200,
+      "sha256": "09003f9e6eef4e295a458d70c5295031c1654d481457cb00ac5c66afcc38607d",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2140.json"
+    },
+    "2141": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2141",
+      "retrieved_at_utc": "2026-12-04T15:38:38.423666+00:00",
+      "http_status": 200,
+      "sha256": "d340440c936332f01e3115a080311a7bd1751a2c14da526db89ea84b459cedbd",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2141.json"
+    },
+    "2142": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2142",
+      "retrieved_at_utc": "2026-12-04T15:38:38.888131+00:00",
+      "http_status": 200,
+      "sha256": "09bb25fe0b8b41a6132bcf2914bedba67aef871f4f4d0b785955bae5f6624b44",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2142.json"
+    },
+    "2143": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2143",
+      "retrieved_at_utc": "2026-12-04T15:38:39.380238+00:00",
+      "http_status": 200,
+      "sha256": "2f1f54dd1dfef45826bacbeffd7546c641c2bc4076aac1b198b0b93a1ce334ca",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2143.json"
+    },
+    "2144": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2144",
+      "retrieved_at_utc": "2026-12-04T15:38:39.867028+00:00",
+      "http_status": 200,
+      "sha256": "ece9acf51c3af705d937be666c0b9d339f26e7479576f437357bda29d5e231be",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2144.json"
+    },
+    "2145": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2145",
+      "retrieved_at_utc": "2026-12-04T15:38:40.369246+00:00",
+      "http_status": 200,
+      "sha256": "bb0dccb1e0f09ae8d934a69e4f7a2f4ce001c32991aab38ee4420bb3edfe26ce",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2145.json"
+    },
+    "2146": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2146",
+      "retrieved_at_utc": "2026-12-04T15:38:40.854736+00:00",
+      "http_status": 200,
+      "sha256": "b7168fa84252b61a15e94eb86aab769682a2a6823f4978fa82fd8190678341cb",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2146.json"
+    },
+    "2147": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2147",
+      "retrieved_at_utc": "2026-12-04T15:38:41.342887+00:00",
+      "http_status": 200,
+      "sha256": "641b5254027954201e828069df3bc7a24fb599c83c01878494bae3545d2c870f",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2147.json"
+    },
+    "2148": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/2148",
+      "retrieved_at_utc": "2026-12-04T15:38:41.842349+00:00",
+      "http_status": 200,
+      "sha256": "515a36efdd99987cb50aec3519c553dc1741bfb38bc36bf4df2263f5e3e95da3",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_2148.json"
+    },
+    "3003": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3003",
+      "retrieved_at_utc": "2026-12-04T15:38:42.355164+00:00",
+      "http_status": 200,
+      "sha256": "d0671b0dc1a563d5e0fede59abe071cf46bd9c84f7fd64434c7e0fb64c18af1a",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3003.json"
+    },
+    "3004": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3004",
+      "retrieved_at_utc": "2026-12-04T15:38:42.884851+00:00",
+      "http_status": 200,
+      "sha256": "b4a1fa794a6d5bb5a246a66082dc744c378f4953137cc7234b754e62035d8d22",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3004.json"
+    },
+    "3005": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3005",
+      "retrieved_at_utc": "2026-12-04T15:38:43.346017+00:00",
+      "http_status": 200,
+      "sha256": "7a1fb32a7825a578a3094705fe3ac18409b29a3dfca25fd0f4cc1ec13da14e5b",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3005.json"
+    },
+    "3006": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3006",
+      "retrieved_at_utc": "2026-12-04T15:38:43.817305+00:00",
+      "http_status": 200,
+      "sha256": "0909e8a151959574401cb5ceadd3f6cb7ee9d9e02e3f5d1e1c6617bd530758ed",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3006.json"
+    },
+    "3007": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3007",
+      "retrieved_at_utc": "2026-12-04T15:38:44.347556+00:00",
+      "http_status": 200,
+      "sha256": "43d97d4096665aacee8c6a48cb929f17f3c630d0ac9f129ceff16d23f4890206",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3007.json"
+    },
+    "3008": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3008",
+      "retrieved_at_utc": "2026-12-04T15:38:44.857179+00:00",
+      "http_status": 200,
+      "sha256": "90fec2a05d999e2c882e4526b469427c74f559786188b96c5ca02037f258004e",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3008.json"
+    },
+    "3009": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3009",
+      "retrieved_at_utc": "2026-12-04T15:38:45.324551+00:00",
+      "http_status": 200,
+      "sha256": "cd2640f7a5a5ea38b2fb300e2f24fdf462aaf731384aa6039dcd1e1a72fc07a5",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3009.json"
+    },
+    "3010": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3010",
+      "retrieved_at_utc": "2026-12-04T15:38:45.837427+00:00",
+      "http_status": 200,
+      "sha256": "91f33eff728d87f5ea537433b82770b350189d59275efb9b88c7470a024a90df",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3010.json"
+    },
+    "3011": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3011",
+      "retrieved_at_utc": "2026-12-04T15:38:46.361050+00:00",
+      "http_status": 200,
+      "sha256": "10acbdf2fcaf8078b9b38d032f3337ef635ccb0ca4b92320b96d4f550fbeee62",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3011.json"
+    },
+    "3012": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3012",
+      "retrieved_at_utc": "2026-12-04T15:38:46.871307+00:00",
+      "http_status": 200,
+      "sha256": "6be3e3f213c1166e2d10380305c60906caa936318ae047bcf0d92cd75f7b51e4",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3012.json"
+    },
+    "3013": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3013",
+      "retrieved_at_utc": "2026-12-04T15:38:47.368199+00:00",
+      "http_status": 200,
+      "sha256": "8a0367835e06153ff7ae6b6393f03fc54e97276912ef8576f1c8a01f037ef5f3",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3013.json"
+    },
+    "3014": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3014",
+      "retrieved_at_utc": "2026-12-04T15:38:47.889055+00:00",
+      "http_status": 200,
+      "sha256": "4276f4e56e5d0fb960465f2cc25cb226a787e59a779bb17f943a1b47a1015c9d",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3014.json"
+    },
+    "3015": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3015",
+      "retrieved_at_utc": "2026-12-04T15:38:48.408938+00:00",
+      "http_status": 200,
+      "sha256": "2bcdd628b1e30c696ee7c98b206db162cf2fcc0e558e5fc983e4e2e9d45798c9",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3015.json"
+    },
+    "3016": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3016",
+      "retrieved_at_utc": "2026-12-04T15:38:48.914061+00:00",
+      "http_status": 200,
+      "sha256": "2e9365add4d94231b72c8e439daba2e960fcf4cdd75937a5605ec802e0e435b9",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3016.json"
+    },
+    "3017": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3017",
+      "retrieved_at_utc": "2026-12-04T15:38:49.397762+00:00",
+      "http_status": 200,
+      "sha256": "9e2741fbd41c1b6afcfe1cfe44a36d92c03409f929a79a6749ed0a81a99b9eb7",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3017.json"
+    },
+    "3018": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3018",
+      "retrieved_at_utc": "2026-12-04T15:38:49.891567+00:00",
+      "http_status": 200,
+      "sha256": "2fa020bf13c5e07d84050080b8302c87ca0a03dded5e6c2c98670d526e6f9553",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3018.json"
+    },
+    "3019": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3019",
+      "retrieved_at_utc": "2026-12-04T15:38:50.395792+00:00",
+      "http_status": 200,
+      "sha256": "6f168e32d54c6e5bdee9b45efe52d879c1d2f38a1a06c4157061a85a983ed935",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3019.json"
+    },
+    "3020": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3020",
+      "retrieved_at_utc": "2026-12-04T15:38:50.899081+00:00",
+      "http_status": 200,
+      "sha256": "e2c096c6e7ef99aaff4652f931536fe8036f9679ee48dfbf0d37478c5d7e4b4f",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3020.json"
+    },
+    "3021": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3021",
+      "retrieved_at_utc": "2026-12-04T15:38:51.369624+00:00",
+      "http_status": 200,
+      "sha256": "f5863cfaa6f8f4ecd34acf31b91d58ba7d86612566125d017b1a70bc0053ee33",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3021.json"
+    },
+    "3022": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3022",
+      "retrieved_at_utc": "2026-12-04T15:38:52.174601+00:00",
+      "http_status": 200,
+      "sha256": "a5456ec5f10ec9344aef84e0e44838513d33d5f0889d13c18f5049565ed2935a",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3022.json"
+    },
+    "3023": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3023",
+      "retrieved_at_utc": "2026-12-04T15:38:52.711715+00:00",
+      "http_status": 200,
+      "sha256": "803efe145abd6777f68721e8ddd31bc1777e965cf383bb3b40641c97e14b4ffc",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3023.json"
+    },
+    "3024": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3024",
+      "retrieved_at_utc": "2026-12-04T15:38:53.183712+00:00",
+      "http_status": 200,
+      "sha256": "05b79c59ea4bdae170bd4d01e30117a16a6009cd2878dd706bb5e9a9751a182a",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3024.json"
+    },
+    "3025": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3025",
+      "retrieved_at_utc": "2026-12-04T15:38:53.694706+00:00",
+      "http_status": 200,
+      "sha256": "36862b56210b173fe1353d2560a4c7a54bc5564679cc2a7a118eb7b77fadd163",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3025.json"
+    },
+    "3026": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3026",
+      "retrieved_at_utc": "2026-12-04T15:38:54.279477+00:00",
+      "http_status": 200,
+      "sha256": "29d20454e149a48574bdc884496032850ac7dd2d289f9ee48162d2d471e13ae8",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3026.json"
+    },
+    "3027": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3027",
+      "retrieved_at_utc": "2026-12-04T15:38:54.911079+00:00",
+      "http_status": 200,
+      "sha256": "9d3d46961dc7c32561c7c654fa9334afbd187a23537aaaaa18b06c57cb38acc3",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3027.json"
+    },
+    "3028": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3028",
+      "retrieved_at_utc": "2026-12-04T15:38:55.440428+00:00",
+      "http_status": 200,
+      "sha256": "80070732e2288369f053a64a92fb28f6ad769131f6cadf0aad30661d4566f0a4",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3028.json"
+    },
+    "3029": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3029",
+      "retrieved_at_utc": "2026-12-04T15:38:55.915424+00:00",
+      "http_status": 200,
+      "sha256": "2b11379c912b3b52fd7665f80212e595168ebbe1e7f5d3f6185d139b86bcafee",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3029.json"
+    },
+    "3030": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3030",
+      "retrieved_at_utc": "2026-12-04T15:38:56.422391+00:00",
+      "http_status": 200,
+      "sha256": "6252fd4fefa70401d399689dcd7f4d80e7aa33a672affb8e4b0f57701fbda3bf",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3030.json"
+    },
+    "3031": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3031",
+      "retrieved_at_utc": "2026-12-04T15:38:56.887799+00:00",
+      "http_status": 200,
+      "sha256": "0783b95828e4886d9055262d59ec9a99e8627ea561a7b30af6d49a0fd4d5bf05",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3031.json"
+    },
+    "3032": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3032",
+      "retrieved_at_utc": "2026-12-04T15:38:57.403427+00:00",
+      "http_status": 200,
+      "sha256": "064848d0f0d7d00607061ed3e3e872ba288c6e889764ab46f16c43d692147057",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3032.json"
+    },
+    "3033": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3033",
+      "retrieved_at_utc": "2026-12-04T15:38:57.891637+00:00",
+      "http_status": 200,
+      "sha256": "16b9a25d0d8c45e6892a9af054d6fe48930ef191728d3e1054c9e22d8f8a141c",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3033.json"
+    },
+    "3034": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3034",
+      "retrieved_at_utc": "2026-12-04T15:38:58.387701+00:00",
+      "http_status": 200,
+      "sha256": "6a2a6e70c6ed78720e83e92ab7e10ea74855b58fafd1dbec64a421175ca16990",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3034.json"
+    },
+    "3035": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3035",
+      "retrieved_at_utc": "2026-12-04T15:38:58.861745+00:00",
+      "http_status": 200,
+      "sha256": "6d05b82614e24eab4af4338ca310750cc0dd9ba4dd656d8fd96d70b07fa1e0e2",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3035.json"
+    },
+    "3036": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3036",
+      "retrieved_at_utc": "2026-12-04T15:38:59.385458+00:00",
+      "http_status": 200,
+      "sha256": "1c15acea2e4d5aea3ec2181a3bc63f4cebdf646ee9a9fef2992d10d6aba8ddaa",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3036.json"
+    },
+    "3037": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3037",
+      "retrieved_at_utc": "2026-12-04T15:38:59.835381+00:00",
+      "http_status": 200,
+      "sha256": "e1540584f24dd1b78331736cdef9edf2d526ca5aac7c0f127a130b620f01e56d",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3037.json"
+    },
+    "3038": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3038",
+      "retrieved_at_utc": "2026-12-04T15:39:00.367095+00:00",
+      "http_status": 200,
+      "sha256": "986bc78658082bf7685d08680d0fa76aa3cd3ac1499893a1ef481825250b238e",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3038.json"
+    },
+    "3039": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3039",
+      "retrieved_at_utc": "2026-12-04T15:39:00.876029+00:00",
+      "http_status": 200,
+      "sha256": "e22109c0c2396d3f11e7d796582cfd0c1186d30fbb87e6f1adc4aab1f44b5799",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3039.json"
+    },
+    "3040": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3040",
+      "retrieved_at_utc": "2026-12-04T15:39:01.359154+00:00",
+      "http_status": 200,
+      "sha256": "12551ae322e27f5f4c835ff3b73f7f82f4446acaeb209ecf629b6da8716d5625",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3040.json"
+    },
+    "3041": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3041",
+      "retrieved_at_utc": "2026-12-04T15:39:01.869211+00:00",
+      "http_status": 200,
+      "sha256": "7b3d2d68906595dbf6096ce9b7b92efce0301e80177c6c569198362026ee4680",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3041.json"
+    },
+    "3042": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3042",
+      "retrieved_at_utc": "2026-12-04T15:39:02.336054+00:00",
+      "http_status": 200,
+      "sha256": "4eb6859181e9d18f6d269c2ef21712d72a1eca0320ca7e1c527a2c8065189bb3",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3042.json"
+    },
+    "3043": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3043",
+      "retrieved_at_utc": "2026-12-04T15:39:02.808829+00:00",
+      "http_status": 200,
+      "sha256": "4663aac52283dfe6bf1a7f31a162e88be092e3ff646fd85ae7fa5e08291f343a",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3043.json"
+    },
+    "3044": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3044",
+      "retrieved_at_utc": "2026-12-04T15:39:03.314773+00:00",
+      "http_status": 200,
+      "sha256": "329c7f607ad370bac057eeae4df5119f414bcd6c2d543f7bd615baee3f081b6a",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3044.json"
+    },
+    "3045": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3045",
+      "retrieved_at_utc": "2026-12-04T15:39:03.823602+00:00",
+      "http_status": 200,
+      "sha256": "16e2bb534563c0c9b388e7ea7a2729e14ace08da8d7aaf647865bcea31ce9186",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3045.json"
+    },
+    "3046": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3046",
+      "retrieved_at_utc": "2026-12-04T15:39:04.349491+00:00",
+      "http_status": 200,
+      "sha256": "07037e6a22e1345a6d2355b3a93f356f779a889f409c57b0aecc7fd5a952c4cc",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3046.json"
+    },
+    "3047": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3047",
+      "retrieved_at_utc": "2026-12-04T15:39:04.923008+00:00",
+      "http_status": 200,
+      "sha256": "3aa41377ff504b2204c2fa6f0564b563ebafa59d872ad0070202aeb502edfc60",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3047.json"
+    },
+    "3048": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3048",
+      "retrieved_at_utc": "2026-12-04T15:39:05.419342+00:00",
+      "http_status": 200,
+      "sha256": "4c8b0e2da67b971d677851172f792f4798d99c9cdef9c3800c409f4f5cc6e269",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3048.json"
+    },
+    "3049": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3049",
+      "retrieved_at_utc": "2026-12-04T15:39:05.892170+00:00",
+      "http_status": 200,
+      "sha256": "9b714b9a39e3cbe89341407be7e9def464c17523ce6617ed5960d3d9c444f216",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3049.json"
+    },
+    "3050": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3050",
+      "retrieved_at_utc": "2026-12-04T15:39:06.383821+00:00",
+      "http_status": 200,
+      "sha256": "19d0d9d63d33fc75c8944c495b9c885731e0b8ea5d9c18e9d92c992f7d9c7a6d",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3050.json"
+    },
+    "3051": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3051",
+      "retrieved_at_utc": "2026-12-04T15:39:07.133066+00:00",
+      "http_status": 200,
+      "sha256": "15c1270da3a05638f1a6de6a8796ad3d8ab12f0679d811cd4e0150a5a5e2e9cc",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3051.json"
+    },
+    "3052": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3052",
+      "retrieved_at_utc": "2026-12-04T15:39:07.653795+00:00",
+      "http_status": 200,
+      "sha256": "493c43e939c966fe313d4b1c79edbf387ddbf8f52bfd0e7ad4bfc1509ee4916a",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3052.json"
+    },
+    "3053": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3053",
+      "retrieved_at_utc": "2026-12-04T15:39:08.145634+00:00",
+      "http_status": 200,
+      "sha256": "dcff04bd950dde5b1078e607efd68450a7c569cb8feb9886cfacc386efe83785",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3053.json"
+    },
+    "3054": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3054",
+      "retrieved_at_utc": "2026-12-04T15:39:08.687337+00:00",
+      "http_status": 200,
+      "sha256": "cafe2ba7f1c4dc399aee6beefb8d8202e38268f4ae84132753e21f9db0f5e5e0",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3054.json"
+    },
+    "3055": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3055",
+      "retrieved_at_utc": "2026-12-04T15:39:09.163503+00:00",
+      "http_status": 200,
+      "sha256": "d8780321c8120bab235b02a2ab2934027c14e7fc8a1c8f0679b5db18c5a95afa",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3055.json"
+    },
+    "3056": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3056",
+      "retrieved_at_utc": "2026-12-04T15:39:09.723820+00:00",
+      "http_status": 200,
+      "sha256": "a60a1a009050bf052dcaab8a4d88383a3e6bf1018fb2136dd6e8c4eef25d265d",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3056.json"
+    },
+    "3057": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3057",
+      "retrieved_at_utc": "2026-12-04T15:39:10.196587+00:00",
+      "http_status": 200,
+      "sha256": "8f166415fd66d6cdc06adb4c6a4e895fb8d42b04498a18fab8650af9e519ec21",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3057.json"
+    },
+    "3058": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3058",
+      "retrieved_at_utc": "2026-12-04T15:39:10.736330+00:00",
+      "http_status": 200,
+      "sha256": "95c561c24bf0bf3fdb8b8b56026ab6e4d47cb090c3a5471758f0ca819ef50467",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3058.json"
+    },
+    "3059": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3059",
+      "retrieved_at_utc": "2026-12-04T15:39:11.301068+00:00",
+      "http_status": 200,
+      "sha256": "154eb7ba8a920a0fecbe5fb9e0ce72f0d6789da1a63731d51e6fd3342703520a",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3059.json"
+    },
+    "3060": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3060",
+      "retrieved_at_utc": "2026-12-04T15:39:11.769228+00:00",
+      "http_status": 200,
+      "sha256": "2fad4a2927cb6f427c04a76e2db43ca7feed7c183592bc2ec599029a18f8c884",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3060.json"
+    },
+    "3061": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3061",
+      "retrieved_at_utc": "2026-12-04T15:39:12.260659+00:00",
+      "http_status": 200,
+      "sha256": "520722a337b338f85115f125ebe3b149b04b40752259bbee0501fa6da798455c",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3061.json"
+    },
+    "3062": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3062",
+      "retrieved_at_utc": "2026-12-04T15:39:12.763094+00:00",
+      "http_status": 200,
+      "sha256": "f5afaf229759ea2da1c33f39e58b66b3aee37f7d3830c7fb34b16dcc44a5f1db",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3062.json"
+    },
+    "3063": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3063",
+      "retrieved_at_utc": "2026-12-04T15:39:13.278416+00:00",
+      "http_status": 200,
+      "sha256": "977b225ec2be67a9f2d5e75c8035e214d9e3b82aa615039da3d811e4dc7689e1",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3063.json"
+    },
+    "3064": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3064",
+      "retrieved_at_utc": "2026-12-04T15:39:13.794912+00:00",
+      "http_status": 200,
+      "sha256": "8879d1d6a8537db3796e650454ce0b8e2475558f69497ad3b2fd3237ec5717f5",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3064.json"
+    },
+    "3065": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3065",
+      "retrieved_at_utc": "2026-12-04T15:39:14.311370+00:00",
+      "http_status": 200,
+      "sha256": "8d242b578525d513a2bf7f1634aa92209c440e34d542fd0da7db1408d8a6a96d",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3065.json"
+    },
+    "3066": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3066",
+      "retrieved_at_utc": "2026-12-04T15:39:14.787304+00:00",
+      "http_status": 200,
+      "sha256": "d2fbf9fd1f252673ce025a86429a1b42525bfeac27b7e7e172ffce50c82ca1d3",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3066.json"
+    },
+    "3067": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3067",
+      "retrieved_at_utc": "2026-12-04T15:39:15.271770+00:00",
+      "http_status": 200,
+      "sha256": "e22b8426b3b7e7cb9e3d3a7a8e6b7280279591fab5b0f78aa66af2b9b2e8d97b",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3067.json"
+    },
+    "3068": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3068",
+      "retrieved_at_utc": "2026-12-04T15:39:15.770870+00:00",
+      "http_status": 200,
+      "sha256": "d0017cc40d1a6aa42f46e1b9320fbd0e5ab040a5f78e40fb5aca0051f7beb10b",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3068.json"
+    },
+    "3069": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3069",
+      "retrieved_at_utc": "2026-12-04T15:39:16.259830+00:00",
+      "http_status": 200,
+      "sha256": "32a8f0057b75516a85d92af35e57646e8c47f25b336e7129b7c1694731490b5f",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3069.json"
+    },
+    "3070": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3070",
+      "retrieved_at_utc": "2026-12-04T15:39:16.783182+00:00",
+      "http_status": 200,
+      "sha256": "181b1d200e9ed3303c591a45a1cbdbc636f4de896271e4fd568e99b0b889fd77",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3070.json"
+    },
+    "3071": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3071",
+      "retrieved_at_utc": "2026-12-04T15:39:17.258184+00:00",
+      "http_status": 200,
+      "sha256": "9502acaa005a46a30ae886a56a65588c124e1bda2a564eb6cecaf601c8cba462",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3071.json"
+    },
+    "3072": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3072",
+      "retrieved_at_utc": "2026-12-04T15:39:17.735923+00:00",
+      "http_status": 200,
+      "sha256": "290d6e240ca37b2296682515a004389e2da7d26896ff7bf3fa8e06a033dff56c",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3072.json"
+    },
+    "3073": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3073",
+      "retrieved_at_utc": "2026-12-04T15:39:18.239484+00:00",
+      "http_status": 200,
+      "sha256": "b2b74bc2bfb96f10028fb546dacf4095c71d45cb7b8ecafb88002c50c756f577",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3073.json"
+    },
+    "3074": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3074",
+      "retrieved_at_utc": "2026-12-04T15:39:18.711130+00:00",
+      "http_status": 200,
+      "sha256": "166fde28e3560ef77ecefebf57c178f12948649ba77c2ca5b96568111642ca4b",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3074.json"
+    },
+    "3075": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3075",
+      "retrieved_at_utc": "2026-12-04T15:39:19.213217+00:00",
+      "http_status": 200,
+      "sha256": "2b8d1bf4968fe35668a0873efacc9ba378d6cec18e57d44ab80091c7926361fa",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3075.json"
+    },
+    "3076": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3076",
+      "retrieved_at_utc": "2026-12-04T15:39:19.875816+00:00",
+      "http_status": 200,
+      "sha256": "103864fba7d59f5e4ecac85984907cc6c088a9b432132da02c51f5aec0b52177",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3076.json"
+    },
+    "3077": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3077",
+      "retrieved_at_utc": "2026-12-04T15:39:20.440938+00:00",
+      "http_status": 200,
+      "sha256": "3b28fe8464f27b73d2b5ef2805a829380851807696509d9689f4513ed08fe7a8",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3077.json"
+    },
+    "3078": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3078",
+      "retrieved_at_utc": "2026-12-04T15:39:20.908699+00:00",
+      "http_status": 200,
+      "sha256": "8e59f8562518251fced52fb2b424a1e142798540211cd1b139e99b5a30d5e421",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3078.json"
+    },
+    "3079": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3079",
+      "retrieved_at_utc": "2026-12-04T15:39:21.401696+00:00",
+      "http_status": 200,
+      "sha256": "df2a701a1b6daa5d28c33130c385a3ed4ef9af34da38734762ecd517fe5e2032",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3079.json"
+    },
+    "3080": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3080",
+      "retrieved_at_utc": "2026-12-04T15:39:21.908902+00:00",
+      "http_status": 200,
+      "sha256": "c99ad030dd574915b3035ac0b6276ac98204dde29f7677b423710a297bf58143",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3080.json"
+    },
+    "3081": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3081",
+      "retrieved_at_utc": "2026-12-04T15:39:22.389698+00:00",
+      "http_status": 200,
+      "sha256": "69a889d3cc86bca821a5f0d6d8b75ea74991cbcb0c435d01a210a86a78ea692f",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3081.json"
+    },
+    "3082": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3082",
+      "retrieved_at_utc": "2026-12-04T15:39:22.895248+00:00",
+      "http_status": 200,
+      "sha256": "5b6dd483752c1ab2a3838b4382a42ee40325d7e8df3d6d6cea167a66978bddf7",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3082.json"
+    },
+    "3083": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3083",
+      "retrieved_at_utc": "2026-12-04T15:39:23.534885+00:00",
+      "http_status": 200,
+      "sha256": "33986860969396c5af0cec23518ce3045be308442a782990103ccb0a63028f9b",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3083.json"
+    },
+    "3084": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3084",
+      "retrieved_at_utc": "2026-12-04T15:39:24.204135+00:00",
+      "http_status": 200,
+      "sha256": "e6ea765edbfa6fc7c5238312cc018b21ae68f63e9615b1870e3865ab233ae19e",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3084.json"
+    },
+    "3085": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3085",
+      "retrieved_at_utc": "2026-12-04T15:39:24.724105+00:00",
+      "http_status": 200,
+      "sha256": "04b36af6ff4e9207125bce2477ac58c5d22709fc7b8494594281d2fd28789a85",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3085.json"
+    },
+    "3086": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3086",
+      "retrieved_at_utc": "2026-12-04T15:39:25.230415+00:00",
+      "http_status": 200,
+      "sha256": "e048ef1897f2b192a9b6c17482e156d12da3e096a2b5f0334cf7e95b65bfb4c0",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3086.json"
+    },
+    "3087": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3087",
+      "retrieved_at_utc": "2026-12-04T15:39:25.745696+00:00",
+      "http_status": 200,
+      "sha256": "6ec9db123ae1fa1011ec097448bad1558da3360fb8bcca90a7232b7abea875ea",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3087.json"
+    },
+    "3088": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3088",
+      "retrieved_at_utc": "2026-12-04T15:39:26.255878+00:00",
+      "http_status": 200,
+      "sha256": "6311f71b533e6f4cc89eff48be8a4821ee48f3cc5ff0b2a76b8b3528acc8c8b4",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3088.json"
+    },
+    "3089": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3089",
+      "retrieved_at_utc": "2026-12-04T15:39:26.751766+00:00",
+      "http_status": 200,
+      "sha256": "4eba45dc3fcb0b8776c4bca0571ec2644b6fcc943ed3f2ef14a14a28495b9bd2",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3089.json"
+    },
+    "3090": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3090",
+      "retrieved_at_utc": "2026-12-04T15:39:27.293359+00:00",
+      "http_status": 200,
+      "sha256": "6c01c3e72a7598201247055e5d9d937e9affb4d668d8e3cb24477c22c65033f9",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3090.json"
+    },
+    "3091": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3091",
+      "retrieved_at_utc": "2026-12-04T15:39:27.766435+00:00",
+      "http_status": 200,
+      "sha256": "d85ef81f1f55daae33d24a97c33b9b036fecd8f65c00ffb5692e8fb6348d1319",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3091.json"
+    },
+    "3092": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3092",
+      "retrieved_at_utc": "2026-12-04T15:39:28.233612+00:00",
+      "http_status": 200,
+      "sha256": "c8c7a1e0c4757873080684908db4434320de865185a3c45544dbed362d43ec04",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3092.json"
+    },
+    "3093": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3093",
+      "retrieved_at_utc": "2026-12-04T15:39:28.702624+00:00",
+      "http_status": 200,
+      "sha256": "d6be4ccaa27424dc46fd47ec2d7b73240a623dd265955b7ff11ff91875d7865e",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3093.json"
+    },
+    "3094": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3094",
+      "retrieved_at_utc": "2026-12-04T15:39:29.166992+00:00",
+      "http_status": 200,
+      "sha256": "f712b0db0b0a8d3cbd9dc257ef97936e9ac3d2d89e79e0d82044ff5c42e2c477",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3094.json"
+    },
+    "3095": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3095",
+      "retrieved_at_utc": "2026-12-04T15:39:29.646961+00:00",
+      "http_status": 200,
+      "sha256": "86c2989c8c7d33b12b98bedfb4d66d6c85f4a846535b19976fe4266378948021",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3095.json"
+    },
+    "3096": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3096",
+      "retrieved_at_utc": "2026-12-04T15:39:30.178790+00:00",
+      "http_status": 200,
+      "sha256": "6ac630953dd75a2a2dad43a066278161a2d4587fc44667b63c1579ea7601b6a1",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3096.json"
+    },
+    "3097": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3097",
+      "retrieved_at_utc": "2026-12-04T15:39:30.688341+00:00",
+      "http_status": 200,
+      "sha256": "47fa8bc12fea3bcfcbb10f69d665da0f9104ee2ef9c38dc59f3f461ba2e02ca2",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3097.json"
+    },
+    "3098": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3098",
+      "retrieved_at_utc": "2026-12-04T15:39:31.194825+00:00",
+      "http_status": 200,
+      "sha256": "16a3d9ab458abbf7b5ac1328575f3e9492df9a4939622328b12049bfe43596d4",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3098.json"
+    },
+    "3099": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3099",
+      "retrieved_at_utc": "2026-12-04T15:39:31.705288+00:00",
+      "http_status": 200,
+      "sha256": "15d0f77b72f56eca5aa0bb7a23fbe564a4df3b1256643b8506a537d7701ebe9b",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3099.json"
+    },
+    "3100": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3100",
+      "retrieved_at_utc": "2026-12-04T15:39:32.195725+00:00",
+      "http_status": 200,
+      "sha256": "bf36e3bdb53762e27511f0867d98dd16052021d9658db8bbc1cc869d6fe7329a",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3100.json"
+    },
+    "3101": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3101",
+      "retrieved_at_utc": "2026-12-04T15:39:32.682463+00:00",
+      "http_status": 200,
+      "sha256": "aeda1a02d8ab226c8d5eb264fa253e178cde718173df730d57913572d8096c71",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3101.json"
+    },
+    "3102": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3102",
+      "retrieved_at_utc": "2026-12-04T15:39:33.224006+00:00",
+      "http_status": 200,
+      "sha256": "78ce8ada33df02d12d9def006de4e28779706341904d03b269dbdb42911ac088",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3102.json"
+    },
+    "3103": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3103",
+      "retrieved_at_utc": "2026-12-04T15:39:33.720470+00:00",
+      "http_status": 200,
+      "sha256": "b484c1dbd98288173d02fb4fdcfbcb3c6da84659a2be7735947b26c044ef7a5f",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3103.json"
+    },
+    "3104": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3104",
+      "retrieved_at_utc": "2026-12-04T15:39:34.245637+00:00",
+      "http_status": 200,
+      "sha256": "c7e36b2c5998c2e9a4262f25175543201e1fa37098d2ac9b37919352b1e7af53",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3104.json"
+    },
+    "3105": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3105",
+      "retrieved_at_utc": "2026-12-04T15:39:34.893934+00:00",
+      "http_status": 200,
+      "sha256": "98fa2df70f42942a879a7b8f1aad306ef47cc62011655a223bf70f734056003e",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3105.json"
+    },
+    "3106": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3106",
+      "retrieved_at_utc": "2026-12-04T15:39:35.367335+00:00",
+      "http_status": 200,
+      "sha256": "9c5d1f3bca3e4c02549e107ecdc02dd66c52d2330b487ca98cfc95be329674b0",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3106.json"
+    },
+    "3107": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3107",
+      "retrieved_at_utc": "2026-12-04T15:39:35.892748+00:00",
+      "http_status": 200,
+      "sha256": "8728800dd7ca04f7fd720fe1bbb3214f2e7cc9c746540697cef47d2d9134ee50",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3107.json"
+    },
+    "3108": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3108",
+      "retrieved_at_utc": "2026-12-04T15:39:36.393395+00:00",
+      "http_status": 200,
+      "sha256": "7bc49060dad9155f8c966d23ef565f2504ea37e760a95e6694d4f525c1d1b419",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3108.json"
+    },
+    "3109": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3109",
+      "retrieved_at_utc": "2026-12-04T15:39:36.862180+00:00",
+      "http_status": 200,
+      "sha256": "118b07f61a79e06754fb77ea8bbd19f175f54dda419840f65435bf4394fea89c",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3109.json"
+    },
+    "3110": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3110",
+      "retrieved_at_utc": "2026-12-04T15:39:37.357862+00:00",
+      "http_status": 200,
+      "sha256": "3bcfa28a52cb58e75d843eafa30cb1d47f2dbe3d0aa8b03b2246ab45fa77da13",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3110.json"
+    },
+    "3111": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3111",
+      "retrieved_at_utc": "2026-12-04T15:39:37.837882+00:00",
+      "http_status": 200,
+      "sha256": "5c070adeeb70c5b32d4276d1f8467d79fc63b4123d1c4fbc05ab4632b4fc31cb",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3111.json"
+    },
+    "3112": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3112",
+      "retrieved_at_utc": "2026-12-04T15:39:38.311040+00:00",
+      "http_status": 200,
+      "sha256": "2642e1eb48caefa55e9dbe1082e09f1d1339c8f64c30437b4a5eefc802b0e93e",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3112.json"
+    },
+    "3113": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3113",
+      "retrieved_at_utc": "2026-12-04T15:39:38.781130+00:00",
+      "http_status": 200,
+      "sha256": "d85b52e349ae0b313802da4d893eb051d215ef6c60fd42f4bb5772c8a1c7e4d3",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3113.json"
+    },
+    "3114": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3114",
+      "retrieved_at_utc": "2026-12-04T15:39:39.281127+00:00",
+      "http_status": 200,
+      "sha256": "d214b4c002e80b7036ed27bcdd3d1abc818175311eb68257dac97252182b4e42",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3114.json"
+    },
+    "3115": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3115",
+      "retrieved_at_utc": "2026-12-04T15:39:39.748025+00:00",
+      "http_status": 200,
+      "sha256": "307386f23042079e78ab09b097e5838cb322a8c5d47122a904f38a12ca7b3586",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3115.json"
+    },
+    "3116": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3116",
+      "retrieved_at_utc": "2026-12-04T15:39:40.286474+00:00",
+      "http_status": 200,
+      "sha256": "4ac045c90544501ef1f5f8b176a24f3d203e909bb7303141ffb3dd13a363d689",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3116.json"
+    },
+    "3117": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3117",
+      "retrieved_at_utc": "2026-12-04T15:39:40.771673+00:00",
+      "http_status": 200,
+      "sha256": "823918c36279819943b82ffcfe637c835bfffc5dada1b2991bd98ec88f5cabb2",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3117.json"
+    },
+    "3118": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3118",
+      "retrieved_at_utc": "2026-12-04T15:39:41.234674+00:00",
+      "http_status": 200,
+      "sha256": "6a2e027069fdd43a677b3cc253801c1bb7d0de4f5360520ce728ffafab334dfe",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3118.json"
+    },
+    "3119": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3119",
+      "retrieved_at_utc": "2026-12-04T15:39:41.736226+00:00",
+      "http_status": 200,
+      "sha256": "a448d750a0e6f899ef7b142b4c93738536555be9cbfa8ffe3a1caa33e3a1e151",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3119.json"
+    },
+    "3120": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3120",
+      "retrieved_at_utc": "2026-12-04T15:39:42.202298+00:00",
+      "http_status": 200,
+      "sha256": "5739e75238d5cf09ab4d04ba9c7c2b20acd4f45262d3dc187e3cd70b250eee74",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3120.json"
+    },
+    "3121": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3121",
+      "retrieved_at_utc": "2026-12-04T15:39:42.727959+00:00",
+      "http_status": 200,
+      "sha256": "78186b8faeef134365958d05f6a1d7bc0a0495daa738633ef5da8c1b9407ae16",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3121.json"
+    },
+    "3122": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3122",
+      "retrieved_at_utc": "2026-12-04T15:39:43.221438+00:00",
+      "http_status": 200,
+      "sha256": "7c0c269a3b48a57159d3e88a39f891b9cad413aa1d2216828a063dcd0cc6bb94",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3122.json"
+    },
+    "3123": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3123",
+      "retrieved_at_utc": "2026-12-04T15:39:43.722550+00:00",
+      "http_status": 200,
+      "sha256": "ecf4964451ab46d0ce60d233b12811a32747103e1a0d61a17b12502633a876cd",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3123.json"
+    },
+    "3124": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3124",
+      "retrieved_at_utc": "2026-12-04T15:39:44.227837+00:00",
+      "http_status": 200,
+      "sha256": "bdf084d3c749bbdaf37a954165cce33f7734399d912de2c7bdea8770797227a5",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3124.json"
+    },
+    "3125": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3125",
+      "retrieved_at_utc": "2026-12-04T15:39:44.767919+00:00",
+      "http_status": 200,
+      "sha256": "140d37891a8e2fe8d3ee336577faac4baa9502afa988e69d201ee976cbf1e0e9",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3125.json"
+    },
+    "3126": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3126",
+      "retrieved_at_utc": "2026-12-04T15:39:45.512168+00:00",
+      "http_status": 200,
+      "sha256": "7da9719612c91ad834353dfd60e9c7a5858f116085222f808031231c00390e35",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3126.json"
+    },
+    "3127": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3127",
+      "retrieved_at_utc": "2026-12-04T15:39:46.092980+00:00",
+      "http_status": 200,
+      "sha256": "b2e0904c708aeeef363721fecc8cf70538aab83a523cd933f5272d47c2781ab8",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3127.json"
+    },
+    "3128": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3128",
+      "retrieved_at_utc": "2026-12-04T15:39:46.573039+00:00",
+      "http_status": 200,
+      "sha256": "a02cc8c83bfda2cc9e5e45e386fb1c4767bde9bffe60b31c284f477d16d4016c",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3128.json"
+    },
+    "3129": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3129",
+      "retrieved_at_utc": "2026-12-04T15:39:47.067200+00:00",
+      "http_status": 200,
+      "sha256": "c14e3406a355e6a20c73054efc3c7c6d8650c6e413b13b0dce401c2fee259ae0",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3129.json"
+    },
+    "3130": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3130",
+      "retrieved_at_utc": "2026-12-04T15:39:47.538365+00:00",
+      "http_status": 200,
+      "sha256": "af6c034d5357d7aedf52f424baf51cb1789ef7e7cfee40a412b1c7361a3985c0",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3130.json"
+    },
+    "3131": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3131",
+      "retrieved_at_utc": "2026-12-04T15:39:48.050035+00:00",
+      "http_status": 200,
+      "sha256": "b20bfea536c078e0892af92584ac3f0af4b28a50d2f360a641031114684c6523",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3131.json"
+    },
+    "3132": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3132",
+      "retrieved_at_utc": "2026-12-04T15:39:48.518834+00:00",
+      "http_status": 200,
+      "sha256": "e8d726bc55a9d1f9e93ea69f2f27679bee3f8fe6ad10b8ec607c5185dae8c0b4",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3132.json"
+    },
+    "3133": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3133",
+      "retrieved_at_utc": "2026-12-04T15:39:49.025068+00:00",
+      "http_status": 200,
+      "sha256": "acf8c0735bbdfb31cab7c8eef6789cc1925138a8135410282eec7da670b367f4",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3133.json"
+    },
+    "3134": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3134",
+      "retrieved_at_utc": "2026-12-04T15:39:49.569234+00:00",
+      "http_status": 200,
+      "sha256": "fd1f5a9c488223e1afbeed11d458dac998f0111396e28c68a5a1ca8466781e1b",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3134.json"
+    },
+    "3135": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3135",
+      "retrieved_at_utc": "2026-12-04T15:39:50.081233+00:00",
+      "http_status": 200,
+      "sha256": "bdbe6a74047de8e05046eefe69df19174c796fc972dad435d2cdad6d4e347846",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3135.json"
+    },
+    "3136": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3136",
+      "retrieved_at_utc": "2026-12-04T15:39:50.563393+00:00",
+      "http_status": 200,
+      "sha256": "6ed9020db64cc377ed494ba4b95187566a79ad9cb84f0f3e0319cf6130415d48",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3136.json"
+    },
+    "3137": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3137",
+      "retrieved_at_utc": "2026-12-04T15:39:51.043405+00:00",
+      "http_status": 200,
+      "sha256": "9445bec58319835f445e2417417b29c562d17e0af470eb2de518756c2162c019",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3137.json"
+    },
+    "3138": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3138",
+      "retrieved_at_utc": "2026-12-04T15:39:51.637785+00:00",
+      "http_status": 200,
+      "sha256": "c566e9f893d1328e3ef498d9353a690d991937d83d2c8d99351e04eff2cc1260",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3138.json"
+    },
+    "3139": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3139",
+      "retrieved_at_utc": "2026-12-04T15:39:52.122205+00:00",
+      "http_status": 200,
+      "sha256": "0ff3de1a38592b108d1ccac01d6c43fbbf168687aea015354024f7c046857c0a",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3139.json"
+    },
+    "3140": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3140",
+      "retrieved_at_utc": "2026-12-04T15:39:52.598007+00:00",
+      "http_status": 200,
+      "sha256": "56da90e536962acc9caab893347e2da3e327c82a7bd4a88189fac42740f2315d",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3140.json"
+    },
+    "3141": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3141",
+      "retrieved_at_utc": "2026-12-04T15:39:53.106138+00:00",
+      "http_status": 200,
+      "sha256": "40ec7258c787b8fcd6146e6c12c90c683eb63b4d5305f723cafa3cb435c8bfae",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3141.json"
+    },
+    "3142": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3142",
+      "retrieved_at_utc": "2026-12-04T15:39:53.596837+00:00",
+      "http_status": 200,
+      "sha256": "dcd371cfe3cce712a560bbb9e724eef3958eb25ddb6f568f097ab3c4fe0fff47",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3142.json"
+    },
+    "3143": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3143",
+      "retrieved_at_utc": "2026-12-04T15:39:54.069157+00:00",
+      "http_status": 200,
+      "sha256": "fd3769460cafbdc2c49c7b862eaf6a73f349a9890d78a3bf2d787a7881627106",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3143.json"
+    },
+    "3144": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3144",
+      "retrieved_at_utc": "2026-12-04T15:39:54.541469+00:00",
+      "http_status": 200,
+      "sha256": "278f6c6226dd32163ad9e730d3c04a390346a67017765b710a835b4143ae42e3",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3144.json"
+    },
+    "3145": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3145",
+      "retrieved_at_utc": "2026-12-04T15:39:55.265252+00:00",
+      "http_status": 200,
+      "sha256": "6e494062607a6bdbd59082c41e18d3f8ad947c51dba819b1445589f7be2a9181",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3145.json"
+    },
+    "3146": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3146",
+      "retrieved_at_utc": "2026-12-04T15:39:55.779635+00:00",
+      "http_status": 200,
+      "sha256": "a6f7e0bdfb8cc1a1551e91a8810e6a83da2893066410f342b0f1e5eb1b05a803",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3146.json"
+    },
+    "3147": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3147",
+      "retrieved_at_utc": "2026-12-04T15:39:56.266052+00:00",
+      "http_status": 200,
+      "sha256": "ac652d74cf0c6cdf05fee7c3bfe8b05c43a9f1b5e1ab7394bcf6f758c289ea16",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3147.json"
+    },
+    "3148": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/3148",
+      "retrieved_at_utc": "2026-12-04T15:39:56.778387+00:00",
+      "http_status": 200,
+      "sha256": "34d2da063cdc6eaf37095956bd1fca9f53084af03ea846848ebc93e07a1bf95e",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_3148.json"
+    },
+    "4001": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/4001",
+      "retrieved_at_utc": "2026-12-04T15:39:57.254349+00:00",
+      "http_status": 200,
+      "sha256": "3127bd42a655ab27d17efbfbcf77a625a3eb3d7b4371dab54f73c1f97e216f54",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_4001.json"
+    },
+    "5001": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/5001",
+      "retrieved_at_utc": "2026-12-04T15:39:57.779271+00:00",
+      "http_status": 200,
+      "sha256": "3cd446e909ca65a31e87222b4351ac59f3ecbc24df784e87771741f470dd991a",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_5001.json"
+    },
+    "5002": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/5002",
+      "retrieved_at_utc": "2026-12-04T15:39:58.289384+00:00",
+      "http_status": 200,
+      "sha256": "37c8baa47fd2c96f45869b9ad0f075e803b238216c3348601225543ff6c78f8f",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_5002.json"
+    },
+    "5003": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/5003",
+      "retrieved_at_utc": "2026-12-04T15:39:58.781988+00:00",
+      "http_status": 200,
+      "sha256": "93e161262602f8236b1f73a0a2a7277ad48ee332d6bb17d6bea3e9bfd5e98bed",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_5003.json"
+    },
+    "5004": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/5004",
+      "retrieved_at_utc": "2026-12-04T15:39:59.293607+00:00",
+      "http_status": 200,
+      "sha256": "529d32655986f99ae7b8a454254ba12b038cdb6820759f24ea9f2b5397d6f81a",
+      "has_stats": true,
+      "relative_path": "character_banners/raw/banner_5004.json"
+    },
+    "6001": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/6001",
+      "retrieved_at_utc": "2026-12-04T15:39:59.755689+00:00",
+      "http_status": 200,
+      "sha256": "9242f0a2c227d270a58458ee128298ea59a0e8282319c0420424c76c74dc254d",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_6001.json"
+    },
+    "6002": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/6002",
+      "retrieved_at_utc": "2026-12-04T15:40:00.274509+00:00",
+      "http_status": 200,
+      "sha256": "829edceb5ca87ff454d644a129343e72a9f92c799f5783bd04073e77db5a2fa7",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_6002.json"
+    },
+    "6003": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/6003",
+      "retrieved_at_utc": "2026-12-04T15:40:00.784962+00:00",
+      "http_status": 200,
+      "sha256": "e6907f23e9eaab0d099af1ced8ddd7e6cba959b7bac6a64bd2da46aa217f9ec9",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_6003.json"
+    },
+    "6004": {
+      "url": "https://starrailstation.com/api/v1/warp_fetch/6004",
+      "retrieved_at_utc": "2026-12-04T15:40:01.238472+00:00",
+      "http_status": 200,
+      "sha256": "fe7c4670001581728f8985c45221fd06e52cf787bf4a6761d8469fd3ef5670ba",
+      "has_stats": true,
+      "relative_path": "other_banners/raw/banner_6004.json"
+    }
+  },
+  "errors": {},
+  "config": {
+    "url": "https://starrailstation.com/api/v1/warp_config",
+    "retrieved_at_utc": "2026-12-04T15:37:27.268140+00:00",
+    "http_status": 200,
+    "sha256": "6f61883487ef49c036152731b9a50453d0d8b1d3815b3e69918c66e616c98f68"
+  }
+}
