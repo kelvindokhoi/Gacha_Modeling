@@ -93,7 +93,7 @@ class GachaSystem:
                         self.record_history(False)
         if self.params["bonus_pull"] is not None:
             if self.pity in self.params["bonus_pull"]["milestone"]:
-                index = self.params["bonus_pull"]["milestone"].find(self.pity)
+                index = self.params["bonus_pull"]["milestone"].index(self.pity)
                 reward = self.params["bonus_pull"]["extra"][index]
                 if reward == 10: # 10 pulls
                     for i in range(10):
