@@ -15,10 +15,11 @@ MTH305 Project 4. We simulate limited character banners in Honkai: Star Rail (HS
 
 ## Running it
 
-You need Python 3.10 or newer and NumPy.
+You need Python 3.10 or newer, NumPy and matplotlib.
 
 ```powershell
-python -m pip install numpy
+python -m pip install numpy matplotlib
+python task2_model_data.py
 python monte_carlo_simulation.py --trials 10000 --output results
 ```
 
