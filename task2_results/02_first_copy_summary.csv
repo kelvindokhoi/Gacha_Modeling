@@ -1,5 +1,0 @@
-model,trials,average_pulls,median_pulls,half_of_players_by,three_quarters_by,ninety_percent_by,ninety_five_percent_by,fastest,slowest,percent_within_80_pulls,percent_within_90_pulls,percent_within_120_pulls,percent_within_160_pulls,percent_within_180_pulls,average_regular_pulls_only,slowest_regular_pulls_only
-HSR,10000,104.7,90.0,90.0,147.0,180.0,180.0,1,180,23.8,55.0,66.4,78.4,100.0,104.7,180
-HSR soft pity from 74,10000,92.8,80.0,80.0,134.0,155.0,158.0,1,167,51.3,60.0,71.2,98.6,100.0,92.8,167
-HSR 56.25% featured,10000,100.2,90.0,90.0,134.0,180.0,180.0,1,180,24.8,61.0,71.1,81.6,100.0,100.2,180
-Endfield,10000,88.2,82.0,82.0,130.0,130.0,130.0,1,130,43.2,57.5,65.2,100.0,100.0,79.5,120
