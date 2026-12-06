@@ -39,7 +39,13 @@ WHICH MODEL MATCHES THE OBSERVED PITY DATA (06_pity_comparison.csv; smaller is c
   Endfield first boost 66: Wasserstein 7.496 pulls, KS 0.1766, average pity 53.82 vs observed 46.6  <- closest
   Endfield 55.6% featured: Wasserstein 8.093 pulls, KS 0.2033, average pity 54.56 vs observed 46.6
 
-NOT FOR REPORTING YET: the F2P and Monthly Pass budgets (90 and 110 per patch) are placeholders (ADR-003).
+INCOME BUDGETS, PATCH 1 -> PATCH 2 (pulls per patch from the sources in gacha_sim.py)
+  HSR, F2P (100/patch): chance 59.5% -> 79.8%
+  HSR, Monthly Pass (125/patch): chance 68.7% -> 86.6%
+  Endfield (A), F2P (21/patch): chance 7.9% -> 8.6%
+  Endfield (B), F2P (21/patch): chance 7.9% -> 8.6%
+  Endfield (A), Monthly Pass (31/patch): chance 12.2% -> 12.0%
+  Endfield (B), Monthly Pass (31/patch): chance 15.4% -> 15.7%
 
 FILES
   01_pull_chance.csv / .png          model chance on each pull, with the observed rate from tracker data
@@ -50,4 +56,4 @@ FILES
   05_validation_checks.csv           every check with expected vs simulated and PASS/FAIL
   06_pity_comparison.csv / .png      simulated vs observed pity at each top-rarity drop
   07_urgent_pull_comparison.csv / .png  Endfield urgent pulls excluded vs included immediately; exploratory
-  07_urgent_pull_distributions.csv    first top-rarity waits under both conventions
+  07_urgent_pull_distributions.csv    first top-rarity waiting-time distributions under both conventions
