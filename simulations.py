@@ -241,7 +241,7 @@ def summarize_patch(model, budget_type, pulls_per_patch, placeholder, accounting
         "game": model["game"],
         "budget_type": budget_type,
         "pulls_per_patch": pulls_per_patch,
-        "placeholder_budget": "yes" if placeholder else "no",
+        "income_budget": "yes" if placeholder else "no",
         "accounting": accounting,
         "patch": patch_number,
         "chance_of_featured_percent": percent(chance["proportion"]),
@@ -649,9 +649,21 @@ def headline_text(trial_count, base_seed, validation_rows, first_copy_rows, budg
                 f"average pity {row['simulated_average_pity']} vs observed {row['observed_average_pity']}{marker}"
             )
 
+    lines += ["", "INCOME BUDGETS, PATCH 1 -> PATCH 2 (pulls per patch from the sources in gacha_sim.py)"]
+    for model in MODELS:
+        if not model["baseline"]:
+            continue
+        for budget_type, pulls_per_patch in model["params"]["pull_budget"].items():
+            for accounting in (ACCOUNTING_VERSIONS if has_free_pulls(model) else ["A"]):
+                first = find_budget_row(budget_rows, model["name"], budget_type, pulls_per_patch, accounting, 1)
+                second = find_budget_row(budget_rows, model["name"], budget_type, pulls_per_patch, accounting, 2)
+                label = f"{model['name']} ({accounting})" if has_free_pulls(model) else model["name"]
+                lines.append(
+                    f"  {label}, {budget_type} ({pulls_per_patch}/patch): chance {first['chance_of_featured_percent']}% -> "
+                    f"{second['chance_of_featured_percent']}%"
+                )
+
     lines += [
-        "",
-        "NOT FOR REPORTING YET: the F2P and Monthly Pass budgets (90 and 110 per patch) are placeholders (ADR-003).",
         "",
         "FILES",
         "  01_pull_chance.csv / .png          model chance on each pull, with the observed rate from tracker data",
